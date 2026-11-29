@@ -28,3 +28,10 @@ are inlined by `patch-web-shell.sh` (Organization JSON-LD + plain-HTML
 summary). `static/robots.txt` and `static/sitemap.xml` ride the legal
 overlay into the Hosting tree. `./scripts/check-web-mobile-layout.sh` also
 asserts those files, `/cancellation`, and JSON-LD contact/sameAs fields.
+
+## Scripting
+
+No Python. Tooling, gates, previews, packaging and smoke tests are bash (`awk`, `sed`,
+`jq`, `curl`, `patch`, …), a small Rust binary under `tools/` (`tools/serve-dir`
+serves local previews, `tools/font-tools` cuts fonts) or the Node the web tooling
+already ships. Cursor rule: `.cursor/rules/no-python-scripts.mdc`.

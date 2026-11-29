@@ -6,7 +6,9 @@
 # Play Store, Microsoft Store, Meta, and other verifier lookups.
 [workspace]
 members = [
+    "tools/font-tools",
     "sites/gotigin-website",
+    "tools/serve-dir",
 ]
 exclude = [
     "vendor/makepad",

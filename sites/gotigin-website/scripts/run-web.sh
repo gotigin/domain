@@ -2,7 +2,7 @@
 # Run gotigin.com locally — one tree like deploy (Khaynjo / Wadhu pattern):
 #   1) build debug wasm
 #   2) overlay /privacy /terms /about … beside Makepad home
-#   3) python http.server
+#   3) tools/serve-dir (a small Rust static server)
 #
 # Serves at http://127.0.0.1:8030
 set -euo pipefail
@@ -48,5 +48,5 @@ fi
 
 echo "Serving $PKG at http://127.0.0.1:${PORT}/ (Ctrl+C to stop)"
 echo "    One tree: / = Makepad SPA; /privacy /terms /about /help … = same site"
-cd "$PKG"
-exec python3 -m http.server "$PORT" --bind 127.0.0.1
+# (the server below takes the directory itself)
+exec cargo run -q --manifest-path "$ROOT/Cargo.toml" -p serve-dir -- "$PKG" --bind 127.0.0.1 --port "$PORT"
