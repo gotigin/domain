@@ -77,7 +77,7 @@ valid_to	Geldig tot 23 Junie 2036
 registered_office	Geregistreerde kantoor
 directors	Direkteure
 contact	Kontak
-find_it	Memon vir “vind dit” · uitgespreek go-tee-geen
+find_it	Memon vir “vind dit” · uitgespreek go⁠-⁠tee⁠-⁠geen
 brands_line	Besigheidstelsels · gereedskap en toepassings · kommunikasie
 account	Rekening
 acct_page_title	Rekening — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Daardie aanmeldmetode is nog nie geaktiveer nie.
 err_too_many	Te veel pogings. Probeer later weer.
 err_invalid_phone	Gebruik ’n volledige foonnommer met landkode (bv. +91…).
 err_bad_code	Daardie SMS-kode is verkeerd of het verval.
+acct_sms_expired	SMS-sessie het verval — vra 'n nuwe kode aan.
+acct_auth_timeout	Kon nie die aanmelddienste bereik nie. Gaan jou internetverbinding na en herlaai die bladsy.
 err_generic	Iets het verkeerd geloop.
 acct_no_email	(geen e-pos)
 acct_email_verified	E-pos geverifieer
@@ -119,3 +121,6 @@ acct_email_unverified	E-pos nog nie geverifieer nie — kyk in jou inkassie
 acct_phone_signed_in	Met foon aangemeld
 acct_you_are_in	Jy is aangemeld.
 acct_verify_sent	Bevestigings-e-pos gestuur — kyk in jou inkassie
+lang_search_placeholder	Deursoek {n} tale…
+lang_search_label	Soek tale
+lang_no_match	Niks pas nie

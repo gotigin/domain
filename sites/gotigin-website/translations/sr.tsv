@@ -14,24 +14,24 @@ email	Е-пошта
 trademark	ЖИГ
 window_title	Gotigin — Где се технологија среће с открићем
 slogan	Где се технологија среће с открићем.
-hero_lede	Svaki dan softver za poslovnu i ličnu upotrebu — besplatno na vašim uređajima.
-promise	OBVEZANJE
-promise_title	Potpuni proizvodi. Besplatna upotreba.
-promise_lede	Preuzmite i pokrenite kompletan proizvod bez troškova. Naplaćujemo samo opcione usluge koje odaberete.
-promise_free_title	Besplatno lokalno
-promise_free_body	Potpuni proizvod na vašim uređajima ostaje besplatan. Bez plaćanja za osnovni alat.
-promise_ads_title	Bez prisilnih reklama
-promise_ads_body	Koristite softver bez reklama koje prekidaju vaš rad.
-promise_charge_title	Platite za usluge
-promise_charge_body	Opcioni oblak, demo verzije, posete i asistencija — samo kada ih tražite.
-promise_open_title	Otvoreno gde je objavljeno
-promise_open_body	Javni kod pod github.com/gotigin. Lokalno i LAN funkcionišu offline.
-built_with	IZGRADJENO SA
-tech_title	Rust i Makepad
-tech_lede	Većina Gotigin proizvoda je napisana u Rustu. GUIs koriste Makepad za brze aplikacije i sajtove na desktopu, mobilnim uređajima i webu.
-tech_rust_body	Sigurno, brzo i pouzdano — izgrađeno za softver koji svaki dan obavlja pravi posao.
-tech_makepad_body	Jedna Rust UI arhitektura za native aplikacije i wasm sajtove — performantno i lokalno prvo.
-close_lede	Proizvodi besplatni. Usluge opcionalne.
+hero_lede	Свакодневни софтвер за пословну и личну употребу — бесплатно на вашим уређајима.
+promise	ОБЕЋАЊЕ
+promise_title	Потпуни производи. Бесплатни за коришћење.
+promise_lede	Преузмите и покрените цео производ без трошкова. Наплаћујемо само необавезне услуге које сами изаберете.
+promise_free_title	Бесплатно на вашим уређајима
+promise_free_body	Цео производ на вашим уређајима остаје бесплатан. Основни алат није иза наплате.
+promise_ads_title	Без наметнутих реклама
+promise_ads_body	Користите софтвер без реклама које прекидају ваш рад.
+promise_charge_title	Плаћате само услуге
+promise_charge_body	Необавезни облак, демонстрације, посете и помоћ — само када их затражите.
+promise_open_title	Отворено где је објављено
+promise_open_body	Јавна спремишта. Локално и LAN раде и без интернета.
+built_with	НАПРАВЉЕНО ПОМОЋУ
+tech_title	Rust и Makepad
+tech_lede	Већина Gotigin производа написана је у Rust-у. Графички интерфејси користе Makepad за брзе апликације и сајтове на рачунару, мобилном телефону и вебу.
+tech_rust_body	Безбедно, брзо и поуздано — направљено за софтвер који сваког дана обавља прави посао.
+tech_makepad_body	Један Rust UI стек за изворне апликације и wasm сајтове — брз и пре свега локалан.
+close_lede	Производи бесплатни. Услуге по избору.
 brands	БРЕНДОВИ
 brand	БРЕНД
 product	ПРОИЗВОД
@@ -77,7 +77,7 @@ valid_to	Важи до 23. јуна 2036.
 registered_office	Регистровано седиште
 directors	Директори
 contact	Контакт
-find_it	Memon за „нађи то“ · изговара се go-tee-geen
+find_it	Memon за „нађи то“ · изговара се go⁠-⁠tee⁠-⁠geen
 brands_line	Пословни системи · алати и апликације · комуникација
 account	Мој налог
 acct_page_title	Налог — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Тај начин пријаве још није укључен.
 err_too_many	Превише покушаја. Покушајте касније.
 err_invalid_phone	Употребите цео број телефона са позивним бројем земље (нпр. +91…).
 err_bad_code	Тај SMS код је погрешан или је истекао.
+acct_sms_expired	SMS сесија је истекла — затражите нови код.
+acct_auth_timeout	Није могуће повезати се са услугама за пријаву. Проверите везу и освежите страницу.
 err_generic	Нешто је пошло наопако.
 acct_no_email	(нема е-поште)
 acct_email_verified	Е-пошта потврђена
@@ -119,3 +121,6 @@ acct_email_unverified	Е-пошта још није потврђена — пр�
 acct_phone_signed_in	Пријављени телефоном
 acct_you_are_in	Пријављени сте.
 acct_verify_sent	Е-пошта за потврду је послата — проверите пријемно сандуче
+lang_search_placeholder	Претражите {n} језика…
+lang_search_label	Претрага језика
+lang_no_match	Нема подударања

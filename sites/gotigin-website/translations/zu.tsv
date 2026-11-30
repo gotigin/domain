@@ -77,7 +77,7 @@ valid_to	Isebenza kuze kube ngomhla ka-23 Juni 2036
 registered_office	Ihhovisi elibhalisiwe
 directors	Abaqondisi
 contact	Ukuxhumana
-find_it	I-Memon yokuthi «kuthole» · kukhulunywa go-tee-geen
+find_it	I-Memon yokuthi «kuthole» · kukhulunywa go⁠-⁠tee⁠-⁠geen
 brands_line	Izinhlelo zebhizinisi · amathuluzi nama-app · ukuxhumana
 account	I-akhawunti
 acct_page_title	I-akhawunti — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Leyo ndlela yokungena ayikavulwa okwamanje.
 err_too_many	Imizamo eminingi kakhulu. Zama futhi emuva kwesikhathi.
 err_invalid_phone	Sebenzisa inombolo yocingo ephelele enekhodi yezwe (isib. +91…).
 err_bad_code	Leyo khodi ye-SMS ayilungile noma iphelelwe yisikhathi.
+acct_sms_expired	Iseshini ye-SMS iphelile — cela ikhodi entsha.
+acct_auth_timeout	Akukwazekanga ukufinyelela amasevisi okungena. Hlola uxhumano lwakho lwe-inthanethi bese uvuselela ikhasi.
 err_generic	Kukhona okungahambanga kahle.
 acct_no_email	(ayikho i-imeyili)
 acct_email_verified	I-imeyili iqinisekisiwe
@@ -119,3 +121,6 @@ acct_email_unverified	I-imeyili ayikaqinisekiswa — bheka ibhokisi lakho lemiya
 acct_phone_signed_in	Ungene ngefoni
 acct_you_are_in	Ungenile.
 acct_verify_sent	I-imeyili yokuqinisekisa ithunyelwe — bheka ibhokisi lakho
+lang_search_placeholder	Sesha izilimi eziyi-{n}…
+lang_search_label	Sesha izilimi
+lang_no_match	Akukho okuhambisanayo

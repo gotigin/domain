@@ -77,7 +77,7 @@ valid_to	ໃຊ້​ໄດ້​ເຖິງ 23 ມິຖຸນາ 2036
 registered_office	ຫ້ອງການ​ລົງທະບຽນ
 directors	ຜູ້​ອຳນວຍການ
 contact	ຕິດຕໍ່
-find_it	Memon ໝາຍເຖິງ «ຊອກ​ໃຫ້​ພົບ» · ອ່ານ go-tee-geen
+find_it	Memon ໝາຍເຖິງ «ຊອກ​ໃຫ້​ພົບ» · ອ່ານ go⁠-⁠tee⁠-⁠geen
 brands_line	ລະບົບ​ທຸລະກິດ · ເຄື່ອງມື​ແລະ​ແອັບ · ສື່ສານ
 account	ບັນຊີ
 acct_page_title	ບັນຊີ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ວິທີ​ເຂົ້າສູ່​ລະບົບ​ນ�
 err_too_many	ລອງ​ຫຼາຍເທື່ອ​ເກີນໄປ ກະລຸນາ​ລອງ​ໃໝ່​ພາຍຫຼັງ
 err_invalid_phone	ໃຊ້​ເບີ​ໂທລະສັບ​ເຕັມ​ພ້ອມ​ລະຫັດ​ປະເທດ (ເຊັ່ນ +91…)
 err_bad_code	ລະຫັດ SMS ບໍ່​ຖືກຕ້ອງ ຫຼື ໝົດ​ອາຍຸ​ແລ້ວ
+acct_sms_expired	ເຊດ​ຊັນ SMS ໝົດ​ອາຍຸ​ແລ້ວ — ຂໍ​ລະຫັດ​ໃໝ່.
+acct_auth_timeout	ບໍ່​ສາມາດ​ເຊື່ອມ​ຕໍ່​ກັບ​ບໍລິການ​ເຂົ້າສູ່​ລະບົບ​ໄດ້ ກະລຸນາ​ກວດສອບ​ການເຊື່ອມ​ຕໍ່​ອິນ​ເຕີ​ເນັດ ແລ້ວ​ໂຫຼດໜ້າ​ນີ້​ໃໝ່
 err_generic	ເກີດ​ຂໍ້​ຜິດພາດ
 acct_no_email	(ບໍ່ມີ​ອີ​ເມວ)
 acct_email_verified	ຢືນຢັນ​ອີ​ເມວ​ແລ້ວ
@@ -119,3 +121,6 @@ acct_email_unverified	ຍັງ​ບໍ່ໄດ້​ຢືນຢັນ​ອ�
 acct_phone_signed_in	ເຂົ້າສູ່​ລະບົບ​ດ້ວຍ​ໂທລະສັບ​ແລ້ວ
 acct_you_are_in	ທ່ານ​ເຂົ້າສູ່​ລະບົບ​ແລ້ວ
 acct_verify_sent	ອີ​ເມວ​ຢືນຢັນ​ສົ່ງ​ແລ້ວ — ເບິ່ງ​ກ່ອງ​ຈົດໝາຍ
+lang_search_placeholder	ຄົ້ນຫາ​ຈາກ {n} ພາສາ…
+lang_search_label	ຄົ້ນຫາ​ພາສາ
+lang_no_match	ບໍ່ມີ​ພາສາ​ທີ່​ກົງກັນ

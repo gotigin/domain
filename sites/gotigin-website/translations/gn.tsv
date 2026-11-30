@@ -14,24 +14,24 @@ email	Ñandutiveve
 trademark	TERAÑEMI
 window_title	Gotigin — Moõpa tembiporu ojuajú ojejuhúvare
 slogan	Moõpa tembiporu ojuajú ojejuhúvare.
-hero_lede	Software diario pa negocios y uso personal — gratis en tus dispositivos.
-promise	PROMISE
-promise_title	Productos completos. Gratis de usar.
-promise_lede	Descargá i corré el producto completo sin costo. Cobramos solo por servicios opcionales que elegís.
-promise_free_title	Gratis localmente
-promise_free_body	El producto completo en tus dispositivos se queda gratis. Sin muro de pago en la herramienta central.
-promise_ads_title	Sin anuncios forzados
-promise_ads_body	Usá el software sin anuncios que interrumpen tu trabajo.
-promise_charge_title	Pagá por servicios
-promise_charge_body	Nube opcional, demos, visitas y asistencia — solo cuando los pedís.
-promise_open_title	Abierto donde se publica
-promise_open_body	Código público bajo github.com/gotigin. Local y LAN siguen funcionando sin conexión.
-built_with	CONSTRUIDO CON
-tech_title	Rust y Makepad
-tech_lede	La mayoría de los productos de Gotigin están escritos en Rust. Las GUIs usan Makepad para apps rápidas y sitios web en escritorio, móvil y la web.
-tech_rust_body	Seguro, rápido y confiable — construido para software que maneja trabajo real cada día.
-tech_makepad_body	Una pila de UI en Rust para apps nativas y sitios wasm — eficiente y primero local.
-close_lede	Productos gratis. Servicios opcionales.
+hero_lede	Software ára ha ára g̃uarã, ñemuha ha jeporu tapicháre — reiete ne tembiporúpe.
+promise	ÑE’ẼME’Ẽ
+promise_title	Mba’e henyhẽva. Eiporu reiete.
+promise_lede	Emboguejy ha emomba’apo mba’e henyhẽva reiete. Rojerure hepy umi mba’epytyvõ reiporavóvare añoite.
+promise_free_title	Reiete ne tembiporúpe
+promise_free_body	Mba’e henyhẽva ne tembiporúpe opyta reiete. Ndaipóri jehepyme’ẽ tembiporu tenondeguápe.
+promise_ads_title	Ndaipóri ñemoherakuã ojejopýva
+promise_ads_body	Eiporu software ñemoherakuã’ỹre ombotapykuéva nde rembiapo.
+promise_charge_title	Ehepyme’ẽ mba’epytyvõre
+promise_charge_body	Cloud, jehechauka, jeho ha pytyvõ reiporavóramo — rejerure jave añoite.
+promise_open_title	Ipe’apyre oñemoherakuãhápe
+promise_open_body	Ñongatuha opavavépe g̃uarã. Local ha LAN omba’apo meme ñanduti’ỹre.
+built_with	OJEJAPÓVA KO’ÃVA REHE
+tech_title	Rust ha Makepad
+tech_lede	Gotigin mba’e hetavéva ojehai Rust-pe. GUI oiporu Makepad aplikasión ha ñanduti renda pya’éva g̃uarã, mesa ári, pumbyrýpe ha ñandutípe.
+tech_rust_body	Tekorosã, pya’e ha jeroviapy — ojejapo software omba’apóva tembiapo añeteguáre ára ha ára.
+tech_makepad_body	Peteĩ Rust UI aplikasión nativa ha wasm renda g̃uarã — pya’e ha local tenonde.
+close_lede	Mba’e reiete. Mba’epytyvõ reiporavóramo.
 brands	TERAÑEMI KUÉRA
 brand	TERAÑEMI
 product	MBA'E
@@ -77,7 +77,7 @@ valid_to	Oiko 23 Jasypoteĩ 2036 peve
 registered_office	Róga jehaipyréva
 directors	Motenondehára
 contact	Ñe'ẽmondo
-find_it	Memon he'iséva «ejuhu» · oñe'ẽ go-tee-geen
+find_it	Memon he'iséva «ejuhu» · oñe'ẽ go⁠-⁠tee⁠-⁠geen
 brands_line	Apopyvusu viru · tembiporu ha tembipuru'i · ñe'ẽmondo
 account	Kuénta
 acct_page_title	Kuénta — Gotigin
@@ -112,10 +112,15 @@ err_not_allowed	Upe jeike rape noñemyendýi gueteri.
 err_too_many	Heta ñeha’ã. Eha’ã jey upéi.
 err_invalid_phone	Eiporu pumbyry papapy henyhẽva tetã papapy ndive (techapyrã +91…).
 err_bad_code	Upe SMS papapy ndaha’éi hekopete térã opáma.
+acct_sms_expired	SMS aravo opáma — ejerure peteĩ papapy pyahu.
+acct_auth_timeout	Ndaikatúi ojehupyty jeike mba’epytyvõ. Ehecha nde ñanduti ñembojoaju ha embopyahu ko kuatiarogue.
 err_generic	Oiko peteĩ mba’e vai.
 acct_no_email	(ndaipóri ñanduti veve)
 acct_email_verified	Ñandutiveve oñemoneĩma
 acct_email_unverified	Ñandutiveve noñemoneĩri gueteri — ehecha nde marandu ryru
 acct_phone_signed_in	Reike pumbyry rupive
 acct_you_are_in	Reikéma.
-acct_verify_sent	Oñemondo ñanduti veve ñemoneĩ — ehecha nde kasilla
+acct_verify_sent	Oñemondo ñanduti veve ñemoneĩ — ehecha nde marandu ryru
+lang_search_placeholder	Eheka {n} ñe’ẽ apytépe…
+lang_search_label	Eheka ñe’ẽ
+lang_no_match	Ndaipóri ojojoguáva

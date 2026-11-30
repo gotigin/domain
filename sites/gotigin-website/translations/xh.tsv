@@ -77,7 +77,7 @@ valid_to	Isebenza de kube ngomhla we-23 Juni 2036
 registered_office	Iofisi ebhalisiweyo
 directors	Abalawuli
 contact	Unxibelelwano
-find_it	I-Memon yokuba «yifumane» · kuthethwa go-tee-geen
+find_it	I-Memon yokuba «yifumane» · kuthethwa go⁠-⁠tee⁠-⁠geen
 brands_line	Iinkqubo zeshishini · izixhobo nee-app · unxibelelwano
 account	I-akhawunti
 acct_page_title	I-akhawunti — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Loo ndlela yokungena ayikavulwa okwangoku.
 err_too_many	Iinzame ezininzi kakhulu. Zama kwakhona kamva.
 err_invalid_phone	Sebenzisa inombolo yefowuni epheleleyo enekhowudi yelizwe (umz. +91…).
 err_bad_code	Loo khowudi ye-SMS ayichanekanga okanye iphelelwe lixesha.
+acct_sms_expired	Iseshoni ye-SMS iphelile — cela ikhowudi entsha.
+acct_auth_timeout	Akukwazekanga ukufikelela kwiinkonzo zokungena. Khangela uqhagamshelo lwakho lwe-intanethi uze uhlaziye iphepha.
 err_generic	Kukho into engahambanga kakuhle.
 acct_no_email	(akukho i-imeyile)
 acct_email_verified	I-imeyile iqinisekisiwe
@@ -119,3 +121,6 @@ acct_email_unverified	I-imeyile ayikaqinisekiswa — jonga ibhokisi lakho lemiya
 acct_phone_signed_in	Ungene ngefowuni
 acct_you_are_in	Ungenile.
 acct_verify_sent	I-imeyile yokuqinisekisa ithunyelwe — jonga ibhokisi yakho
+lang_search_placeholder	Khangela iilwimi ezili-{n}…
+lang_search_label	Khangela iilwimi
+lang_no_match	Akukho nto ihambelanayo

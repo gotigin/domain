@@ -70,6 +70,12 @@
 }
 
 .site-lang-chrome { position: relative; }
+/* The Makepad home's <body> sets no font, so the float picker would fall back
+   to the browser default (a serif). Same stack as legal.css's body. */
+#site-lang-float,
+.site-lang-pop {
+  font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+}
 .site-lang-pop {
   position: absolute;
   top: calc(100% + 0.35rem);

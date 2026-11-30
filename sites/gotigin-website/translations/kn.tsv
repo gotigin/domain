@@ -77,7 +77,7 @@ valid_to	23 ಜೂನ್ 2036 ರವರೆಗೆ ಮಾನ್ಯ
 registered_office	ನೋಂದಾಯಿತ ಕಚೇರಿ
 directors	ನಿರ್ದೇಶಕರು
 contact	ಸಂಪರ್ಕ
-find_it	Memon ನಲ್ಲಿ «ಅದನ್ನು ಹುಡುಕಿ» · ಉಚ್ಚಾರ go-tee-geen
+find_it	Memon ನಲ್ಲಿ «ಅದನ್ನು ಹುಡುಕಿ» · ಉಚ್ಚಾರ go⁠-⁠tee⁠-⁠geen
 brands_line	ವ್ಯಾಪಾರ ವ್ಯವಸ್ಥೆಗಳು · ಉಪಕರಣಗಳು ಮತ್ತು ಅಪ್ಲಿಕೇಶನ್‌ಗಳು · ಸಂವಹನ
 account	ಖಾತೆ
 acct_page_title	ಖಾತೆ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ಆ ಸೈನ್-ಇನ್ ವಿಧಾನ ಇನ್ನೂ ಸ�
 err_too_many	ತುಂಬಾ ಪ್ರಯತ್ನಗಳು. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.
 err_invalid_phone	ದೇಶದ ಕೋಡ್‌ನೊಂದಿಗೆ ಪೂರ್ಣ ಫೋನ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ (ಉದಾ. +91…).
 err_bad_code	ಆ SMS ಕೋಡ್ ತಪ್ಪಾಗಿದೆ ಅಥವಾ ಅವಧಿ ಮುಗಿದಿದೆ.
+acct_sms_expired	SMS ಸೆಷನ್ ಅವಧಿ ಮುಗಿದಿದೆ — ಹೊಸ ಕೋಡ್ ಕೇಳಿ.
+acct_auth_timeout	ಸೈನ್-ಇನ್ ಸೇವೆಗಳನ್ನು ತಲುಪಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ. ನಿಮ್ಮ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕವನ್ನು ಪರಿಶೀಲಿಸಿ, ಪುಟವನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ.
 err_generic	ಏನೋ ತಪ್ಪಾಯಿತು.
 acct_no_email	(ಇಮೇಲ್ ಇಲ್ಲ)
 acct_email_verified	ಇಮೇಲ್ ಪರಿಶೀಲಿಸಲಾಗಿದೆ
@@ -119,3 +121,6 @@ acct_email_unverified	ಇಮೇಲ್ ಇನ್ನೂ ಪರಿಶೀಲಿಸ�
 acct_phone_signed_in	ಫೋನ್ ಮೂಲಕ ಸೈನ್ ಇನ್ ಆಗಿದೆ
 acct_you_are_in	ನೀವು ಸೈನ್ ಇನ್ ಆಗಿದ್ದೀರಿ.
 acct_verify_sent	ಪರಿಶೀಲನಾ ಇಮೇಲ್ ಕಳುಹಿಸಲಾಗಿದೆ — ನಿಮ್ಮ ಇನ್‌ಬಾಕ್ಸ್ ನೋಡಿ
+lang_search_placeholder	{n} ಭಾಷೆಗಳಲ್ಲಿ ಹುಡುಕಿ…
+lang_search_label	ಭಾಷೆಗಳನ್ನು ಹುಡುಕಿ
+lang_no_match	ಯಾವುದೂ ಹೊಂದುವುದಿಲ್ಲ

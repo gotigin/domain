@@ -30,8 +30,13 @@ if [[ "$DO_BUILD" -eq 1 ]]; then
   echo "1/3 Build Makepad wasm (gotigin-website, release)"
   (
     cd "$ROOT"
+    # -Z trim-paths: panic locations and file!() say /rustc/<hash>/library/…,
+    # /cargo/registry/<id>/<crate>-<version>/… or a workspace-relative path,
+    # never $HOME/.rustup or $HOME/.cargo (cargo-makepad sets RUSTFLAGS itself;
+    # arguments after `build` reach cargo as they are).
     cargo run -q --manifest-path vendor/makepad-full/tools/cargo_makepad/Cargo.toml -- \
-      wasm --no-threads --strip build -p gotigin-website --release
+      wasm --no-threads --strip build -p gotigin-website --release \
+      -Z trim-paths --config 'profile.release.trim-paths="object"'
   )
 fi
 

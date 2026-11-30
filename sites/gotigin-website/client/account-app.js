@@ -38,6 +38,11 @@ let confirmationResult = null;
 let recaptcha = null;
 let lastErr = null;
 
+// Error code of the notice shown when Firebase Auth has not answered in 12 s.
+const AUTH_TIMEOUT = "site/auth-timeout";
+// …and of the one shown when the SMS step has no live session to confirm.
+const SMS_EXPIRED = "site/sms-expired";
+
 const authNavTimers = new Set();
 let authStateReady = false;
 let authBootTimer = null;
@@ -84,12 +89,7 @@ function installAuthStateObserver() {
       if (authStateReady) return;
       authStateReady = true;
       clearAuthBootTimer();
-      reportError({
-        message: T(
-          "acct_auth_timeout",
-          "Could not reach sign-in services. Check your connection and refresh."
-        ),
-      });
+      reportError({ code: AUTH_TIMEOUT });
       setBusy(false);
       renderSession(auth.currentUser);
     }, 12000)
@@ -99,6 +99,9 @@ function installAuthStateObserver() {
     auth,
     (user) => {
       onAuthObserverReady();
+      // Auth answered after the 12 s notice (a slow mobile network): sign-in
+      // works after all, so the "refresh" notice must not stay beside it.
+      if (lastErr?.code === AUTH_TIMEOUT) reportError(null);
       try {
         renderSession(user);
       } catch (_) {
@@ -140,7 +143,19 @@ function setBusy(busy) {
   });
 }
 
-function friendlyError(err) {
+/** Firebase could not reach its servers, or the browser is offline: the
+ * visitor's connection, not their input. A script the SDK loads itself
+ * (reCAPTCHA, Google's API loader) that fails to load comes back as
+ * auth/internal-error carrying the script's error event as customData. */
+function isNetworkError(err) {
+  const code = err?.code || "";
+  if (code === "auth/network-request-failed" || code === "auth/timeout") return true;
+  if (typeof navigator !== "undefined" && navigator.onLine === false) return true;
+  return code === "auth/internal-error" && typeof Event !== "undefined" && err?.customData instanceof Event;
+}
+
+/** `log: false` when the same error is only painted again (language switch). */
+function friendlyError(err, { log = true } = {}) {
   const code = err?.code || "";
   const map = {
     "auth/invalid-email": T("err_invalid_email", "Enter a valid email address."),
@@ -154,8 +169,26 @@ function friendlyError(err) {
     "auth/too-many-requests": T("err_too_many", "Too many attempts. Try again later."),
     "auth/invalid-phone-number": T("err_invalid_phone", "Use a full phone number with country code (e.g. +91…)."),
     "auth/invalid-verification-code": T("err_bad_code", "That SMS code is wrong or expired."),
+    // Other codes Firebase uses for the same visitor mistakes.
+    "auth/missing-password": T("err_weak_password", "Use a password with at least 6 characters."),
+    "auth/missing-phone-number": T("err_invalid_phone", "Use a full phone number with country code (e.g. +91…)."),
+    "auth/missing-verification-code": T("err_bad_code", "That SMS code is wrong or expired."),
+    "auth/code-expired": T("err_bad_code", "That SMS code is wrong or expired."),
+    "auth/quota-exceeded": T("err_too_many", "Too many attempts. Try again later."),
+    [AUTH_TIMEOUT]: T(
+      "acct_auth_timeout",
+      "Could not reach sign-in services. Check your connection and refresh."
+    ),
+    [SMS_EXPIRED]: T("acct_sms_expired", "SMS session expired — request a new code."),
   };
-  return map[code] || err?.message || T("err_generic", "Something went wrong.");
+  if (map[code]) return map[code];
+  // Anything else: the SDK's own text ("Firebase: Error (auth/…).") is
+  // English developer detail. The console keeps it for support; the
+  // visitor reads a sentence in their language.
+  if (log) console.warn("account auth error:", code || "(no code)", err?.message || err);
+  return isNetworkError(err)
+    ? T("acct_auth_timeout", "Could not reach sign-in services. Check your connection and refresh.")
+    : T("err_generic", "Something went wrong.");
 }
 
 function renderSession(user) {
@@ -277,9 +310,7 @@ async function confirmSms(e) {
   e.preventDefault();
   reportError(null);
   if (!confirmationResult) {
-    reportError({
-      message: T("acct_sms_expired", "SMS session expired — request a new code."),
-    });
+    reportError({ code: SMS_EXPIRED });
     if (els.phoneStep) els.phoneStep.hidden = false;
     if (els.smsStep) els.smsStep.hidden = true;
     return;
@@ -347,7 +378,7 @@ function wire() {
 
   window.addEventListener("site:i18n", () => {
     renderSession(auth.currentUser);
-    if (lastErr) showError(friendlyError(lastErr));
+    if (lastErr) showError(friendlyError(lastErr, { log: false }));
   });
 }
 

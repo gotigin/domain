@@ -1,6 +1,6 @@
 # Kokborok — ককবরক (trp). key<TAB>text in locale.rs EN order. Untranslated rows are the English source until rewritten. Keep {placeholders}. \n = line break.
 menu	মেনু
-close	বন্ধ খা
+close	বন্ধ খাইদি
 home	নোক
 about	চুংনি বাগৈ
 privacy	গোপনীয়তা
@@ -14,74 +14,74 @@ email	ইমেইল
 trademark	ট্রেডমার্ক
 window_title	Gotigin — তেকনোলজি আবিষ্কার বাহাইনা জাগা
 slogan	তেকনোলজি আবিষ্কার বাহাইনা জাগা.
-hero_lede	ব্যবসা আৰু ব্যক্তিগত ব্যৱহাৰৰ বাবে দৈনন্দিন সফটৱেৰ — আপোনাৰ ডিভাইচত মুক্ত।
-promise	সমৰ্থন কৰা হ'ল
-promise_title	পূৰ্ণ পণ্য। ব্যৱহাৰৰ বাবে মুক্ত।
-promise_lede	কোনো খৰচ নকৰাকৈ সম্পূৰ্ণ পণ্যটো ডাউনলোড কৰি চলাওক। আমি কেৱল আপুনি নিৰ্বাচিত অপ্ৰয়োজনীয় সেৱাবোৰৰ বাবেহে অৰ্থপূৰ্ণ আয় কৰোঁ।
-promise_free_title	স্থানীয়ভাৱে মুক্ত
-promise_free_body	আপোনাৰ ডিভাইচত পূৰ্ণ পণ্যটো মুক্ত হৈ থাকিব। মূল টুলত কোনো পেমৱল নেই।
-promise_ads_title	অপ্ৰয়োজনীয় বিজ্ঞাপন নাই
-promise_ads_body	আপোনাৰ কাম ব্যাহত কৰা কোনো বিজ্ঞাপনহীন সফটৱেৰ ব্যৱহাৰ কৰক।
-promise_charge_title	সেৱাবোৰৰ বাবে পৰিশোধ কৰক
-promise_charge_body	অপ্ৰয়োজনীয় মেঘ, ডেম' ভিজিট আৰু সহায় — কেৱল যেতিয়া আপুনি বিচাৰে।
-promise_open_title	প্ৰকাশিত ঠাইত ওপেন
-promise_open_body	github.com/gotigin ত পাবলিক কোড। স্থানীয় আৰু LAN অফলাইন কাম কৰি থাকে।
-built_with	নিৰ্মিত হৈছে
-tech_title	Rust আৰু Makepad
-tech_lede	বেশীভাগম Gotigin পণ্য Rust ত লিখা হয়। GUIs-য়ে Makepad ব্যৱহাৰ কৰে দ্ৰুত অৱয়োগ আৰু ওয়েবছাইটৰ বাবে, ডেক্সটপ, ম'বাইল আৰু ওয়েবত।
-tech_rust_body	নিৰাপদ, দ্ৰুত আৰু নিৰ্ভৰযোগ্য — দৈনন্দিন প্ৰকৃত কামৰ বাবে সফটৱেৰ নিৰ্মিত।
-tech_makepad_body	মূল Rust UI স্টেক স্থানীয় অৱয়োগ আৰু wasm সাইটৰ বাবে — দক্ষ আৰু স্থানীয়-প্ৰধান।
-close_lede	পণ্য মুক্ত। সেৱাবোৰ অপ্ৰয়োজনীয়।
-brands	ব্র্যান্ড
+hero_lede	ব্যবসা আর নিজ মানমানি নি বাগৱি জত সাল নি সফটওয়্যার — নৗনি ডিভাইসও দাম কৗরৗই।
+promise	কক রৗমানি
+promise_title	পুরা প্রোডাক্ট রোক। মানমানি দাম কৗরৗই।
+promise_lede	পুরা প্রোডাক্ট দাম কৗরৗই ডাউনলোড খাইদি আর চালাইদি। নৗং বাছাই খাইমানি মন খে সার্ভিস রোক নি বাগৱি সে চুং দাম লাও।
+promise_free_title	নৗনি ডিভাইসও দাম কৗরৗই
+promise_free_body	নৗনি ডিভাইসও পুরা প্রোডাক্ট দাম কৗরৗই তংও। মূল টুলও পেওয়াল কৗরৗই।
+promise_ads_title	জোর খাইমানি বিজ্ঞাপন কৗরৗই
+promise_ads_body	নৗনি সামুংও বাধা রৗমানি বিজ্ঞাপন কৗরৗই সফটওয়্যার মানদি।
+promise_charge_title	সার্ভিস নি বাগৱি দাম রৗদি
+promise_charge_body	মন খে ক্লাউড, ডেমো, নাইথাংমানি আর দাহাই — নৗং সুংখে সে।
+promise_open_title	প্রকাশ খাইজাক জাগাও খোলা
+promise_open_body	পাবলিক রিপোজিটরি রোক। লোকাল আর LAN ইন্টারনেট কৗরৗইখেও সামুং খাইতংও।
+built_with	বো বাই খলাইজাক
+tech_title	Rust আর Makepad
+tech_lede	Gotigin নি বেশি ভাগ প্রোডাক্ট Rust ও সুইজাক। GUI রোক ডেস্কটপ, মোবাইল আর ওয়েবও তুরুক এপ আর ওয়েবসাইট নি বাগৱি Makepad মানও।
+tech_rust_body	নিরাপদ, তুরুক আর বিশ্বাস খাইনাই — জত সাল সত্যি সামুং খাইনাই সফটওয়্যার নি বাগৱি খলাইজাক।
+tech_makepad_body	নেটিভ এপ আর wasm সাইট নি বাগৱি কাইসা Rust UI স্টেক — তুরুক আর লোকাল আগে।
+close_lede	প্রোডাক্ট দাম কৗরৗই। সার্ভিস মন খে।
+brands	ব্র্যান্ড রোক
 brand	ব্র্যান্ড
-product	উৎপাদন
-kumkaj_blurb	ব্যবসায় চালনা পদ্ধতি.
-khaynjo_blurb	খাবার নোকনি OS. মেজ, KOT, বিল, দিননি সমাপ্তি.
-moklanjo_blurb	কুরিয়ার মেজ. বুকিং, পক্ষ, দিননি বই.
-kirano_blurb	Kirana. তালিকা, স্টক, khata, GST নগদ রসিদ.
-tabiyat_blurb	ওষুধ কাউন্টার. ব্যাচ, মেয়াদ, স্টক, GST বিল.
-wadhu_blurb	Memon মানে «বেশি». সরঞ্জাম · অ্যাপ · বেশি.
-wadhu_note	আবার ব্যবহার সরঞ্জাম, ইউটিল বই অ্যাপ. বার্তাবাহক নংগা.
-sms_gateway_blurb	SIM বার্তা, আগে Android. LAN বই Bluetooth বিনামূল্যে ওং.
-sms_relay_blurb	জোড়া গেটওয়েনি লাগি ঐচ্ছিক ইন্টারনেট স্তর.
-connect_blurb	WhatsApp Cloud API নি সেতু.
-ghalbol_blurb	যোগাযোগনি উৎপাদন.
-ghalbol_app_blurb	গোপন বার্তাবাহক.
-pages	পাতা
-company_pages	কোম্পানিনি পাতা
+product	প্রোডাক্ট
+kumkaj_blurb	বিজনেস অপারেটিং সিস্টেম রোক।
+khaynjo_blurb	রেস্টুরেন্ট OS। মেজা, KOT, বিল, সাল উংখা।
+moklanjo_blurb	কুরিয়ার ডেস্ক। বুকিং, বরক, সালনি বিজাপ।
+kirano_blurb	Kirana। ক্যাটালগ, স্টক, khata, GST ক্যাশ মেমো।
+tabiyat_blurb	ফার্মেসি কাউন্টার। ব্যাচ, মেয়াদ, স্টক, GST বিল।
+wadhu_blurb	Memon ককও «বেশি»। টুল · এপ · বেশি।
+wadhu_note	ফিন মানমানি টুল, ইউটিল আর এপ রোক। মেসেঞ্জার কৗরৗই।
+sms_gateway_blurb	Android আগে SIM মেসেজ। LAN আর Bluetooth দাম কৗরৗই তংও।
+sms_relay_blurb	জোড়া খাইমানি গেটওয়ে নি বাগৱি মন খে ইন্টারনেট স্তর।
+connect_blurb	WhatsApp Cloud API নি সেতু।
+ghalbol_blurb	যোগাযোগ নি প্রোডাক্ট রোক।
+ghalbol_app_blurb	গোপন মেসেঞ্জার।
+pages	পাতা রোক
+company_pages	কোম্পানি নি পাতা রোক
 page	পাতা
-privacy_blurb	কোম্পানিনি গোপনীয়তা নীতি.
-terms_blurb	gotigin.com ব্যবহারনি নিয়ম.
-cancellation_blurb	বাতিল বই ফেরত নীতি.
+privacy_blurb	কোম্পানি নি গোপনীয়তা নীতি।
+terms_blurb	gotigin.com মানমানি নি শর্ত রোক।
+cancellation_blurb	বাতিল আর রাং ফিরৗই রৗমানি নি নিয়ম।
 data_deletion	ডেটা ফাংনাই
-deletion_blurb	ফাংনাই কৈলামতে খাব.
-support_blurb	ইমেইল, ফোন বই উৎপাদন থাংনা পথ.
-help_blurb	নাম, উৎপাদন বই সাইট.
-about_blurb	কোম্পানিনি নিবন্ধন বই যোগাযোগ.
-cookies	কুকি
-cookies_blurb	gotigin.com ও কুকি.
+deletion_blurb	ফাংনাই বাহাই সুংনাই।
+support_blurb	ইমেইল, ফোন আর প্রোডাক্ট নি লামা।
+help_blurb	মুং রোক, প্রোডাক্ট রোক আর সাইট রোক।
+about_blurb	কোম্পানি নি রেজিস্ট্রেশন আর যোগাযোগ।
+cookies	কুকি রোক
+cookies_blurb	gotigin.com ও কুকি রোক।
 security	নিরাপত্তা
-security_blurb	দুর্বলতা কৈলামতে জানাইব.
+security_blurb	দুর্বলতা বাহাই খবর রৗনাই।
 company	কোম্পানি
-company_lede	ব্যক্তিগত সীমিত কোম্পানি. Dhoraji, Gujarat. স্থাপনা 24 জুন 2026.
-registration	নিবন্ধন
+company_lede	প্রাইভেট লিমিটেড কোম্পানি। Dhoraji, Gujarat। 24 জুন 2026 ও গঠন খাইজাক।
+registration	রেজিস্ট্রেশন
 cin	CIN
-incorporated	স্থাপনা 24 জুন 2026
+incorporated	24 জুন 2026 ও গঠন খাইজাক
 share_capital	শেয়ার মূলধন ₹1,00,000
-limited_by_shares	শেয়ারনি সীমিত · Gujarat
-tax	কর
-gst_regular	GST সাধারণ · 04 জুলাই 2026 থাং
+limited_by_shares	শেয়ার বাই সীমিত · Gujarat
+tax	ট্যাক্স
+gst_regular	GST রেগুলার · 04 জুলাই 2026 নি
 recognition	স্বীকৃতি
-issued	জারি 08 জুলাই 2026
-valid_to	23 জুন 2036 থাং বৈধ
-registered_office	নিবন্ধিত অফিস
-directors	পরিচালক
+issued	08 জুলাই 2026 ও রৗজাক
+valid_to	23 জুন 2036 সিম বৈধ
+registered_office	রেজিস্টার্ড অফিস
+directors	ডিরেক্টর রোক
 contact	যোগাযোগ
-find_it	Memon মানে «নাং» · উচ্চারণ go-tee-geen
-brands_line	ব্যবসা পদ্ধতি · সরঞ্জাম বই অ্যাপ · যোগাযোগ
+find_it	Memon ককও «নাইসিদি» · সানমানি go⁠-⁠tee⁠-⁠geen
+brands_line	বিজনেস সিস্টেম · টুল আর এপ · যোগাযোগ
 account	খাতা
 acct_page_title	খাতা — Gotigin
-acct_lede	Gotigin কোম্পানি সাইটনি সুবিধা লাগি লগইন খা. উৎপাদন সাইটও ওংনা বিকল্প — ইমেইল, প্রদানকারী নংগা ফোন.
+acct_lede	Gotigin কোম্পানি সাইট নি সুবিধা নি বাগৱি সাইন ইন খাইদি। প্রোডাক্ট সাইট রোক বাহাই অ সে বাছাই — ইমেইল, প্রোভাইডার বা ফোন।
 acct_continue_with	ইমেইল, প্রোভাইডার বা ফোন বাই তুলাংদি।
 acct_name_optional	মুং (মন খে)
 acct_password	পাসওয়ার্ড
@@ -112,10 +112,15 @@ err_not_allowed	অ সাইন-ইন খাবাং তাবুক সি�
 err_too_many	বেশি নাইথক খাইখা। উলো ফিন নাইথক খাইদি।
 err_invalid_phone	দেশ নি কোড বাই জত ফোন নম্বর মানদি (নমুনা +91…)।
 err_bad_code	অ SMS কোড ভুল বা বিনি সময় থাংখা।
+acct_sms_expired	SMS সেশন নি সময় থাংখা — কৗতাল কোড সুংদি।
+acct_auth_timeout	সাইন-ইন সেবা বাই যোগাযোগ খাইনাই মানয়া। নৗনি ইন্টারনেট নাইউই পাতা কৗতাল খাইদি।
 err_generic	তামাবো ভুল অংখা।
-acct_no_email	(ইমেইল নংগা)
+acct_no_email	(ইমেইল কৗরৗই)
 acct_email_verified	ইমেইল যাচাই অংখা
 acct_email_unverified	ইমেইল তাবুক সিম যাচাই অংয়াখা — নৗনি ইনবক্স নাইদি
 acct_phone_signed_in	ফোন বাই সাইন ইন অংখা
 acct_you_are_in	নৗং সাইন ইন অংজাক।
-acct_verify_sent	নিশ্চিত ইমেইল পাঠাইসে — ইনবক্স নুং
+acct_verify_sent	যাচাই ইমেইল রোহোরজাক — নৗনি ইনবক্স নাইদি
+lang_search_placeholder	{n} কক নাইসিদি…
+lang_search_label	কক নাইসিদি
+lang_no_match	কক মানয়াখা

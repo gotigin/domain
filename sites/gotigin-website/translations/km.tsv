@@ -77,7 +77,7 @@ valid_to	មាន​សុពលភាព​ដល់ 23 មិថុនា 203
 registered_office	ការិយាល័យ​ចុះឈ្មោះ
 directors	នាយក
 contact	ទំនាក់ទំនង
-find_it	Memon មានន័យ «រក​ឃើញ» · អាន go-tee-geen
+find_it	Memon មានន័យ «រក​ឃើញ» · អាន go⁠-⁠tee⁠-⁠geen
 brands_line	ប្រព័ន្ធ​អាជីវកម្ម · ឧបករណ៍​និង​កម្មវិធី · ទំនាក់ទំនង
 account	គណនី
 acct_page_title	គណនី — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	វិធី​ចូល​នោះ​មិនទាន់​�
 err_too_many	ព្យាយាម​ច្រើនដង​ពេក។ សូម​ព្យាយាម​ម្ដងទៀត​នៅពេល​ក្រោយ។
 err_invalid_phone	ប្រើ​លេខទូរស័ព្ទ​ពេញ ជាមួយ​លេខ​កូដ​ប្រទេស (ឧ. +91…)។
 err_bad_code	លេខ​កូដ SMS នោះ​ខុស ឬ​ផុតកំណត់​ហើយ។
+acct_sms_expired	សម័យ SMS បាន​ផុតកំណត់ — សូម​ស្នើសុំ​កូដ​ថ្មី។
+acct_auth_timeout	មិន​អាច​ភ្ជាប់​ទៅ​សេវា​ចូល​បានទេ។ សូម​ពិនិត្យ​ការ​តភ្ជាប់​អ៊ីនធឺណិត រួច​ផ្ទុក​ទំព័រ​នេះ​ឡើងវិញ។
 err_generic	មាន​អ្វីមួយ​ខុសប្រក្រតី។
 acct_no_email	(គ្មាន​អ៊ីមែល)
 acct_email_verified	អ៊ីមែល​បាន​ផ្ទៀងផ្ទាត់
@@ -119,3 +121,6 @@ acct_email_unverified	អ៊ីមែល​មិនទាន់​បាន​�
 acct_phone_signed_in	បាន​ចូល​ដោយ​ទូរស័ព្ទ
 acct_you_are_in	អ្នក​បាន​ចូល​ហើយ។
 acct_verify_sent	អ៊ីមែល​ផ្ទៀងផ្ទាត់​បាន​ផ្ញើ — ពិនិត្យ​ប្រអប់​សំបុត្រ
+lang_search_placeholder	ស្វែងរក​ក្នុងចំណោម {n} ភាសា…
+lang_search_label	ស្វែងរក​ភាសា
+lang_no_match	គ្មាន​ភាសា​ណា​ត្រូវ​នឹង​ការស្វែងរក​ទេ

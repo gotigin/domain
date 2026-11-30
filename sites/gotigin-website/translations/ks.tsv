@@ -77,7 +77,7 @@ valid_to	23 جون 2036 تام درست
 registered_office	رجسٹرڈ دفتر
 directors	ڈائریکٹر
 contact	رابطہٕ
-find_it	Memon چھُ «لبِو» خٲطرٕ · تلفظ go-tee-geen
+find_it	Memon چھُ «لبِو» خٲطرٕ · تلفظ go⁠-⁠tee⁠-⁠geen
 brands_line	کاروباری نظام · اوزار تہٕ ایپ · رابطہٕ
 account	اکاؤنٹ
 acct_page_title	اکاؤنٹ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	یہِ سائن اِن طریقہٕ چھُنہٕ وۄنہِ تا
 err_too_many	واریاہ کوشش۔ پتہٕ دوبارٕ کوشش کٔرِو۔
 err_invalid_phone	مُلکہٕ کوڈ سٟتۍ پوٗرٕ فون نمبر استعمال کٔرِو (مثلاً +91…)۔
 err_bad_code	یہِ SMS کوڈ چھُ غلط یا میعاد ختم۔
+acct_sms_expired	ایس ایم ایس سیشن ٹھپ — نو کوڈ منگو۔
+acct_auth_timeout	سائن اِن خدمات سٟتؠ رابطہٕ ہیوٚک نہٕ سپدِتھ۔ پنُن انٹرنیٹ وُچھِو تہٕ صفحہٕ تازٕ کٔرِو۔
 err_generic	کینٛہہ گوو غلط۔
 acct_no_email	(ای میل چھُنہٕ)
 acct_email_verified	ای میل تصدیق شُدہ
@@ -119,3 +121,6 @@ acct_email_unverified	ای میل چھےٚ نہٕ وۄنہِ تام تصدیق �
 acct_phone_signed_in	فونس سٟتۍ سائن اِن
 acct_you_are_in	توٚہۍ چھِو سائن اِن۔
 acct_verify_sent	تصدیقی ای میل سوزِو — پنُن اِن باکس وُچھِو
+lang_search_placeholder	{n} زبانن منٛز ژھارِو…
+lang_search_label	زبانہٕ ژھارِو
+lang_no_match	کانٛہہ زبان چھےنہٕ میلان

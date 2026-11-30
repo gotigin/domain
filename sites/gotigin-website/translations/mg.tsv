@@ -15,7 +15,7 @@ trademark	MARIKA
 window_title	Gotigin — Izay ihaonan'ny teknolojia sy ny fahitana
 slogan	Izay ihaonan'ny teknolojia sy ny fahitana.
 hero_lede	Logofa ho an'ny asa sy ny fampiasana ara-persôna — tsy misy vidiny amin'ny alalan'ny toeranao.
-promise	PROMISE
+promise	FAMPANANTENANA
 promise_title	Volafovoana manontolo. Ampiasaina tsy misy vidiny.
 promise_lede	Manao fividianana sy mampiasa ny vokatra manontolo tsy misy vidiny. Mety hianarana tanana noho ny serivisy ara-pilambena izay efa nandeha anao.
 promise_free_title	Tsy misy vidiny ao amin'ny toeranao
@@ -77,7 +77,7 @@ valid_to	Manan-kery hatramin'ny 23 Jona 2036
 registered_office	Birao voasoratra anarana
 directors	Tale
 contact	Fifandraisana
-find_it	Memon midika «tadiavo» · tononina go-tee-geen
+find_it	Memon midika «tadiavo» · tononina go⁠-⁠tee⁠-⁠geen
 brands_line	Rafitra raharaham-barotra · fitaovana sy fampiharana · fifandraisana
 account	Kaonty
 acct_page_title	Kaonty — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Mbola tsy alefa io fomba fidirana io.
 err_too_many	Andrana be loatra. Andramo indray any aoriana.
 err_invalid_phone	Ampiasao ny laharana finday feno miaraka amin’ny kaodin’ny firenena (ohatra +91…).
 err_bad_code	Diso na lany daty io kaody SMS io.
+acct_sms_expired	Tapitra ny session SMS — angataho kaody vaovao.
+acct_auth_timeout	Tsy tratra ny serivisy fidirana. Hamarino ny fifandraisanao amin’ny internet ary avaozy ny pejy.
 err_generic	Nisy zavatra tsy nety.
 acct_no_email	(tsy misy mailaka)
 acct_email_verified	Voamarina ny mailaka
@@ -119,3 +121,6 @@ acct_email_unverified	Mbola tsy voamarina ny mailaka — jereo ny boaty fandrais
 acct_phone_signed_in	Tafiditra tamin’ny finday
 acct_you_are_in	Tafiditra ianao.
 acct_verify_sent	Nalefa ny mailaka fanamarinana — jereo ny boaty fandraisanao
+lang_search_placeholder	Karohy amin’ny fiteny {n}…
+lang_search_label	Karohy fiteny
+lang_no_match	Tsy misy mifanaraka

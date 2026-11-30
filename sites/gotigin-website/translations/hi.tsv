@@ -112,6 +112,8 @@ err_not_allowed	यह साइन-इन तरीका अभी चाल�
 err_too_many	बहुत अधिक प्रयास। बाद में फिर कोशिश करें।
 err_invalid_phone	देश कोड के साथ पूरा फोन नंबर लिखें (जैसे +91…)।
 err_bad_code	वह SMS कोड गलत है या खत्म हो चुका है।
+acct_sms_expired	एसएमएस सत्र समाप्त हो गया — नया कोड मँगवाएँ।
+acct_auth_timeout	साइन-इन सेवाओं से संपर्क नहीं हो सका। अपना इंटरनेट जाँचें और पेज ताज़ा करें।
 err_generic	कुछ गड़बड़ हो गई।
 acct_no_email	(ईमेल नहीं)
 acct_email_verified	ईमेल सत्यापित है
@@ -119,3 +121,6 @@ acct_email_unverified	ईमेल अभी सत्यापित नही�
 acct_phone_signed_in	फोन से साइन इन
 acct_you_are_in	आप साइन इन हैं।
 acct_verify_sent	सत्यापन ईमेल भेज दिया — इनबॉक्स देखें
+lang_search_placeholder	{n} भाषाओं में खोजें…
+lang_search_label	भाषाएँ खोजें
+lang_no_match	कोई मेल नहीं मिला

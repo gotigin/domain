@@ -77,7 +77,7 @@ valid_to	Ισχύει έως 23 Ιουνίου 2036
 registered_office	Έδρα
 directors	Διευθυντές
 contact	Επικοινωνία
-find_it	Memon για «βρες το» · προφέρεται go-tee-geen
+find_it	Memon για «βρες το» · προφέρεται go⁠-⁠tee⁠-⁠geen
 brands_line	Συστήματα επιχείρησης · εργαλεία και εφαρμογές · επικοινωνία
 account	Λογαριασμός
 acct_page_title	Λογαριασμός — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Αυτός ο τρόπος σύνδεσης δεν έχει εν
 err_too_many	Πάρα πολλές προσπάθειες. Δοκιμάστε ξανά αργότερα.
 err_invalid_phone	Χρησιμοποιήστε πλήρη αριθμό τηλεφώνου με κωδικό χώρας (π.χ. +91…).
 err_bad_code	Αυτός ο κωδικός SMS είναι λάθος ή έχει λήξει.
+acct_sms_expired	Η συνεδρία SMS έληξε — ζητήστε νέο κωδικό.
+acct_auth_timeout	Δεν ήταν δυνατή η επικοινωνία με τις υπηρεσίες σύνδεσης. Ελέγξτε τη σύνδεσή σας στο ίντερνετ και ανανεώστε τη σελίδα.
 err_generic	Κάτι πήγε στραβά.
 acct_no_email	(χωρίς e-mail)
 acct_email_verified	Το e-mail επαληθεύτηκε
@@ -119,3 +121,6 @@ acct_email_unverified	Το e-mail δεν έχει επαληθευτεί ακό�
 acct_phone_signed_in	Σύνδεση με τηλέφωνο
 acct_you_are_in	Συνδεθήκατε.
 acct_verify_sent	Το e-mail επαλήθευσης στάλθηκε — ελέγξτε τα εισερχόμενά σας
+lang_search_placeholder	Αναζήτηση σε {n} γλώσσες…
+lang_search_label	Αναζήτηση γλωσσών
+lang_no_match	Καμία γλώσσα δεν ταιριάζει

@@ -15,7 +15,7 @@ trademark	NOD MASNACH
 window_title	Gotigin — Lle mae technoleg yn cwrdd â darganfod
 slogan	Lle mae technoleg yn cwrdd â darganfod.
 hero_lede	Meddalweddau pob dydd ar gyfer busnes a defnydd personol — yn rhad ar eich ddyfais.
-promise	PROMISE
+promise	ADDEWID
 promise_title	Cynhyrchion llawn. Rhad i'w defnyddio.
 promise_lede	Lawrlwytho a chymryd y cynnyrch cyflawn heb gost. Rydym yn talu dim ond am wasanaethau dewisol rydych chi'n eu dewis.
 promise_free_title	Rhad lleol
@@ -77,7 +77,7 @@ valid_to	Dilys tan 23 Mehefin 2036
 registered_office	Swyddfa gofrestredig
 directors	Cyfarwyddwyr
 contact	Cyswllt
-find_it	Memon am «dod o hyd iddo» · ynganer go-tee-geen
+find_it	Memon am «dod o hyd iddo» · ynganer go⁠-⁠tee⁠-⁠geen
 brands_line	Systemau busnes · offer ac apiau · cyfathrebu
 account	Cyfrif
 acct_page_title	Cyfrif — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Nid yw’r dull mewngofnodi hwnnw wedi’i alluogi eto.
 err_too_many	Gormod o ymdrechion. Rhowch gynnig arall arni nes ymlaen.
 err_invalid_phone	Defnyddiwch rif ffôn llawn gyda chod gwlad (e.e. +91…).
 err_bad_code	Mae’r cod SMS hwnnw’n anghywir neu wedi dod i ben.
+acct_sms_expired	Mae sesiwn SMS wedi dod i ben — gofynnwch am god newydd.
+acct_auth_timeout	Methu cysylltu â’r gwasanaethau mewngofnodi. Gwiriwch eich cysylltiad rhyngrwyd ac adnewyddwch y dudalen.
 err_generic	Aeth rhywbeth o’i le.
 acct_no_email	(dim e-bost)
 acct_email_verified	E-bost wedi’i ddilysu
@@ -119,3 +121,6 @@ acct_email_unverified	E-bost heb ei ddilysu eto — gwiriwch eich mewnflwch
 acct_phone_signed_in	Wedi mewngofnodi â ffôn
 acct_you_are_in	Rydych wedi mewngofnodi.
 acct_verify_sent	Anfonwyd yr e-bost dilysu — gwiriwch eich mewnflwch
+lang_search_placeholder	Chwilio drwy {n} o ieithoedd…
+lang_search_label	Chwilio ieithoedd
+lang_no_match	Dim yn cyfateb

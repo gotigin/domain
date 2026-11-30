@@ -77,7 +77,7 @@ valid_to	Gültig bis 23. Juni 2036
 registered_office	Eingetragener Sitz
 directors	Direktoren
 contact	Kontakt
-find_it	Memon für „finde es“ · ausgesprochen go-tee-geen
+find_it	Memon für „finde es“ · ausgesprochen go⁠-⁠tee⁠-⁠geen
 brands_line	Geschäftssysteme · Werkzeuge und Apps · Kommunikation
 account	Konto
 acct_page_title	Konto — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Diese Anmeldemethode ist noch nicht aktiviert.
 err_too_many	Zu viele Versuche. Versuchen Sie es später erneut.
 err_invalid_phone	Verwenden Sie die vollständige Telefonnummer mit Ländervorwahl (z. B. +91…).
 err_bad_code	Dieser SMS-Code ist falsch oder abgelaufen.
+acct_sms_expired	Die SMS-Sitzung ist abgelaufen – fordere einen neuen Code an.
+acct_auth_timeout	Die Anmeldedienste konnten nicht erreicht werden. Prüfen Sie Ihre Internetverbindung und laden Sie die Seite neu.
 err_generic	Etwas ist schiefgelaufen.
 acct_no_email	(keine E-Mail)
 acct_email_verified	E-Mail bestätigt
@@ -119,3 +121,6 @@ acct_email_unverified	E-Mail noch nicht bestätigt — prüfen Sie Ihren Postein
 acct_phone_signed_in	Mit Telefon angemeldet
 acct_you_are_in	Sie sind angemeldet.
 acct_verify_sent	Bestätigungs-E-Mail gesendet — prüfen Sie Ihren Posteingang
+lang_search_placeholder	{n} Sprachen durchsuchen…
+lang_search_label	Sprachen durchsuchen
+lang_no_match	Keine passende Sprache

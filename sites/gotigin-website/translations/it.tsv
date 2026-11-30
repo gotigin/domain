@@ -77,7 +77,7 @@ valid_to	Valido fino al 23 giugno 2036
 registered_office	Sede legale
 directors	Amministratori
 contact	Contatto
-find_it	Memon per «trovarlo» · si pronuncia go-tee-geen
+find_it	Memon per «trovarlo» · si pronuncia go⁠-⁠tee⁠-⁠geen
 brands_line	Sistemi per l'impresa · strumenti e app · comunicazione
 account	Area personale
 acct_page_title	Area personale — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Questo metodo di accesso non è ancora attivo.
 err_too_many	Troppi tentativi. Riprova più tardi.
 err_invalid_phone	Usa il numero completo con il prefisso internazionale (es. +91…).
 err_bad_code	Questo codice SMS è errato o scaduto.
+acct_sms_expired	La sessione SMS è scaduta: richiedi un nuovo codice.
+acct_auth_timeout	Impossibile raggiungere i servizi di accesso. Controlla la connessione e ricarica la pagina.
 err_generic	Qualcosa è andato storto.
 acct_no_email	(nessuna e-mail)
 acct_email_verified	E-mail verificata
@@ -119,3 +121,6 @@ acct_email_unverified	E-mail non ancora verificata — controlla la posta in arr
 acct_phone_signed_in	Accesso con il telefono
 acct_you_are_in	Hai effettuato l'accesso.
 acct_verify_sent	E-mail di verifica inviata — controlla la posta in arrivo
+lang_search_placeholder	Cerca tra {n} lingue…
+lang_search_label	Cerca lingue
+lang_no_match	Nessuna lingua corrisponde

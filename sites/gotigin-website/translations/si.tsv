@@ -14,24 +14,24 @@ email	ඊමේල්
 trademark	වෙළඳ ලකුණ
 window_title	Gotigin — තාක්ෂණය සොයාගැනීම හමුවන තැන
 slogan	තාක්ෂණය සොයාගැනීම හමුවන තැන.
-hero_lede	ව්‍යාපාරික සහ පුද්ගලික භාවිතය සඳහා දෛනික මෘදුකාංග — ඔබේ උපකරණ වල නොමිලේ.
-promise	සැලකිය යුතු
-promise_title	පූර්ණ අභිරහස්. භාවිතයට නොමිලේ.
-promise_lede	අධික වියදමක් නොවී සම්පූර්ණ මෘදුකාංගය බාගත කර ක්‍රියාත්මක කරන්න. අප ආරම්භ කරන්නේ ඔබ තෝරා ගන්නා අනිවාර්ය සේවා සඳහා පමණි.
+hero_lede	ව්‍යාපාරික සහ පුද්ගලික භාවිතය සඳහා එදිනෙදා මෘදුකාංග — ඔබේ උපාංගවල නොමිලේ.
+promise	පොරොන්දුව
+promise_title	සම්පූර්ණ නිෂ්පාදන. භාවිතයට නොමිලේ.
+promise_lede	සම්පූර්ණ නිෂ්පාදනය කිසිදු වියදමකින් තොරව බාගත කර ධාවනය කරන්න. අපි අය කරන්නේ ඔබ තෝරා ගන්නා විකල්ප සේවා සඳහා පමණි.
 promise_free_title	දේශීයව නොමිලේ
-promise_free_body	ඔබේ උපකරණ වල ඇති සම්පූර්ණ මෘදුකාංගය නොමිලේ පවතී. මූලික මෙවැඩසටහනේ ගෙවීම් බාධකයක් නැත.
-promise_ads_title	අනිවාර්ය දැන්වීම් නැත
-promise_ads_body	ඔබේ කාර්යය අවහිර කරන දැන්වීම් රහිතව මෘදුකාංගය භාවිතා කරන්න.
-promise_charge_title	සේවා සඳහා ගෙවීම
-promise_charge_body	අනිවාර්ය වලාකුළ, ප්‍රදර්ශන, සංචාර සහ උපකාර — ඔබ ඉල්ලූ විට පමණක්.
-promise_open_title	ප්‍රකාශිත තැනේ විවෘත
-promise_open_body	github.com/gotigin යටතේ සමාජ මාධ්‍ය කේත. දේශීය සහ LAN අන්තර්ජාල රහිතව ක්‍රියාත්මක වේ.
-built_with	ඉදි කරන ලද
+promise_free_body	ඔබේ උපාංගවල ඇති සම්පූර්ණ නිෂ්පාදනය නොමිලේම පවතී. ප්‍රධාන මෙවලමට ගෙවීම් බාධකයක් නැත.
+promise_ads_title	බලහත්කාර දැන්වීම් නැත
+promise_ads_body	ඔබේ වැඩවලට බාධා කරන දැන්වීම් නොමැතිව මෘදුකාංගය භාවිතා කරන්න.
+promise_charge_title	සේවා සඳහා ගෙවන්න
+promise_charge_body	විකල්ප ක්ලවුඩ්, ආදර්ශන, සංචාර සහ සහාය — ඔබ ඉල්ලන විට පමණි.
+promise_open_title	ප්‍රකාශිත තැන්වල විවෘතයි
+promise_open_body	පොදු කේත ගබඩා. දේශීය සහ LAN අන්තර්ජාලය නොමැතිවද දිගටම ක්‍රියා කරයි.
+built_with	මේවායින් තනා ඇත
 tech_title	Rust සහ Makepad
-tech_lede	බොහෝ Gotigin නිෂ්පාදන Rust භාෂාවෙන් ලිවී ඇත. GUIs වේගවත් යෙදුම් සහ වෙබ් අඩවි සඳහා Makepad භාවිතා කරයි.
-tech_rust_body	Safe, fast, and reliable — built for software that handles real work every day.
-tech_makepad_body	නිවාස යෙදුම් සහ wasm අඩවි සඳහා එක් Rust UI කොටසක් — ඉහළ කාර්යක්ෂමතාව සහ දේශීය පළමු.
-close_lede	නිෂ්පාදන නොමිලේ. සේවා අනිවාර්ය.
+tech_lede	බොහෝ Gotigin නිෂ්පාදන Rust භාෂාවෙන් ලියා ඇත. GUI සඳහා Makepad භාවිතා කරයි — ඩෙස්ක්ටොප්, ජංගම සහ වෙබ් මත වේගවත් යෙදුම් සහ වෙබ් අඩවි සඳහා.
+tech_rust_body	ආරක්ෂිත, වේගවත් සහ විශ්වාසනීය — දිනපතා සැබෑ වැඩ හසුරුවන මෘදුකාංග සඳහා තනා ඇත.
+tech_makepad_body	ස්වදේශීය යෙදුම් සහ wasm අඩවි සඳහා එකම Rust UI තාක්ෂණ පෙළක් — කාර්යක්ෂම සහ දේශීය-පළමු.
+close_lede	නිෂ්පාදන නොමිලේ. සේවා විකල්පයි.
 brands	සන්නාම
 brand	සන්නාම
 product	නිෂ්පාදනය
@@ -77,7 +77,7 @@ valid_to	23 ජුනි 2036 දක්වා වලංගුයි
 registered_office	ලියාපදිංචි කාර්යාලය
 directors	අධ්‍යක්ෂ
 contact	සම්බන්ධතාව
-find_it	Memon යනු «සොයා ගන්න» · උච්චාරණය go-tee-geen
+find_it	Memon යනු «සොයා ගන්න» · උච්චාරණය go⁠-⁠tee⁠-⁠geen
 brands_line	ව්‍යාපාර පද්ධති · මෙවලම් සහ යෙදුම් · සන්නිවේදනය
 account	ගිණුම
 acct_page_title	ගිණුම — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	එම පිවිසුම් ක්‍රමය තවම ස
 err_too_many	උත්සාහයන් ඉතා වැඩිය. පසුව නැවත උත්සාහ කරන්න.
 err_invalid_phone	රට කේතය සහිත සම්පූර්ණ දුරකථන අංකයක් භාවිත කරන්න (උදා. +91…).
 err_bad_code	එම SMS කේතය වැරදියි හෝ කල් ඉකුත් වී ඇත.
+acct_sms_expired	SMS සැසිය කල් ඉකුත් විය — නව කේතයක් ඉල්ලන්න.
+acct_auth_timeout	පිවිසුම් සේවා වෙත ළඟා විය නොහැකි විය. ඔබේ අන්තර්ජාල සම්බන්ධතාවය පරීක්ෂා කර පිටුව නැවත පූරණය කරන්න.
 err_generic	යමක් වැරදී ඇත.
 acct_no_email	(ඊමේල් නැත)
 acct_email_verified	ඊමේල් තහවුරු කර ඇත
@@ -119,3 +121,6 @@ acct_email_unverified	ඊමේල් තවම තහවුරු කර නැ
 acct_phone_signed_in	දුරකථනය මඟින් පිවිසී ඇත
 acct_you_are_in	ඔබ පිවිසී ඇත.
 acct_verify_sent	සත්‍යාපන ඊමේල් යවන ලදි — එන ලිපි පෙට්ටිය බලන්න
+lang_search_placeholder	භාෂා {n}ක් අතර සොයන්න…
+lang_search_label	භාෂා සොයන්න
+lang_no_match	ගැළපීමක් නැත

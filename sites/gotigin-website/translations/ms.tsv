@@ -77,7 +77,7 @@ valid_to	Sah hingga 23 Jun 2036
 registered_office	Pejabat berdaftar
 directors	Pengarah
 contact	Hubungan
-find_it	Memon untuk «cari» · disebut go-tee-geen
+find_it	Memon untuk «cari» · disebut go⁠-⁠tee⁠-⁠geen
 brands_line	Sistem perniagaan · alat dan aplikasi · komunikasi
 account	Akaun
 acct_page_title	Akaun — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Cara log masuk itu belum didayakan.
 err_too_many	Terlalu banyak percubaan. Cuba lagi kemudian.
 err_invalid_phone	Gunakan nombor telefon penuh dengan kod negara (cth. +91…).
 err_bad_code	Kod SMS itu salah atau telah tamat tempoh.
+acct_sms_expired	Sesi SMS telah tamat — minta kod baharu.
+acct_auth_timeout	Tidak dapat menghubungi perkhidmatan log masuk. Semak sambungan Internet anda dan muat semula halaman.
 err_generic	Sesuatu tidak kena.
 acct_no_email	(tiada e-mel)
 acct_email_verified	E-mel disahkan
@@ -119,3 +121,6 @@ acct_email_unverified	E-mel belum disahkan — semak peti masuk anda
 acct_phone_signed_in	Log masuk dengan telefon
 acct_you_are_in	Anda telah log masuk.
 acct_verify_sent	E-mel pengesahan dihantar — semak peti masuk anda
+lang_search_placeholder	Cari {n} bahasa…
+lang_search_label	Cari bahasa
+lang_no_match	Tiada yang sepadan

@@ -77,7 +77,7 @@ valid_to	בתוקף עד 23 ביוני 2036
 registered_office	משרד רשום
 directors	דירקטורים
 contact	קשר
-find_it	Memon של «מצא את זה» · הגייה go-tee-geen
+find_it	Memon של «מצא את זה» · הגייה go⁠-⁠tee⁠-⁠geen
 brands_line	מערכות עסק · כלים ויישומים · תקשורת
 account	חשבון
 acct_page_title	חשבון — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	שיטת הכניסה הזו עדיין לא הופעלה.
 err_too_many	יותר מדי ניסיונות. נסו שוב מאוחר יותר.
 err_invalid_phone	השתמשו במספר טלפון מלא עם קידומת מדינה (למשל +91…).
 err_bad_code	קוד ה-SMS שגוי או שפג תוקפו.
+acct_sms_expired	פג תוקף ההפעלה של ה-SMS — בקשו קוד חדש.
+acct_auth_timeout	לא ניתן להתחבר לשירותי הכניסה. בדקו את החיבור לאינטרנט ורעננו את הדף.
 err_generic	משהו השתבש.
 acct_no_email	(אין אימייל)
 acct_email_verified	האימייל אומת
@@ -119,3 +121,6 @@ acct_email_unverified	האימייל עדיין לא אומת — בדקו את 
 acct_phone_signed_in	מחובר באמצעות טלפון
 acct_you_are_in	אתם מחוברים.
 acct_verify_sent	אימייל האימות נשלח — בדקו את תיבת הדואר
+lang_search_placeholder	חפשו בין {n} שפות…
+lang_search_label	חיפוש שפות
+lang_no_match	אין התאמה

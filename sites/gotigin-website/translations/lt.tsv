@@ -15,7 +15,7 @@ trademark	PREKĖS ŽENKLAS
 window_title	Gotigin — Kur technologija susitinka su atradimu
 slogan	Kur technologija susitinka su atradimu.
 hero_lede	Kasdieninė programinė įranga verslui ir asmeniniam naudojimui – nemokama jūsų įrenginiuose.
-promise	PROMISE
+promise	PAŽADAS
 promise_title	Visi produktai. Nemokamai naudoti.
 promise_lede	Atsisiųskite ir paleiskite pilną produktą nemokamai. Mokestį taikome tik pasirenkamoms paslaugoms, kurių prašote.
 promise_free_title	Nemokama vietiniu lygmeniu
@@ -77,7 +77,7 @@ valid_to	Galioja iki 23 birželio 2036
 registered_office	Registruota buveinė
 directors	Direktoriai
 contact	Kontaktas
-find_it	Memonų kalba „rask tai“ · tariama go-tee-geen
+find_it	Memonų kalba „rask tai“ · tariama go⁠-⁠tee⁠-⁠geen
 brands_line	Verslo sistemos · įrankiai ir programos · ryšys
 account	Paskyra
 acct_page_title	Paskyra — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Šis prisijungimo būdas dar neįjungtas.
 err_too_many	Per daug bandymų. Bandykite vėliau.
 err_invalid_phone	Naudokite visą telefono numerį su šalies kodu (pvz., +91…).
 err_bad_code	Šis SMS kodas neteisingas arba nebegalioja.
+acct_sms_expired	SMS seansas baigėsi — paprašykite naujo kodo.
+acct_auth_timeout	Nepavyko susisiekti su prisijungimo paslaugomis. Patikrinkite interneto ryšį ir atnaujinkite puslapį.
 err_generic	Kažkas nepavyko.
 acct_no_email	(nėra el. pašto)
 acct_email_verified	El. paštas patvirtintas
@@ -119,3 +121,6 @@ acct_email_unverified	El. paštas dar nepatvirtintas — patikrinkite pašto dė
 acct_phone_signed_in	Prisijungta telefonu
 acct_you_are_in	Esate prisijungę.
 acct_verify_sent	Patvirtinimo el. laiškas išsiųstas — patikrinkite pašto dėžutę
+lang_search_placeholder	Ieškokite tarp {n} kalbų…
+lang_search_label	Kalbų paieška
+lang_no_match	Neatitinka jokia kalba

@@ -15,7 +15,7 @@ trademark	MARCĂ ÎNREGISTRATĂ
 window_title	Gotigin — Acolo unde tehnologia întâlnește descoperirea
 slogan	Acolo unde tehnologia întâlnește descoperirea.
 hero_lede	Software pentru uz zilnic în afaceri și personal — gratuit pe dispozitivele tale.
-promise	PROMISE
+promise	PROMISIUNE
 promise_title	Produse complete. Gratuite de utilizat.
 promise_lede	Descarcă și rulează produsul complet fără costuri. Încasăm doar pentru serviciile opționale pe care le alegi.
 promise_free_title	Gratuit local
@@ -77,7 +77,7 @@ valid_to	Valabil până la 23 iunie 2036
 registered_office	Sediu înregistrat
 directors	Directori
 contact	Contact
-find_it	Memon pentru „găsește-l” · se pronunță go-tee-geen
+find_it	Memon pentru „găsește-l” · se pronunță go⁠-⁠tee⁠-⁠geen
 brands_line	Sisteme de afaceri · unelte și aplicații · comunicare
 account	Cont
 acct_page_title	Cont — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Această metodă de autentificare nu este încă activată.
 err_too_many	Prea multe încercări. Încearcă din nou mai târziu.
 err_invalid_phone	Folosește numărul de telefon complet, cu prefixul țării (de ex. +91…).
 err_bad_code	Codul SMS e greșit sau a expirat.
+acct_sms_expired	Sesiunea SMS a expirat — solicită un cod nou.
+acct_auth_timeout	Nu s-au putut accesa serviciile de autentificare. Verifică-ți conexiunea la internet și reîncarcă pagina.
 err_generic	Ceva n-a mers bine.
 acct_no_email	(fără e-mail)
 acct_email_verified	E-mail verificat
@@ -119,3 +121,6 @@ acct_email_unverified	E-mailul nu e încă verificat — verifică-ți căsuța 
 acct_phone_signed_in	Autentificat cu telefonul
 acct_you_are_in	Ești autentificat.
 acct_verify_sent	E-mailul de verificare a fost trimis — verifică-ți căsuța de e-mail
+lang_search_placeholder	Caută printre {n} limbi…
+lang_search_label	Căutare limbi
+lang_no_match	Nicio limbă nu se potrivește

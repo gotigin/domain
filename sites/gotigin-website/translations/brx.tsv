@@ -14,27 +14,27 @@ email	ईमेल
 trademark	ट्रेडमार्क
 window_title	Gotigin — जायगायाव टेक्नोलजि आरो खोज फोनांजाब
 slogan	जायगायाव टेक्नोलजि आरो खोज फोनांजाब.
-hero_lede	Bisotok software business a personal use-kei — device-ma free.
-promise	PRAMISE
-promise_title	Mukh product. Use kora free.
-promise_lede	Complete product download a run kora free. Hami optional service khawaboi charge korin.
-promise_free_title	Free locally
-promise_free_body	Device-ma mukh product free thakun. Core tool-ma paywall naki.
-promise_ads_title	No forced ads
-promise_ads_body	Work interrupt kora ad bina software use kor.
-promise_charge_title	Service-kei pay kor
-promise_charge_body	Optional cloud, demos, visits, a assistance — khawaboi korin.
-promise_open_title	Open where published
-promise_open_body	Public code github.com/gotigin-ma. LAN a local offline working thakun.
-built_with	BUILT WITH
-tech_title	Rust a Makepad
-tech_lede	Mukh Gotigin product Rust-ma likhun. GUIs Makepad use kora fast apps a websites desktop, mobile, a web-ma.
-tech_rust_body	Safe, fast, reliable — real work handle kor software-kei built.
-tech_makepad_body	Native apps a wasm sites kei ek Rust UI stack — performant a local-first.
-close_lede	Product free. Service optional.
+hero_lede	बेपार आरो गावनि बाहायनायनि थाखाय सान गासैनि सफ्टवेर — नोंनि डिभाइसआव बेसेन गैयै।
+promise	बचन
+promise_title	आबुं प्रडाक्टफोर। बाहायनो बेसेन गैया।
+promise_lede	आबुं प्रडाक्टखौ बेसेन गैयै डाउनल'ड खालाम आरो सलाय। नों सायखनाय गोसो जायोब्लानि सार्भिसफोरनि थाखायल' जों रां लायो।
+promise_free_title	नोंनि डिभाइसआव बेसेन गैयै
+promise_free_body	नोंनि डिभाइसआव आबुं प्रडाक्टआ बेसेन गैयै थायो। गाहाय टुलआव पेवाल गैया।
+promise_ads_title	जोर खालामनाय बिग्यापन गैया
+promise_ads_body	नोंनि खामानिखौ हेंथा होनाय बिग्यापन गैयै सफ्टवेरखौ बाहाय।
+promise_charge_title	सार्भिसनि थाखाय रां हो
+promise_charge_body	गोसो जायोब्ला क्लाउड, डेमो, नायनो फैनाय आरो मदद — नों बिनायब्लाल'।
+promise_open_title	फोसावनाय जायगायाव खेवनाय
+promise_open_body	रायजोनि रिप'जिटरिफोर। लोकाल आरो LAN इन्टारनेट गैयैबो खामानि मावगासिनो थायो।
+built_with	बेजों बानायनाय
+tech_title	Rust आरो Makepad
+tech_lede	Gotigin नि बांसिन प्रडाक्टफोरखौ Rust आव लिरनाय जादों। GUI फोरा डेस्कटप, मबाइल आरो वेबआव गोख्रों एप आरो वेबसाइटनि थाखाय Makepad बाहायो।
+tech_rust_body	रैखाथि गोनां, गोख्रों आरो आस्था गोनां — सान गासैयाव थार खामानि मावग्रा सफ्टवेरनि थाखाय बानायनाय।
+tech_makepad_body	नेटिभ एप आरो wasm साइटनि थाखाय मोनसे Rust UI स्टेक — गोख्रों आरो लोकाल गिबि।
+close_lede	प्रडाक्टफोर बेसेन गैयै। सार्भिसफोर गोसो जायोब्ला।
 brands	ब्रान्ड
 brand	ब्रान्ड
-product	आदब
+product	प्रडाक्ट
 kumkaj_blurb	ब्यापारनि सालायनाय खान्थि.
 khaynjo_blurb	जानाय न'नि OS. मेज, KOT, बिल, सानखो बन्द.
 moklanjo_blurb	कुरियर मेज. बुकिंग, बाहागो, साननि बही.
@@ -45,7 +45,7 @@ wadhu_note	फिन बाहायजानाय आलादा, युट�
 sms_gateway_blurb	SIM खौरां, गिबि Android. LAN आरो Bluetooth उदां थायो.
 sms_relay_blurb	फोनांजाबनाय गेटवेनि थाखाय सायख होनाय इन्टारनेट थोर.
 connect_blurb	WhatsApp Cloud API नि दार.
-ghalbol_blurb	रावजानायनि आदब.
+ghalbol_blurb	रावजानायनि प्रडाक्टफोर.
 ghalbol_app_blurb	गुमुर खौरां होग्रा.
 pages	बिलाइफोर
 company_pages	कम्पानि बिलाइफोर
@@ -55,8 +55,8 @@ terms_blurb	gotigin.com बाहायनायनि नेम.
 cancellation_blurb	बन्द आरो फिन होनायनि निति.
 data_deletion	डाटा खोमा
 deletion_blurb	खोमानि खावलायनाय माबोरै खालामनांगौ.
-support_blurb	इमेल, फोन आरो आदब सिम रादा.
-help_blurb	मुं, आदब आरो साइट.
+support_blurb	इमेल, फोन आरो प्रडाक्ट सिम लामा.
+help_blurb	मुं, प्रडाक्टफोर आरो साइटफोर.
 about_blurb	कम्पानिनि रेबथि आरो जगाजग.
 cookies	कुकि
 cookies_blurb	gotigin.com आव कुकि.
@@ -77,11 +77,11 @@ valid_to	23 जुन 2036 सिम मान्य
 registered_office	रेबथि खालामनाय अफिस
 directors	दिथाइगिरि
 contact	जगाजग
-find_it	Memon बुङो «नागिरना दि» · खोनार go-tee-geen
+find_it	Memon बुङो «नागिरना दि» · खोनार go⁠-⁠tee⁠-⁠geen
 brands_line	ब्यापार खान्थि · आलादा आरो एप · रावजानाय
 account	एकाउन्ट
 acct_page_title	एकाउन्ट — Gotigin
-acct_lede	Gotigin कम्पानि साइटनि सुविधायाव साइन इन खालाम. आदब साइटआव थानाय बादि सायख — इमेल, होग्रा एबा फोन.
+acct_lede	Gotigin कम्पानि साइटनि सुविधायाव साइन इन खालाम. प्रडाक्ट साइटआव थानाय बादि सायख — इमेल, होग्रा एबा फोन.
 acct_continue_with	ईमेल, प्रभाइडार एबा फोनजों सालाय लां।
 acct_name_optional	मुं (गोसो जायोब्ला)
 acct_password	पासवार्ड
@@ -112,6 +112,8 @@ err_not_allowed	बे साइन इन राहाया दासिम �
 err_too_many	जोबोद बांसिन नाजानाय। उनाव फिन नाजा।
 err_invalid_phone	हादरनि कड लोगोसे आबुं फोन नम्बर बाहाय (बिदिन्थि +91…)।
 err_bad_code	बे SMS कडआ भुल एबा सम जोबबाय।
+acct_sms_expired	SMS सेसनआ जोबबाय — गोदान कड बिनाय।
+acct_auth_timeout	साइन इन सेवाफोरजों सोमोन्दो दाजाबनो हायाखै। नोंनि इन्टारनेट सोमोन्दोखौ नायफिन आरो बिलाइखौ गोदान खालाम।
 err_generic	माबा भुल जाबाय।
 acct_no_email	(इमेल गैया)
 acct_email_verified	ईमेल थार जाबाय
@@ -119,3 +121,6 @@ acct_email_unverified	ईमेल दासिम थार जायाखै 
 acct_phone_signed_in	फोनजों साइन इन जाबाय
 acct_you_are_in	नों साइन इन जाबाय।
 acct_verify_sent	थारबिजिरनाय इमेल दैथाय हर — नोंनि इनबक्स नाय
+lang_search_placeholder	{n} रावआव नागिर…
+lang_search_label	राव नागिर
+lang_no_match	जेबो मिलायाखै

@@ -77,7 +77,7 @@ valid_to	Gikora kugeza 23 Kamena 2036
 registered_office	Ibiro byanditswe
 directors	Abayobozi
 contact	Itumanaho
-find_it	Memon isobanura «shaka» · ivugwa go-tee-geen
+find_it	Memon isobanura «shaka» · ivugwa go⁠-⁠tee⁠-⁠geen
 brands_line	Sisitemu z'ubucuruzi · ibikoresho na porogaramu · itumanaho
 account	Konti
 acct_page_title	Konti — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Ubwo buryo bwo kwinjira ntiburafungurwa.
 err_too_many	Wagerageje inshuro nyinshi cyane. Ongera ugerageze nyuma.
 err_invalid_phone	Koresha nimero ya telefone yuzuye ifite kode y’igihugu (urugero +91…).
 err_bad_code	Iyo kode ya SMS si yo cyangwa yararengeje igihe.
+acct_sms_expired	Igihe cya SMS cyarangiye — saba kode nshya.
+acct_auth_timeout	Ntibyashobotse kugera kuri serivisi zo kwinjira. Reba ko interineti yawe ikora, hanyuma uvugurure urupapuro.
 err_generic	Hari ikitagenze neza.
 acct_no_email	(nta meri)
 acct_email_verified	Imeri yemejwe
@@ -119,3 +121,6 @@ acct_email_unverified	Imeri ntiraremezwa — reba agasanduku k’ubutumwa bwawe
 acct_phone_signed_in	Winjiye ukoresheje telefone
 acct_you_are_in	Winjiye.
 acct_verify_sent	Imeri yo kwemeza yoherejwe — reba agasanduku k'ubutumwa bwawe
+lang_search_placeholder	Shakisha mu ndimi {n}…
+lang_search_label	Shakisha indimi
+lang_no_match	Nta bihuye

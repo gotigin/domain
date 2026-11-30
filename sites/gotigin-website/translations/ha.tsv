@@ -77,7 +77,7 @@ valid_to	Yana aiki har 23 Yuni 2036
 registered_office	Ofishin da aka yi rajista
 directors	Daraktoci
 contact	Tuntuɓa
-find_it	Memon na «nemo shi» · ana furta go-tee-geen
+find_it	Memon na «nemo shi» · ana furta go⁠-⁠tee⁠-⁠geen
 brands_line	Tsarin kasuwanci · kayan aiki da manhajoji · sadarwa
 account	Asusu
 acct_page_title	Asusu — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Ba a kunna wannan hanyar shiga ba tukuna.
 err_too_many	Ƙoƙari ya yi yawa. Sake gwadawa daga baya.
 err_invalid_phone	Yi amfani da cikakkiyar lambar waya tare da lambar ƙasa (misali +91…).
 err_bad_code	Lambar SMS ɗin ba daidai ba ce ko ta ƙare.
+acct_sms_expired	Zaman SMS ya ƙare — nemi sabon lamba.
+acct_auth_timeout	Ba a iya kaiwa ga ayyukan shiga ba. Ku duba haɗin intanet ɗinku, sannan ku sabunta shafin.
 err_generic	An samu matsala.
 acct_no_email	(babu imel)
 acct_email_verified	An tabbatar da imel
@@ -119,3 +121,6 @@ acct_email_unverified	Ba a tabbatar da imel ba tukuna — duba akwatin saƙonku
 acct_phone_signed_in	An shiga da waya
 acct_you_are_in	Kun shiga.
 acct_verify_sent	An aika imel na tabbatarwa — duba akwatin saƙonku
+lang_search_placeholder	Bincika harsuna {n}…
+lang_search_label	Bincika harsuna
+lang_no_match	Babu wanda ya dace

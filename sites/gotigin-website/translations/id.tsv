@@ -77,7 +77,7 @@ valid_to	Berlaku sampai 23 Juni 2036
 registered_office	Kantor terdaftar
 directors	Direktur
 contact	Kontak
-find_it	Memon untuk «temukan» · diucapkan go-tee-geen
+find_it	Memon untuk «temukan» · diucapkan go⁠-⁠tee⁠-⁠geen
 brands_line	Sistem usaha · alat dan aplikasi · komunikasi
 account	Akun
 acct_page_title	Akun — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Cara masuk itu belum diaktifkan.
 err_too_many	Terlalu banyak percobaan. Coba lagi nanti.
 err_invalid_phone	Gunakan nomor telepon lengkap dengan kode negara (mis. +91…).
 err_bad_code	Kode SMS itu salah atau kedaluwarsa.
+acct_sms_expired	Sesi SMS telah berakhir — minta kode baru.
+acct_auth_timeout	Tidak dapat menghubungi layanan masuk. Periksa koneksi internet Anda lalu muat ulang halaman.
 err_generic	Terjadi kesalahan.
 acct_no_email	(tidak ada email)
 acct_email_verified	Email terverifikasi
@@ -119,3 +121,6 @@ acct_email_unverified	Email belum diverifikasi — periksa kotak masuk Anda
 acct_phone_signed_in	Masuk dengan telepon
 acct_you_are_in	Anda sudah masuk.
 acct_verify_sent	Email verifikasi terkirim — periksa kotak masuk Anda
+lang_search_placeholder	Cari {n} bahasa…
+lang_search_label	Cari bahasa
+lang_no_match	Tidak ada yang cocok

@@ -461,6 +461,21 @@ script_mod! {
         latin := FontMember{res: crate_resource("self:resources/fonts/IBMPlexSans-Text.ttf") asc: -0.1 desc: 0.0}
         script := FontMember{res: crate_resource("self:resources/fonts/NotoSans-Regular.ttf") asc: 0.0 desc: 0.0}
     }
+    // Bold twins for the scripts whose bold face the site ships (whole
+    // files: subset-fonts.sh cuts only the theme's copies to Latin). The
+    // walker gives them to bold copy — headings, nav — so Cyrillic, Greek
+    // and Yoruba headings stay semibold like the English ones
+    // (site_i18n::ScriptGroup::bold_proto_id).
+    let UiCyrillicBold = FontFamily{
+        latin := FontMember{res: crate_resource("self:resources/fonts/IBMPlexSans-SemiBold.ttf") asc: -0.1 desc: 0.0}
+    }
+    let UiGreekBold = FontFamily{
+        latin := FontMember{res: crate_resource("self:resources/fonts/IBMPlexSans-SemiBold.ttf") asc: -0.1 desc: 0.0}
+    }
+    let UiLatinExtBold = FontFamily{
+        latin := FontMember{res: crate_resource("self:resources/fonts/IBMPlexSans-SemiBold.ttf") asc: -0.1 desc: 0.0}
+        script := FontMember{res: crate_resource("self:resources/fonts/NotoSans-SemiBold.ttf") asc: 0.0 desc: 0.0}
+    }
 
     startup() do #(App::script_component(vm)){
         ui: Root{
@@ -894,26 +909,30 @@ script_mod! {
                                     PanelCard{
                                         CardTitle{ body: "Registration" }
                                         Body{ body: "CIN" }
-                                        Body{ body: "U62011GJ2026PTC179660" }
-                                        Body{ body: "Udyam UDYAM-GJ-20-0301312" }
-                                        Body{ body: "D-U-N-S 581757966" }
+                                        id_cin := Body{ body: "U62011GJ2026PTC179660" }
+                                        // Label and number on their own lines, like the CIN: the
+                                        // whole "Udyam UDYAM-GJ-20-0301312" is wider than a 320 px card
+                                        // even at the fit floor, and broke inside the number.
+                                        Body{ body: "Udyam" }
+                                        id_udyam := Body{ body: "UDYAM-GJ-20-0301312" }
+                                        id_duns := Body{ body: "D-U-N-S 581757966" }
                                         Body{ body: "Incorporated 24 June 2026" }
                                         Body{ body: "Share capital ₹1,00,000" }
                                         Body{ body: "Limited by shares · Gujarat" }
                                     }
                                     PanelCard{
                                         CardTitle{ body: "Tax" }
-                                        Body{ body: "PAN AANCG1628G" }
-                                        Body{ body: "TAN RKTG08602G" }
-                                        Body{ body: "GSTIN 24AANCG1628G1ZP" }
+                                        id_pan := Body{ body: "PAN AANCG1628G" }
+                                        id_tan := Body{ body: "TAN RKTG08602G" }
+                                        id_gstin := Body{ body: "GSTIN 24AANCG1628G1ZP" }
                                         Body{ body: "GST Regular · from 04 July 2026" }
                                     }
                                     PanelCard{
                                         CardTitle{ body: "Recognition" }
-                                        Body{ body: "DPIIT DIPP271306" }
+                                        id_dpiit := Body{ body: "DPIIT DIPP271306" }
                                         Body{ body: "Issued 08 July 2026" }
                                         Body{ body: "Valid to 23 June 2036" }
-                                        Body{ body: "Shops SR131000001 · Dhoraji" }
+                                        id_shops := Body{ body: "Shops SR131000001 · Dhoraji" }
                                     }
                                 }
                                 company_row2 := AppGrid{
@@ -931,9 +950,9 @@ script_mod! {
                                     }
                                     PanelCard{
                                         CardTitle{ body: "Contact" }
-                                        Body{ body: "support@gotigin.com" }
+                                        id_support_mail := Body{ body: "support@gotigin.com" }
                                         Body{ body: "mearaj@gmail.com" }
-                                        Body{ body: "+91 99677 17702" }
+                                        id_phone := Body{ body: "+91 99677 17702" }
                                         Body{ body: "gotigin.com" }
                                     }
                                 }
@@ -975,7 +994,7 @@ script_mod! {
                                         spacing: 4.
                                         Eyebrow{ body: "TRADEMARK" }
                                         CardTitle{ body: "Gotigin" }
-                                        Body{ body: "Memon for “find it” · pronounced go-tee-geen" }
+                                        Body{ body: "Memon for “find it” · pronounced go⁠-⁠tee⁠-⁠geen" }
                                     }
                                     View{
                                         width: Fill height: Fit
@@ -990,7 +1009,7 @@ script_mod! {
                                         flow: Down
                                         spacing: 4.
                                         Eyebrow{ body: "BRANDS" }
-                                        PieceRow{
+                                        close_brands_title := PieceRow{
                                             CardTitlePiece{ body: "Kumkaj ·" }
                                             CardTitlePiece{ body: "Wadhu ·" }
                                             CardTitlePiece{ body: "Ghal Bol" }
@@ -1055,6 +1074,11 @@ script_mod! {
                                 font_cjk_jp := Label{text: "" draw_text +: {text_style: theme.font_regular{font_family: UiCjkJp}}}
                                 font_cjk_kr := Label{text: "" draw_text +: {text_style: theme.font_regular{font_family: UiCjkKr}}}
                                 font_latin_ext := Label{text: "" draw_text +: {text_style: theme.font_regular{font_family: UiLatinExt}}}
+                                font_cyrillic_bold := Label{text: "" draw_text +: {text_style: theme.font_regular{font_family: UiCyrillicBold}}}
+                                font_greek_bold := Label{text: "" draw_text +: {text_style: theme.font_regular{font_family: UiGreekBold}}}
+                                font_latin_ext_bold := Label{text: "" draw_text +: {text_style: theme.font_regular{font_family: UiLatinExtBold}}}
+                                // The theme's bold, to tell bold buttons from regular ones.
+                                font_theme_bold := Label{text: "" draw_text +: {text_style: theme.font_bold{}}}
                             }
                         }
                     }

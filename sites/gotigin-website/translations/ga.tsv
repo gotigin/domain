@@ -15,7 +15,7 @@ trademark	TRÁDMHARCA
 window_title	Gotigin — Áit a mbuaileann an teicneolaíocht leis an bhfionnachtain
 slogan	Áit a mbuaileann an teicneolaíocht leis an bhfionnachtain.
 hero_lede	Gléasraí bogearraí laethúla do ghnó agus úsáid phearsanta — saor ar do ghleasanna.
-promise	PROMISE
+promise	GEALLÚINT
 promise_title	Táirgí iomlána. Saor in aisce chun a úsáid.
 promise_lede	Luchtaigh síos agus rith an táirge iomlán gan costais. Cuirimid airíonna amháin ar seirbhísí roghnaithe a roghnaíonn tú.
 promise_free_title	Saor go hionlán
@@ -77,7 +77,7 @@ valid_to	Bailí go 23 Meitheamh 2036
 registered_office	Oifig chláraithe
 directors	Stiúrthóirí
 contact	Teagmháil
-find_it	Memon ar «aimsigh é» · fuaimnítear go-tee-geen
+find_it	Memon ar «aimsigh é» · fuaimnítear go⁠-⁠tee⁠-⁠geen
 brands_line	Córais ghnó · uirlisí agus aipeanna · cumarsáid
 account	Cuntas
 acct_page_title	Cuntas — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Níl an modh logála isteach sin cumasaithe fós.
 err_too_many	An iomarca iarrachtaí. Bain triail eile as ar ball.
 err_invalid_phone	Úsáid uimhir fóin iomlán le cód tíre (m.sh. +91…).
 err_bad_code	Tá an cód SMS sin mícheart nó imithe in éag.
+acct_sms_expired	Tá seisiún SMS imithe in éag — iarr cód nua.
+acct_auth_timeout	Níorbh fhéidir teagmháil a dhéanamh leis na seirbhísí logála isteach. Seiceáil do nasc idirlín agus athnuaigh an leathanach.
 err_generic	Chuaigh rud éigin amú.
 acct_no_email	(gan ríomhphost)
 acct_email_verified	Ríomhphost fíoraithe
@@ -119,3 +121,6 @@ acct_email_unverified	Níl an ríomhphost fíoraithe fós — féach ar do bhosc
 acct_phone_signed_in	Logáilte isteach le fón
 acct_you_are_in	Tá tú logáilte isteach.
 acct_verify_sent	Seoladh an ríomhphost deimhnithe — seiceáil do bhosca isteach
+lang_search_placeholder	Cuardaigh {n} teanga…
+lang_search_label	Cuardaigh teangacha
+lang_no_match	Níl aon mheaitseáil

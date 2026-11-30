@@ -14,24 +14,24 @@ email	ᱤᱢᱮᱞ
 trademark	ᱵᱮᱯᱟᱨ ᱪᱤᱱᱦᱟᱹ
 window_title	Gotigin — ᱡᱟᱦᱟᱸᱨᱮ ᱴᱮᱠᱱᱚᱞᱚᱡᱤ ᱧᱟᱢ ᱥᱟᱶ ᱧᱟᱯᱟᱢᱚᱜᱼᱟ
 slogan	ᱡᱟᱦᱟᱸᱨᱮ ᱴᱮᱠᱱᱚᱞᱚᱡᱤ ᱧᱟᱢ ᱥᱟᱶ ᱧᱟᱯᱟᱢᱚᱜᱼᱟ.
-hero_lede	Everyday software for business and personal use — free on your devices.
-promise	PROMISE
-promise_title	Full products. Free to use.
-promise_lede	Download and run the complete product at no cost. We charge only for optional services you choose.
-promise_free_title	Free locally
-promise_free_body	The full product on your devices stays free. No paywall on the core tool.
-promise_ads_title	No forced ads
-promise_ads_body	Use the software without ads that interrupt your work.
-promise_charge_title	Pay for services
-promise_charge_body	Optional cloud, demos, visits, and assistance — only when you ask for them.
-promise_open_title	Open where published
-promise_open_body	Public repositories. Local and LAN keep working offline.
-built_with	BUILT WITH
-tech_title	Rust and Makepad
-tech_lede	Most Gotigin products are written in Rust. GUIs use Makepad for fast apps and websites on desktop, mobile, and the web.
-tech_rust_body	Safe, fast, and reliable — built for software that handles real work every day.
-tech_makepad_body	One Rust UI stack for native apps and wasm sites — performant and local-first.
-close_lede	Products free. Services optional.
+hero_lede	ᱵᱮᱯᱟᱨ ᱟᱨ ᱱᱤᱡᱮᱨ ᱵᱮᱵᱷᱟᱨ ᱞᱟᱹᱜᱤᱫ ᱦᱟᱨ ᱫᱤᱱᱟᱜ ᱥᱚᱯᱷᱴᱣᱮᱭᱟᱨ — ᱟᱢᱟᱜ ᱰᱤᱵᱷᱟᱭᱤᱥ ᱨᱮ ᱜᱚᱱᱚᱝ ᱵᱮᱜᱚᱨ᱾
+promise	ᱠᱟᱛᱷᱟ
+promise_title	ᱯᱩᱨᱟᱹ ᱯᱨᱚᱰᱚᱠᱴ ᱠᱚ᱾ ᱵᱮᱵᱷᱟᱨ ᱜᱚᱱᱚᱝ ᱵᱮᱜᱚᱨ᱾
+promise_lede	ᱯᱩᱨᱟᱹ ᱯᱨᱚᱰᱚᱠᱴ ᱜᱚᱱᱚᱝ ᱵᱮᱜᱚᱨ ᱰᱟᱣᱩᱱᱞᱚᱰ ᱟᱨ ᱪᱟᱞᱟᱣ ᱢᱮ᱾ ᱟᱢ ᱡᱟᱦᱟᱸ ᱢᱚᱱᱮ ᱞᱮᱠᱟᱛᱮ ᱥᱮᱵᱟ ᱵᱟᱪᱷᱟᱣᱟᱢ, ᱚᱱᱟ ᱞᱟᱹᱜᱤᱫ ᱜᱮ ᱟᱞᱮ ᱴᱟᱠᱟ ᱦᱟᱛᱟᱣᱟᱞᱮ᱾
+promise_free_title	ᱞᱚᱠᱟᱞ ᱨᱮ ᱜᱚᱱᱚᱝ ᱵᱮᱜᱚᱨ
+promise_free_body	ᱟᱢᱟᱜ ᱰᱤᱵᱷᱟᱭᱤᱥ ᱨᱮ ᱯᱩᱨᱟᱹ ᱯᱨᱚᱰᱚᱠᱴ ᱜᱚᱱᱚᱝ ᱵᱮᱜᱚᱨ ᱛᱟᱦᱮᱸᱱᱟ᱾ ᱢᱩᱬᱩᱛ ᱴᱩᱞ ᱨᱮ ᱯᱮᱣᱟᱞ ᱵᱟᱹᱱᱩᱜᱼᱟ᱾
+promise_ads_title	ᱡᱚᱵᱚᱨᱫᱚᱥᱛᱤ ᱵᱤᱡᱟᱹᱯᱚᱱ ᱵᱟᱹᱱᱩᱜᱼᱟ
+promise_ads_body	ᱟᱢᱟᱜ ᱠᱟᱹᱢᱤ ᱟᱴᱠᱟᱣᱤᱭᱟᱜ ᱵᱤᱡᱟᱹᱯᱚᱱ ᱵᱮᱜᱚᱨ ᱥᱚᱯᱷᱴᱣᱮᱭᱟᱨ ᱵᱮᱵᱷᱟᱨ ᱢᱮ᱾
+promise_charge_title	ᱥᱮᱵᱟ ᱞᱟᱹᱜᱤᱫ ᱴᱟᱠᱟ
+promise_charge_body	ᱢᱚᱱᱮ ᱞᱮᱠᱟᱛᱮ ᱠᱞᱟᱣᱩᱰ, ᱰᱮᱢᱚ, ᱦᱮᱡ ᱧᱮᱞ ᱟᱨ ᱜᱚᱲᱚ — ᱟᱢ ᱠᱷᱚᱡᱚᱜ ᱠᱷᱟᱱ ᱜᱮ᱾
+promise_open_title	ᱡᱟᱦᱟᱸ ᱯᱨᱚᱠᱟᱥ ᱟᱠᱟᱱᱟ ᱚᱱᱟ ᱠᱷᱩᱞᱟᱹ
+promise_open_body	ᱥᱟᱫᱷᱟᱨᱚᱬ ᱨᱮᱯᱚᱡᱤᱴᱚᱨᱤ ᱠᱚ᱾ ᱞᱚᱠᱟᱞ ᱟᱨ LAN ᱤᱱᱴᱟᱨᱱᱮᱴ ᱵᱮᱜᱚᱨ ᱠᱟᱹᱢᱤᱭᱟ ᱛᱟᱦᱮᱸᱱᱟ᱾
+built_with	ᱱᱚᱶᱟ ᱛᱮ ᱵᱮᱱᱟᱣ
+tech_title	Rust ᱟᱨ Makepad
+tech_lede	Gotigin ᱨᱮᱭᱟᱜ ᱡᱟᱹᱥᱛᱤ ᱯᱨᱚᱰᱚᱠᱴ Rust ᱨᱮ ᱚᱞ ᱟᱠᱟᱱᱟ᱾ GUI ᱫᱚ ᱰᱮᱥᱠᱴᱚᱯ, ᱢᱚᱵᱟᱭᱤᱞ ᱟᱨ ᱣᱮᱵ ᱨᱮ ᱞᱚᱜᱚᱱ ᱮᱯ ᱟᱨ ᱣᱮᱵᱥᱟᱭᱤᱴ ᱞᱟᱹᱜᱤᱫ Makepad ᱵᱮᱵᱷᱟᱨᱮᱫᱟ᱾
+tech_rust_body	ᱨᱩᱠᱷᱤᱭᱟᱹ, ᱞᱚᱜᱚᱱ ᱟᱨ ᱯᱟᱹᱛᱭᱟᱹᱣ ᱡᱚᱜ — ᱦᱟᱨ ᱫᱤᱱ ᱥᱟᱹᱨᱤ ᱠᱟᱹᱢᱤ ᱥᱟᱢᱵᱲᱟᱣᱤᱭᱟᱜ ᱥᱚᱯᱷᱴᱣᱮᱭᱟᱨ ᱞᱟᱹᱜᱤᱫ ᱵᱮᱱᱟᱣ ᱟᱠᱟᱱᱟ᱾
+tech_makepad_body	ᱱᱮᱴᱤᱵᱷ ᱮᱯ ᱟᱨ wasm ᱥᱟᱭᱤᱴ ᱞᱟᱹᱜᱤᱫ ᱢᱤᱫᱴᱟᱹᱝ Rust UI ᱥᱴᱮᱠ — ᱞᱚᱜᱚᱱ ᱟᱨ ᱞᱚᱠᱟᱞ ᱢᱟᱬᱟᱝ᱾
+close_lede	ᱯᱨᱚᱰᱚᱠᱴ ᱜᱚᱱᱚᱝ ᱵᱮᱜᱚᱨ᱾ ᱥᱮᱵᱟ ᱢᱚᱱᱮ ᱞᱮᱠᱟᱛᱮ᱾
 brands	ᱵᱨᱟᱱᱰ ᱠᱚ
 brand	ᱵᱨᱟᱱᱰ
 product	ᱯᱨᱚᱰᱚᱠᱴ
@@ -77,7 +77,7 @@ valid_to	23 ᱡᱩᱱ 2036 ᱫᱷᱟᱹᱵᱤᱡ ᱪᱟᱹᱞᱩ
 registered_office	ᱧᱩᱛᱩᱢ ᱚᱞ ᱚᱯᱷᱤᱥ
 directors	ᱰᱤᱨᱮᱠᱴᱚᱨ ᱠᱚ
 contact	ᱡᱚᱲᱟᱣ
-find_it	Memon ᱢᱮᱱᱮᱛ «ᱧᱟᱢ ᱢᱮ» · ᱢᱮᱱ ᱦᱚᱪᱚ go-tee-geen
+find_it	Memon ᱢᱮᱱᱮᱛ «ᱧᱟᱢ ᱢᱮ» · ᱢᱮᱱ ᱦᱚᱪᱚ go⁠-⁠tee⁠-⁠geen
 brands_line	ᱵᱮᱯᱟᱨ ᱥᱤᱥᱴᱚᱢ · ᱴᱩᱞ ᱟᱨ ᱮᱯ · ᱠᱷᱚᱵᱚᱨ
 account	ᱮᱠᱟᱣᱩᱱᱴ
 acct_page_title	ᱮᱠᱟᱣᱩᱱᱴ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ᱱᱚᱣᱟ ᱥᱟᱭᱤᱱ ᱤᱱ ᱦᱚᱨ ᱱᱤᱛᱚᱜ �
 err_too_many	ᱟᱹᱰᱤ ᱵᱟᱹᱲᱛᱤ ᱠᱩᱨᱩᱢᱩᱴᱩ᱾ ᱛᱟᱭᱚᱢ ᱛᱮ ᱫᱚᱦᱲᱟ ᱠᱩᱨᱩᱢᱩᱴᱩ ᱢᱮ᱾
 err_invalid_phone	ᱫᱤᱥᱚᱢ ᱠᱳᱰ ᱥᱟᱶ ᱯᱩᱨᱟᱹ ᱯᱷᱚᱱ ᱱᱚᱢᱵᱚᱨ ᱵᱮᱵᱷᱟᱨ ᱢᱮ (ᱡᱮᱞᱮᱠᱟ +91…)᱾
 err_bad_code	ᱚᱱᱟ SMS ᱠᱳᱰ ᱵᱷᱩᱞ ᱥᱮ ᱚᱠᱛᱚ ᱪᱟᱵᱟ ᱮᱱᱟ᱾
+acct_sms_expired	ᱮᱥᱮᱢᱮᱥ ᱥᱮᱥᱚᱱ ᱥᱮᱛᱮ ᱦᱩᱭ ᱮᱱᱟ — ᱱᱟᱣᱟ ᱠᱳᱰ ᱠᱷᱚᱡᱟᱢ ᱢᱮ᱾
+acct_auth_timeout	ᱥᱟᱭᱤᱱ ᱤᱱ ᱥᱮᱣᱟ ᱠᱚ ᱥᱟᱶ ᱡᱚᱲᱟᱣ ᱵᱟᱝ ᱦᱩᱭ ᱫᱟᱲᱮᱭᱟᱱᱟ᱾ ᱟᱢᱟᱜ ᱤᱱᱴᱟᱨᱱᱮᱴ ᱡᱚᱲᱟᱣ ᱧᱮᱞ ᱠᱟᱛᱮ ᱥᱟᱦᱴᱟ ᱫᱚᱦᱲᱟ ᱡᱷᱤᱡᱽ ᱢᱮ᱾
 err_generic	ᱪᱮᱫ ᱦᱚᱸ ᱵᱷᱩᱞ ᱦᱩᱭᱮᱱᱟ᱾
 acct_no_email	(ᱤᱢᱮᱞ ᱵᱟᱹᱱᱩᱜᱼᱟ)
 acct_email_verified	ᱤᱢᱮᱞ ᱥᱟᱹᱵᱤᱛ ᱮᱱᱟ
@@ -119,3 +121,6 @@ acct_email_unverified	ᱤᱢᱮᱞ ᱱᱤᱛᱚᱜ ᱦᱟᱹᱵᱤᱡ ᱵᱟᱝ 
 acct_phone_signed_in	ᱯᱷᱚᱱ ᱛᱮ ᱥᱟᱭᱤᱱ ᱤᱱ ᱮᱱᱟ
 acct_you_are_in	ᱟᱢ ᱥᱟᱭᱤᱱ ᱤᱱ ᱢᱮᱱᱟᱢᱟ᱾
 acct_verify_sent	ᱥᱟᱹᱵᱤᱛ ᱤᱢᱮᱞ ᱠᱩᱞ ᱮᱱᱟ — ᱤᱱᱵᱚᱠᱥ ᱧᱮᱞ ᱢᱮ
+lang_search_placeholder	{n} ᱯᱟᱹᱨᱥᱤ ᱥᱮᱸᱫᱽᱨᱟ ᱢᱮ…
+lang_search_label	ᱯᱟᱹᱨᱥᱤ ᱥᱮᱸᱫᱽᱨᱟ ᱢᱮ
+lang_no_match	ᱡᱟᱦᱟᱱ ᱵᱟᱝ ᱢᱤᱞᱟᱹᱣᱮᱱᱟ

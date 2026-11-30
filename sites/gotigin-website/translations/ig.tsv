@@ -15,7 +15,7 @@ trademark	AKARA AHỊA
 window_title	Gotigin — Ebe teknụzụ na nchọpụta na-ezute
 slogan	Ebe teknụzụ na nchọpụta na-ezute.
 hero_lede	Ngwaọrụ kwa ụbọchị maka ọrụ na ihe ndị onwe onye — nke e nyere ozugbo na gịgide.
-promise	PROMISE
+promise	NKWA
 promise_title	Ihe nhazi zuru oke. Nnwere ike iji ya ozugbo.
 promise_lede	Tụfuo ma mee ka ọ rụọ ọrụ n'ozugbo na-enweghị ụgwọ. Anyị na-achụta naanị maka ọrụ nhọrọ ị chọrọ.
 promise_free_title	Nnwere ike ozugbo n'ebe dị
@@ -77,7 +77,7 @@ valid_to	Ọ dị irè ruo 23 Juun 2036
 registered_office	Ụlọ ọrụ edebanyere aha
 directors	Ndị isi
 contact	Kọntaktị
-find_it	Memon maka «chọta ya» · a na-akpọ ya go-tee-geen
+find_it	Memon maka «chọta ya» · a na-akpọ ya go⁠-⁠tee⁠-⁠geen
 brands_line	Sistemụ azụmahịa · ngwaọrụ na ngwa · nkwukọrịta
 account	Akaụntụ
 acct_page_title	Akaụntụ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	A gbanyebeghị ụzọ ịbanye ahụ.
 err_too_many	Ị nwaala ọtụtụ ugboro. Nwaa ọzọ emechaa.
 err_invalid_phone	Jiri nọmba ekwentị zuru oke ya na koodu mba (dịka +91…).
 err_bad_code	Koodu SMS ahụ ezighị ezi ma ọ bụ agwụla.
+acct_sms_expired	Oge SMS agwụla — rịọ koodu ọhụrụ.
+acct_auth_timeout	Anyị enweghị ike iru ọrụ ịbanye. Lelee njikọ ịntanetị gị, wee mee ka ibe a dị ọhụrụ.
 err_generic	Ihe ezighị ezi mere.
 acct_no_email	(enweghị ozi-e)
 acct_email_verified	E kwadoro ozi-e
@@ -119,3 +121,6 @@ acct_email_unverified	A kwadobeghị ozi-e — lee igbe ozi gị
 acct_phone_signed_in	Ị banyere site n’ekwentị
 acct_you_are_in	Ị banyela.
 acct_verify_sent	E zigara ozi-e nkwenye — lelee igbe ozi gị
+lang_search_placeholder	Chọọ n’ime asụsụ {n}…
+lang_search_label	Chọọ asụsụ
+lang_no_match	Ọ dịghị ihe dabara

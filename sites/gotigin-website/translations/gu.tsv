@@ -77,7 +77,7 @@ valid_to	23 જૂન 2036 સુધી માન્ય
 registered_office	નોંધાયેલ કાર્યાલય
 directors	ડિરેક્ટરો
 contact	સંપર્ક
-find_it	Memon માં «તે શોધો» · ઉચ્ચાર go-tee-geen
+find_it	Memon માં «તે શોધો» · ઉચ્ચાર go⁠-⁠tee⁠-⁠geen
 brands_line	ધંધાની સિસ્ટમ · સાધનો અને ઍપ · સંચાર
 account	ખાતું
 acct_page_title	ખાતું — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	આ સાઇન-ઇન રીત હજી ચાલુ નથ�
 err_too_many	બહુ વધારે પ્રયત્નો. પછીથી ફરી પ્રયત્ન કરો.
 err_invalid_phone	દેશ કોડ સાથે આખો ફોન નંબર લખો (જેમ કે +91…).
 err_bad_code	એ SMS કોડ ખોટો છે અથવા તેની મુદત પૂરી થઈ છે.
+acct_sms_expired	SMS સત્રની મુદત પૂરી થઈ — નવો કોડ માંગો.
+acct_auth_timeout	સાઇન-ઇન સેવાઓનો સંપર્ક થઈ શક્યો નહીં. તમારું ઇન્ટરનેટ તપાસો અને પેજ રિફ્રેશ કરો.
 err_generic	કંઈક ખોટું થયું.
 acct_no_email	(ઈમેલ નથી)
 acct_email_verified	ઈમેલની ચકાસણી થઈ
@@ -119,3 +121,6 @@ acct_email_unverified	ઈમેલની ચકાસણી હજી થઈ ન
 acct_phone_signed_in	ફોનથી સાઇન ઇન છે
 acct_you_are_in	તમે સાઇન ઇન છો.
 acct_verify_sent	ચકાસણી ઈમેલ મોકલ્યો — તમારું ઇનબૉક્સ જુઓ
+lang_search_placeholder	{n} ભાષાઓમાં શોધો…
+lang_search_label	ભાષાઓ શોધો
+lang_no_match	કંઈ મળતું નથી

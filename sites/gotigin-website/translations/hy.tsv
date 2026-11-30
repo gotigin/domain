@@ -77,7 +77,7 @@ valid_to	Վավեր է մինչև 23 հունիսի 2036
 registered_office	Գրանցված գրասենյակ
 directors	Տնօրեններ
 contact	Կապ
-find_it	Memon՝ «գտիր այն» բառի համար · արտասանություն go-tee-geen
+find_it	Memon՝ «գտիր այն» բառի համար · արտասանություն go⁠-⁠tee⁠-⁠geen
 brands_line	Բիզնես համակարգեր · գործիքներ և հավելվածներ · հաղորդակցություն
 account	Հաշիվ
 acct_page_title	Հաշիվ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Մուտքի այդ եղանակը դեռ միացված չէ։
 err_too_many	Չափազանց շատ փորձեր։ Փորձեք ավելի ուշ։
 err_invalid_phone	Օգտագործեք հեռախոսի ամբողջական համարը՝ երկրի կոդով (օրինակ՝ +91…)։
 err_bad_code	SMS կոդը սխալ է կամ ժամկետանց։
+acct_sms_expired	SMS նստաշրջանը ավարտվել է — խնդրեք նոր կոդ։
+acct_auth_timeout	Չհաջողվեց կապ հաստատել մուտքի ծառայությունների հետ։ Ստուգեք ինտերնետային կապը և թարմացրեք էջը։
 err_generic	Ինչ-որ բան սխալ ընթացավ։
 acct_no_email	(էլ. փոստ չկա)
 acct_email_verified	Էլ. փոստը հաստատված է
@@ -119,3 +121,6 @@ acct_email_unverified	Էլ. փոստը դեռ հաստատված չէ՝ ստու
 acct_phone_signed_in	Մուտք եք գործել հեռախոսով
 acct_you_are_in	Դուք մուտք եք գործել։
 acct_verify_sent	Հաստատման նամակն ուղարկվել է — ստուգեք մուտքային արկղը
+lang_search_placeholder	Որոնել {n} լեզուների մեջ…
+lang_search_label	Լեզուների որոնում
+lang_no_match	Համապատասխանություն չկա

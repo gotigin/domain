@@ -51,6 +51,19 @@ Legal Markdown lives in [`docs/legal/`](../../docs/legal/). Present with
 Firebase project: **`gotigin-com`** (`.firebaserc`). Attach custom domain
 **gotigin.com** in Hosting after first deploy.
 
+`preview-web.sh` and `deploy-firebase.sh` pass `-Z trim-paths --config
+'profile.release.trim-paths="object"'` after `build` (cargo-makepad sets
+`RUSTFLAGS` itself; arguments after `build` reach cargo unchanged), so panic
+locations and `file!()` in the wasm read `/rustc/<hash>/library/…`,
+`/cargo/registry/<id>/<crate>-<version>/…` or a workspace-relative path,
+never `$HOME/.rustup` or `$HOME/.cargo`. Check:
+`grep -aoE '/home/[a-z0-9_]+/[^/]*/' sites/gotigin-website/public/*.wasm | sort | uniq -c`.
+Four strings remain: Makepad's `script_mod!` stores
+`env!("CARGO_MANIFEST_DIR")` (this crate, makepad-platform, -draw, -widgets)
+to resolve crate resource URLs, and no compiler flag remaps `env!` — that
+needs a Makepad patch (in the Wadhu workspace, which `vendor/` links to).
+Changing the setting recompiles everything once (std included).
+
 ## The shell around the wasm
 
 Several things live in the HTML, because nothing can run before the wasm has
@@ -83,6 +96,14 @@ arrived and link crawlers never run it at all:
   copies of the two IBM Plex Sans faces to the characters in `src/*.rs`
   plus plain Latin: 355 KB → 90 KB, the same pixels. A character the page
   starts to use is picked up on the next deploy.
+- **Where the fonts come from** — `resources/fonts/`: the `IBMPlexSans-*`
+  faces are Makepad's bundled copies (`vendor/makepad/widgets/resources`,
+  byte-identical); the `NotoSans*` faces are notofonts' static hinted TTFs,
+  `https://raw.githubusercontent.com/notofonts/notofonts.github.io/d14cc173a70dc57962ed2d4ad278fc9df83bf9f3/fonts/<Family>/hinted/ttf/<Family>-<Weight>.ttf`
+  (`NotoSans-SemiBold.ttf` SHA-256 `a4e91fd5…76f92d0`, added 2026-11-29 for
+  Latin-extended headings); `SiteCJK-*` are cut from noto-cjk Sans2.004.
+  Fonts come from these upstream releases, never from a machine's font
+  folder.
 
 What the page downloads (measured 2026-11-21, empty cache): the wasm is
 1.3 MB compressed — the Makepad runtime, already built for size (opt-level

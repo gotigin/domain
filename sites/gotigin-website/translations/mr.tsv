@@ -28,9 +28,9 @@ promise_open_title	प्रकाशित झालेल्या ठिक�
 promise_open_body	github.com/gotigin अंतर्गत सार्वजनिक कोड. स्थानिक आणि LAN ऑफलाईन काम करत राहते.
 built_with	निर्मित केले आहे
 tech_title	Rust आणि Makepad
-tech_lede	सर्वात जास्त Gotigin उत्पादने Rust मध्ये लिहिली आहेत. GUIs हे Makepad वापरतात, ज्यामुळे डेस्कटॉप, मोबाईल आणि वेबवर जलद अॅप्स आणि वेबसाइट्स मिळतात.
+tech_lede	सर्वात जास्त Gotigin उत्पादने Rust मध्ये लिहिली आहेत. GUIs हे Makepad वापरतात, ज्यामुळे डेस्कटॉप, मोबाईल आणि वेबवर जलद ॲप्स आणि वेबसाइट्स मिळतात.
 tech_rust_body	सुरक्षित, जलद आणि विश्वासार्ह — हे दैनंदिन वास्तविक कामासाठी सॉफ्टवेअरसाठी तयार केले आहे.
-tech_makepad_body	मूळ अॅप्स आणि wasm साइट्ससाठी एकच Rust UI स्टॅक — कार्यक्षम आणि स्थानिक-प्रथम.
+tech_makepad_body	मूळ ॲप्स आणि wasm साइट्ससाठी एकच Rust UI स्टॅक — कार्यक्षम आणि स्थानिक-प्रथम.
 close_lede	उत्पादने मोफत. सेवा पर्यायी.
 brands	ब्रँड
 brand	ब्रँड
@@ -40,8 +40,8 @@ khaynjo_blurb	रेस्टॉरंट OS. टेबल, KOT, बिल, द�
 moklanjo_blurb	कुरिअर डेस्क. बुकिंग, पक्ष, दिवसाची वही.
 kirano_blurb	Kirana. यादी, साठा, khata, GST रोख पावती.
 tabiyat_blurb	औषध काउंटर. बॅच, मुदत, साठा, GST बिल.
-wadhu_blurb	Memon मध्ये «अधिक». साधने · अॅप · अधिक.
-wadhu_note	पुन्हा वापरली जाणारी साधने, युटिल आणि अॅप. संदेशवाहक नाही.
+wadhu_blurb	Memon मध्ये «अधिक». साधने · ॲप · अधिक.
+wadhu_note	पुन्हा वापरली जाणारी साधने, युटिल आणि ॲप. संदेशवाहक नाही.
 sms_gateway_blurb	आधी Android वर SIM संदेश. LAN आणि Bluetooth मोफत राहतात.
 sms_relay_blurb	जोडलेल्या गेटवेसाठी ऐच्छिक इंटरनेट थर.
 connect_blurb	WhatsApp Cloud API चा पूल.
@@ -77,8 +77,8 @@ valid_to	23 जून 2036 पर्यंत वैध
 registered_office	नोंदणीकृत कार्यालय
 directors	संचालक
 contact	संपर्क
-find_it	Memon मध्ये «ते शोधा» · उच्चार go-tee-geen
-brands_line	व्यवसाय प्रणाली · साधने आणि अॅप · संवाद
+find_it	Memon मध्ये «ते शोधा» · उच्चार go⁠-⁠tee⁠-⁠geen
+brands_line	व्यवसाय प्रणाली · साधने आणि ॲप · संवाद
 account	खाते
 acct_page_title	खाते — Gotigin
 acct_lede	Gotigin कंपनी साइटच्या सुविधांसाठी साइन इन करा. उत्पाद साइटवरील तेच पर्याय — ईमेल, प्रदाता किंवा फोन.
@@ -112,6 +112,8 @@ err_not_allowed	ही साइन-इन पद्धत अजून सु�
 err_too_many	खूप प्रयत्न झाले. नंतर पुन्हा प्रयत्न करा.
 err_invalid_phone	देश कोडसह संपूर्ण फोन नंबर द्या (उदा. +91…).
 err_bad_code	तो SMS कोड चुकीचा आहे किंवा त्याची मुदत संपली आहे.
+acct_sms_expired	एसएमएस सत्र संपले — नवीन कोड मागवा.
+acct_auth_timeout	साइन-इन सेवांशी संपर्क होऊ शकला नाही. तुमचे इंटरनेट तपासा आणि पेज रिफ्रेश करा.
 err_generic	काहीतरी चुकले.
 acct_no_email	(ईमेल नाही)
 acct_email_verified	ईमेलची पडताळणी झाली
@@ -119,3 +121,6 @@ acct_email_unverified	ईमेलची पडताळणी अजून झ�
 acct_phone_signed_in	फोनने साइन इन आहे
 acct_you_are_in	तुम्ही साइन इन आहात.
 acct_verify_sent	पडताळणी ईमेल पाठवला — तुमचा इनबॉक्स पाहा
+lang_search_placeholder	{n} भाषांमध्ये शोधा…
+lang_search_label	भाषा शोधा
+lang_no_match	काहीही जुळत नाही

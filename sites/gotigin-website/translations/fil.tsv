@@ -15,7 +15,7 @@ trademark	TATAR
 window_title	Gotigin — Kung saan nagtatagpo ang teknolohiya at ang pagtuklas
 slogan	Kung saan nagtatagpo ang teknolohiya at ang pagtuklas.
 hero_lede	Software pang-araw-araw para sa negosyo at gamit na personal — libre sa iyong mga device.
-promise	PROMISE
+promise	PANGAKO
 promise_title	Mga produkto na kumpleto. Libre gamitin.
 promise_lede	I-download at i-run ang kumpletong produkto nang walang bayad. Tinatanggap namin lang ang mga serbisyo na piliin mo.
 promise_free_title	Libre lokal
@@ -77,7 +77,7 @@ valid_to	Balido hanggang 23 Hunyo 2036
 registered_office	Rehistradong opisina
 directors	Mga direktor
 contact	Makipag-ugnayan
-find_it	Memon para sa «hanapin ito» · bigkas go-tee-geen
+find_it	Memon para sa «hanapin ito» · bigkas go⁠-⁠tee⁠-⁠geen
 brands_line	Mga sistema ng negosyo · kasangkapan at app · komunikasyon
 account	Akawnt
 acct_page_title	Akawnt — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Hindi pa naka-enable ang paraang iyon ng pag-sign in.
 err_too_many	Masyadong maraming pagsubok. Subukang muli mamaya.
 err_invalid_phone	Gumamit ng buong numero ng telepono na may code ng bansa (hal. +91…).
 err_bad_code	Mali o expired na ang SMS code na iyon.
+acct_sms_expired	Nag-expire na ang SMS session — humingi ng bagong code.
+acct_auth_timeout	Hindi makakonekta sa mga serbisyo ng pag-sign in. Tingnan ang koneksyon mo sa internet at i-refresh ang pahina.
 err_generic	May nangyaring mali.
 acct_no_email	(walang e-mail)
 acct_email_verified	Na-verify ang e-mail
@@ -119,3 +121,6 @@ acct_email_unverified	Hindi pa na-verify ang e-mail — tingnan ang inbox mo
 acct_phone_signed_in	Naka-sign in gamit ang telepono
 acct_you_are_in	Naka-sign in ka na.
 acct_verify_sent	Naipadala ang e-mail sa pag-verify — tingnan ang inbox mo
+lang_search_placeholder	Maghanap sa {n} wika…
+lang_search_label	Maghanap ng wika
+lang_no_match	Walang tumutugma

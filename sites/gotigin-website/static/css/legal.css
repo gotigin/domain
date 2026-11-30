@@ -46,9 +46,11 @@ body {
   display: block;
 }
 .brand-text { font-size: 1rem; }
+/* Logical margins: the account page is translated and mirrors in a
+   right-to-left language (the English legal bodies stay left-to-right). */
 .nav-toggle {
   display: none;
-  margin-left: auto;
+  margin-inline-start: auto;
   min-height: 44px;
   min-width: 44px;
   padding: 0.55rem 0.9rem;
@@ -69,7 +71,7 @@ body {
   display: flex;
   flex-wrap: nowrap;
   gap: 0.35rem;
-  margin-left: auto;
+  margin-inline-start: auto;
   align-items: center;
 }
 .topnav a {
@@ -111,8 +113,14 @@ em { color: var(--ink); }
 strong { color: var(--ink); }
 hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5rem 0; }
 table { border-collapse: collapse; width: 100%; margin: 0.75rem 0; font-size: 0.95rem; }
-th, td { border: 1px solid var(--rule); padding: 0.45rem 0.55rem; text-align: left; vertical-align: top; color: var(--muted); }
+/* Company ids and the phone number (present-legal.sh wraps them). */
+.nowrap { white-space: nowrap; }
+th, td { border: 1px solid var(--rule); padding: 0.45rem 0.55rem; text-align: start; vertical-align: top; color: var(--muted); }
 th { color: var(--ink); }
+/* Two-column tables split at the middle, like the ones pandoc gives a
+   50/50 <colgroup> (it does so only when a source row is long), so the
+   dividers of the tables on one page line up. */
+tr > :first-child:nth-last-child(2) { width: 50%; }
 .legal-nav { margin-top: 2rem; color: var(--muted); }
 .legal-foot {
   margin-top: 1rem;
@@ -139,7 +147,7 @@ th { color: var(--ink); }
     flex-wrap: nowrap;
     align-items: stretch;
     width: 100%;
-    margin-left: 0;
+    margin-inline-start: 0;
     gap: 0.35rem;
   }
   .topbar.nav-open .topnav { display: flex; }

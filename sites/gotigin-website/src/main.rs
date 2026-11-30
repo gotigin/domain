@@ -15,7 +15,7 @@ mod locale;
 #[path = "../../_shared/i18n/site_i18n.rs"]
 mod site_i18n;
 
-use site_i18n::{ScriptGroup, SiteLang};
+use site_i18n::{FitSizes, ScriptGroup, SiteLang};
 
 app_main!(App);
 
@@ -122,7 +122,40 @@ pub struct App {
     /// widget shows which `locale::EN` key.
     #[rust]
     lang: SiteLang,
+    /// The inline nav row, in the language shown, would squeeze the brand
+    /// (`measure_top_bar`): the bar uses the Menu drawer at any width.
+    #[rust]
+    nav_too_wide: bool,
+    /// Sizes the fit pass set on the company id lines (`fit_ids`).
+    #[rust]
+    fit_sizes: FitSizes,
+    /// Draws left in which `fit_ids` measures again (script faces and the
+    /// layout settle a few frames after a language or width change).
+    #[rust]
+    fit_frames: u16,
+    /// Redraw on the next frame (`redraw_fitted`).
+    #[rust]
+    redraw_next_frame: bool,
 }
+
+/// Draws `fit_ids` keeps measuring after a language or width change.
+const FIT_FRAMES: u16 = 30;
+
+/// Company id lines and the phone number: one token each, so on a narrow
+/// card they shrink to one line (down to `site_i18n::FIT_MIN_SCALE`) rather
+/// than break inside ("UDYAM-GJ-20-" / "0301312", "U62011GJ2026PTC1796" / "60").
+const ID_LINES: [&[LiveId]; 10] = [
+    ids!(id_cin),
+    ids!(id_udyam),
+    ids!(id_duns),
+    ids!(id_pan),
+    ids!(id_tan),
+    ids!(id_gstin),
+    ids!(id_dpiit),
+    ids!(id_shops),
+    ids!(id_support_mail),
+    ids!(id_phone),
+];
 
 /// Font files that draw a script's copy (crate-relative) — the `Ui*`
 /// families in `ui.rs`. Latin languages keep each widget's own family;
@@ -163,6 +196,18 @@ pub fn script_font_files(group: ScriptGroup) -> Vec<&'static str> {
     let mut files = vec![PLEX];
     files.extend(script);
     files
+}
+
+/// Font files that draw a script's bold copy (headings, nav): the `Ui*Bold`
+/// families in `ui.rs` where the site has one (`ScriptGroup::bold_proto_id`),
+/// else the regular files.
+pub fn script_bold_font_files(group: ScriptGroup) -> Vec<&'static str> {
+    const PLEX_SEMIBOLD: &str = "resources/fonts/IBMPlexSans-SemiBold.ttf";
+    match group {
+        ScriptGroup::Cyrillic | ScriptGroup::Greek => vec![PLEX_SEMIBOLD],
+        ScriptGroup::LatinExt => vec![PLEX_SEMIBOLD, "resources/fonts/NotoSans-SemiBold.ttf"],
+        other => script_font_files(other),
+    }
 }
 
 /// Makepad language chip → `#lang` (lang-nav.js opens the 115-language picker).
@@ -351,9 +396,19 @@ impl App {
         self.lang.style_widget(&toggle, font.as_ref(), rtl);
         self.paint_nav_toggle(cx);
         self.paint_lang_chip(cx);
+        // The rows of brand names follow the page's side, like the copy
+        // around them, in a right-to-left language.
+        for path in [ids!(brands_title), ids!(close_brands_title)] {
+            if let Some(mut row) = self.ui.view(cx, path).borrow_mut() {
+                row.layout.align.x = if rtl { 1.0 } else { 0.0 };
+            }
+        }
         self.ui
             .window(cx, ids!(main_window))
             .set_title(cx, &self.tr("window_title"));
+        // New words: the nav and the id lines measure again.
+        self.fit_frames = FIT_FRAMES;
+        self.measure_top_bar(cx);
         self.ui.redraw(cx);
     }
 
@@ -377,6 +432,8 @@ impl App {
             return;
         }
         self.laid_out = Some(key);
+        // New widths: the id lines measure again on the next draws.
+        self.fit_frames = FIT_FRAMES;
 
         let min_side = tier.side_pad();
         let side = min_side.max((layout_w - tier.max_content()) / 2.0);
@@ -402,7 +459,7 @@ impl App {
             }
         }
 
-        let nav_inline = layout_w >= NAV_INLINE_FROM;
+        let nav_inline = layout_w >= NAV_INLINE_FROM && !self.nav_too_wide;
         if nav_inline {
             self.nav_open = false;
         }
@@ -516,6 +573,92 @@ impl App {
             ids!(close_lede),
         ] {
             Self::set_md_size(cx, &self.ui, id, lede_px);
+        }
+    }
+
+    /// Whether the inline nav row leaves the brand its own width in the
+    /// language shown; when it does not, the bar switches to the Menu drawer
+    /// (Georgian labels at 1280 px squeezed "Gotigin" to a sliver). Widths
+    /// are measured in the face each part draws with; script faces arrive a
+    /// few frames late, so Draw measures again. Re-lays out only on a change.
+    fn measure_top_bar(&mut self, cx: &mut Cx) {
+        let size = self.ui.window(cx, ids!(main_window)).get_inner_size(cx);
+        if size.x < 1.0 || size.y < 1.0 {
+            return;
+        }
+        let layout_w = size.x.max(MIN_WIDTH);
+        let ui = self.ui.clone();
+        // A button's text width plus its own side padding.
+        let button_w = |cx: &mut Cx, path: &[LiveId], side_pad: f64| -> f64 {
+            let text = ui.widget(cx, path).text();
+            match ui.button(cx, path).borrow() {
+                Some(b) => site_i18n::text_width(cx, &b.draw_text, &text) + side_pad,
+                None => 0.0,
+            }
+        };
+        // Brand: 40 px mark, 10 px gap, the name with its 2 + 4 px padding.
+        let brand = 40.0 + 10.0 + button_w(cx, ids!(brand_home), 6.0);
+        let mut parts = Vec::new();
+        for path in [
+            ids!(nav_home),
+            ids!(nav_about),
+            ids!(nav_privacy),
+            ids!(nav_terms),
+            ids!(nav_cancellation),
+            ids!(nav_deletion),
+            ids!(nav_help),
+            ids!(nav_support),
+            ids!(nav_login),
+            ids!(nav_lang),
+        ] {
+            parts.push(button_w(cx, path, 20.0));
+        }
+        parts.push(44.0); // GitHub mark
+        let nav: f64 = parts.iter().sum::<f64>() + 6.0 * (parts.len() as f64 - 1.0);
+        // Bar padding 20 + 20, 10 px between brand and nav, 16 px to breathe.
+        let need = 40.0 + brand + 10.0 + nav + 16.0;
+        let too_wide = need > layout_w;
+        if too_wide != self.nav_too_wide {
+            self.nav_too_wide = too_wide;
+            self.laid_out = None;
+            self.apply_responsive(cx);
+            self.redraw_fitted(cx);
+        }
+    }
+
+    /// Redraw after a measure pass changed the page. A redraw asked for while
+    /// the page draws (`Event::Draw`, where the passes measure) is dropped by
+    /// Makepad, so the Georgian Menu bar stayed off screen until a scroll:
+    /// redraw on the next frame as well.
+    fn redraw_fitted(&mut self, cx: &mut Cx) {
+        self.ui.redraw(cx);
+        self.redraw_next_frame = true;
+        let _ = cx.new_next_frame();
+    }
+
+    /// Fit each company id line on one line of its card (`ID_LINES`).
+    /// Runs on draws while `fit_frames` lasts: widths are known after a draw.
+    fn fit_ids(&mut self, cx: &mut Cx) {
+        if self.fit_frames == 0 {
+            return;
+        }
+        self.fit_frames -= 1;
+        let mut changed = false;
+        for path in ID_LINES {
+            let line = self.ui.widget(cx, path);
+            let w = line.area().rect(cx).size.x;
+            if w > 1.0 {
+                changed |= site_i18n::fit_markdown(
+                    cx,
+                    &line,
+                    w,
+                    site_i18n::Fit::Line,
+                    &mut self.fit_sizes,
+                );
+            }
+        }
+        if changed {
+            self.redraw_fitted(cx);
         }
     }
 
@@ -713,6 +856,16 @@ impl AppMain for App {
             Event::Startup | Event::WindowGeomChange(_) => self.apply_responsive(cx),
             // hashchange (`#l=`, `#lang`) arrives as Signal on web.
             Event::Signal => self.sync_lang(cx),
+            // Widths are known after a draw, and script faces load after the
+            // first one: measure the nav and fit the id lines again.
+            Event::Draw(_) => {
+                self.measure_top_bar(cx);
+                self.fit_ids(cx);
+            }
+            Event::NextFrame(_) if self.redraw_next_frame => {
+                self.redraw_next_frame = false;
+                self.ui.redraw(cx);
+            }
             _ => {}
         }
     }

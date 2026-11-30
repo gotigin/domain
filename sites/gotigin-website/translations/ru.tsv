@@ -77,7 +77,7 @@ valid_to	Действует до 23 июня 2036
 registered_office	Юридический адрес
 directors	Директора
 contact	Контакт
-find_it	Memon для «найти это» · произносится go-tee-geen
+find_it	Memon для «найти это» · произносится go⁠-⁠tee⁠-⁠geen
 brands_line	Системы для бизнеса · инструменты и приложения · связь
 account	Аккаунт
 acct_page_title	Аккаунт — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Этот способ входа пока не включён.
 err_too_many	Слишком много попыток. Повторите позже.
 err_invalid_phone	Укажите полный номер телефона с кодом страны (например, +91…).
 err_bad_code	Этот SMS-код неверен или истёк.
+acct_sms_expired	Сеанс SMS истёк — запросите новый код.
+acct_auth_timeout	Не удалось связаться со службами входа. Проверьте подключение и обновите страницу.
 err_generic	Что-то пошло не так.
 acct_no_email	(нет почты)
 acct_email_verified	Почта подтверждена
@@ -119,3 +121,6 @@ acct_email_unverified	Почта ещё не подтверждена — про
 acct_phone_signed_in	Вход по телефону
 acct_you_are_in	Вы вошли.
 acct_verify_sent	Письмо для подтверждения отправлено — проверьте входящие
+lang_search_placeholder	Поиск среди {n} языков…
+lang_search_label	Поиск языка
+lang_no_match	Совпадений нет

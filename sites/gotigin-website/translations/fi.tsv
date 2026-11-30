@@ -77,7 +77,7 @@ valid_to	Voimassa 23. kesäkuuta 2036 asti
 registered_office	Rekisteröity toimipaikka
 directors	Johtajat
 contact	Yhteys
-find_it	Memon ilmaukselle ”löydä se” · äännetään go-tee-geen
+find_it	Memon ilmaukselle ”löydä se” · äännetään go⁠-⁠tee⁠-⁠geen
 brands_line	Liiketoimintajärjestelmät · työkalut ja sovellukset · viestintä
 account	Tili
 acct_page_title	Tili — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Tätä kirjautumistapaa ei ole vielä otettu käyttöön.
 err_too_many	Liian monta yritystä. Yritä myöhemmin uudelleen.
 err_invalid_phone	Käytä koko puhelinnumeroa maatunnuksen kanssa (esim. +91…).
 err_bad_code	Tekstiviestikoodi on väärä tai vanhentunut.
+acct_sms_expired	Tekstiviestiistunto on vanhentunut — pyydä uusi koodi.
+acct_auth_timeout	Kirjautumispalveluihin ei saatu yhteyttä. Tarkista nettiyhteys ja päivitä sivu.
 err_generic	Jokin meni pieleen.
 acct_no_email	(ei sähköpostia)
 acct_email_verified	Sähköposti vahvistettu
@@ -119,3 +121,6 @@ acct_email_unverified	Sähköpostia ei ole vielä vahvistettu — tarkista saapu
 acct_phone_signed_in	Kirjautunut puhelimella
 acct_you_are_in	Olet kirjautunut sisään.
 acct_verify_sent	Vahvistusviesti lähetetty — tarkista saapuneet
+lang_search_placeholder	Hae {n} kielestä…
+lang_search_label	Kielihaku
+lang_no_match	Mikään kieli ei vastaa hakua

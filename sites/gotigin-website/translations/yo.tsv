@@ -77,7 +77,7 @@ valid_to	Ó wúlò títí di 23 Oṣù Kẹfà 2036
 registered_office	Ọ́fíìsì tí a forúkọsílẹ̀
 directors	Àwọn olùdarí
 contact	Olùbásọ̀rọ̀
-find_it	Memon fún «wá a» · a ń pè é go-tee-geen
+find_it	Memon fún «wá a» · a ń pè é go⁠-⁠tee⁠-⁠geen
 brands_line	Àwọn ètò òwò · irinṣẹ́ àti áàpù · ìbánisọ̀rọ̀
 account	Àkáǹtì
 acct_page_title	Àkáǹtì — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	A kò tí ì mú ọ̀nà ìwọlé yẹn ṣiṣẹ́.
 err_too_many	Ìgbìyànjú ti pọ̀ jù. Gbìyànjú lẹ́ẹ̀kan sí i nígbà mìíràn.
 err_invalid_phone	Lo nọ́ńbà fóònù kíkún pẹ̀lú kóòdù orílẹ̀-èdè (fún àpẹẹrẹ +91…).
 err_bad_code	Kóòdù SMS yẹn kò tọ́ tàbí ó ti parí.
+acct_sms_expired	Àkókò SMS ti parí — béèrè fún kódù tuntun.
+acct_auth_timeout	A kò lè kàn sí àwọn iṣẹ́ ìwọlé. Ẹ ṣàyẹ̀wò ìsopọ̀ íntánẹ́ẹ̀tì yín, kí ẹ sì sọ ojú-ìwé yìí dọ̀tun.
 err_generic	Nǹkan kan ṣàṣìṣe.
 acct_no_email	(kò sí ímeèlì)
 acct_email_verified	A ti jẹ́rìí ímeèlì
@@ -119,3 +121,6 @@ acct_email_unverified	A kò tí ì jẹ́rìí ímeèlì — ẹ wo àpótí ím
 acct_phone_signed_in	Ẹ wọlé pẹ̀lú fóònù
 acct_you_are_in	Ẹ ti wọlé.
 acct_verify_sent	A ti fi ímeèlì ìjẹ́rìísí ránṣẹ́ — wo àpótí rẹ
+lang_search_placeholder	Ṣàwárí èdè {n}…
+lang_search_label	Ṣàwárí èdè
+lang_no_match	Kò sí èyí tó bá a mu

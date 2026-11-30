@@ -77,7 +77,7 @@ valid_to	23 জুন 2036 পর্যন্ত বৈধ
 registered_office	নিবন্ধিত কার্যালয়
 directors	পরিচালক
 contact	যোগাযোগ
-find_it	Memon-এ «এটি খুঁজুন» · উচ্চারণ go-tee-geen
+find_it	Memon-এ «এটি খুঁজুন» · উচ্চারণ go⁠-⁠tee⁠-⁠geen
 brands_line	ব্যবসার সিস্টেম · সরঞ্জাম ও অ্যাপ · যোগাযোগ
 account	অ্যাকাউন্ট
 acct_page_title	অ্যাকাউন্ট — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	সাইন-ইনের এই উপায় এখনো �
 err_too_many	অনেকবার চেষ্টা হয়েছে। পরে আবার চেষ্টা করুন।
 err_invalid_phone	দেশের কোডসহ পুরো ফোন নম্বর দিন (যেমন +91…)।
 err_bad_code	এই SMS কোড ভুল বা মেয়াদ শেষ।
+acct_sms_expired	এসএমএস সেশনের মেয়াদ শেষ — নতুন কোড চান।
+acct_auth_timeout	সাইন-ইনের পরিষেবার সঙ্গে যোগাযোগ করা যায়নি। আপনার ইন্টারনেট সংযোগ পরীক্ষা করে পেজটি রিফ্রেশ করুন।
 err_generic	কিছু একটা ভুল হয়েছে।
 acct_no_email	(ইমেইল নেই)
 acct_email_verified	ইমেইল যাচাই হয়েছে
@@ -119,3 +121,6 @@ acct_email_unverified	ইমেইল এখনো যাচাই হয়ন�
 acct_phone_signed_in	ফোন দিয়ে সাইন ইন করা
 acct_you_are_in	আপনি সাইন ইন করেছেন।
 acct_verify_sent	যাচাইয়ের ইমেইল পাঠানো হয়েছে — আপনার ইনবক্স দেখুন
+lang_search_placeholder	{n}টি ভাষায় খুঁজুন…
+lang_search_label	ভাষা খুঁজুন
+lang_no_match	কিছু মেলেনি

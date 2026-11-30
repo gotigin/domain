@@ -77,7 +77,7 @@ valid_to	Važi do 23. juna 2036.
 registered_office	Registrovano sjedište
 directors	Direktori
 contact	Kontakt
-find_it	Memonski za „nađi to“ · izgovara se go-tee-geen
+find_it	Memonski za „nađi to“ · izgovara se go⁠-⁠tee⁠-⁠geen
 brands_line	Poslovni sistemi · alati i aplikacije · komunikacija
 account	Moj račun
 acct_page_title	Račun — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Taj način prijave još nije uključen.
 err_too_many	Previše pokušaja. Pokušajte kasnije.
 err_invalid_phone	Upotrijebite cijeli broj telefona s pozivnim brojem zemlje (npr. +91…).
 err_bad_code	Taj SMS kod je pogrešan ili je istekao.
+acct_sms_expired	SMS sesija je istekla — zatražite novi kôd.
+acct_auth_timeout	Nije moguće povezati se s uslugama za prijavu. Provjerite vezu i osvježite stranicu.
 err_generic	Nešto je pošlo naopako.
 acct_no_email	(nema e-pošte)
 acct_email_verified	E-pošta potvrđena
@@ -119,3 +121,6 @@ acct_email_unverified	E-pošta još nije potvrđena — provjerite prijemno sand
 acct_phone_signed_in	Prijavljeni telefonom
 acct_you_are_in	Prijavljeni ste.
 acct_verify_sent	E-pošta za potvrdu je poslana — provjerite prijemno sanduče
+lang_search_placeholder	Pretražite {n} jezika…
+lang_search_label	Pretraga jezika
+lang_no_match	Nijedan jezik ne odgovara

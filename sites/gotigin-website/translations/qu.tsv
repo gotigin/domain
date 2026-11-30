@@ -77,7 +77,7 @@ valid_to	23 Junio 2036kama allin
 registered_office	Qillqasqa wasi
 directors	Kamachiqkuna
 contact	Rimanakuy
-find_it	Memon «tariy» ninanpaq · go-tee-geen nisqa
+find_it	Memon «tariy» ninanpaq · go⁠-⁠tee⁠-⁠geen nisqa
 brands_line	Qhatuy sistimakuna · llamk'anakuna wan appkuna · rimanakuy
 account	Cuenta
 acct_page_title	Cuenta — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Chay yaykuna ñanqa manaraq kicharisqachu.
 err_too_many	Ancha askha kuti malliykuna. Qhipaman yapamanta malliy.
 err_invalid_phone	Suyup unanchanwan hunt’asqa teléfono yupayta llamk’achiy (kayhina +91…).
 err_bad_code	Chay SMS unanchaqa pantasqam utaq tukukapunña.
+acct_sms_expired	SMS tiyay tukukurqa — musuq código mañakuy.
+acct_auth_timeout	Yaykuna yanapakuykunaman mana chayayta atikurqanchu. Internet t’inkiyniykita qhaway, chaymanta kay p’anqata musuqyachiy.
 err_generic	Imapas mana allinchu karqan.
 acct_no_email	(mana correo kanchu)
 acct_email_verified	Correo takyachisqa
@@ -119,3 +121,6 @@ acct_email_unverified	Correoqa manaraq takyachisqachu — willakuy waqaychanayki
 acct_phone_signed_in	Teléfonowan yaykusqa
 acct_you_are_in	Yaykusqañam kanki.
 acct_verify_sent	Chiqa correo apachisqa — yaykuna qillqata qhaway
+lang_search_placeholder	{n} simikunapi maskay…
+lang_search_label	Simikunata maskay
+lang_no_match	Manan imapas tupanchu

@@ -77,7 +77,7 @@ valid_to	23 जून 2036 तक मान्य
 registered_office	पंजीकृत दफ्तर
 directors	निदेशक सब
 contact	संपर्क
-find_it	Memon मतलब «एकरा खोजऽ» · उच्चारण go-tee-geen
+find_it	Memon मतलब «एकरा खोजऽ» · उच्चारण go⁠-⁠tee⁠-⁠geen
 brands_line	व्यापार तंत्र · औजार आ ऐप · संचार
 account	खाता
 acct_page_title	खाता — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ई साइन-इन तरीका अभी चालू �
 err_too_many	बहुते कोसिस हो गेल। बाद में फिन कोसिस करऽ।
 err_invalid_phone	देस के कोड के साथे पूरा फ़ोन नंबर लिखऽ (जइसे +91…)।
 err_bad_code	ई SMS कोड गलत हे या एकर समय खतम हो गेल।
+acct_sms_expired	एसएमएस सत्र खतम हो गेल — नया कोड मांगू।
+acct_auth_timeout	साइन-इन सेवा से संपर्क न हो सकल। अपन इंटरनेट संपर्क जांचऽ आउ पन्ना ताजा करऽ।
 err_generic	कुछ गड़बड़ हो गेल।
 acct_no_email	(ईमेल नइ हई)
 acct_email_verified	ईमेल पक्का हो गेल
@@ -119,3 +121,6 @@ acct_email_unverified	ईमेल अभी पक्का नञ् — अ�
 acct_phone_signed_in	फ़ोन से साइन इन भेल
 acct_you_are_in	तूँ साइन इन ह।
 acct_verify_sent	सत्यापन ईमेल भेज देल गेल — अपन इनबॉक्स देखऽ
+lang_search_placeholder	{n} भाषा में खोजऽ…
+lang_search_label	भाषा खोजऽ
+lang_no_match	कुछ नञ् मिलल

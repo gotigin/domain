@@ -77,7 +77,7 @@ valid_to	Сапраўдна да 23 чэрвеня 2036
 registered_office	Зарэгістраваны офіс
 directors	Дырэктары
 contact	Кантакт
-find_it	Memon для «знайдзі гэта» · вымаўляецца go-tee-geen
+find_it	Memon для «знайдзі гэта» · вымаўляецца go⁠-⁠tee⁠-⁠geen
 brands_line	Бізнес-сістэмы · інструменты і праграмы · камунікацыя
 account	Уліковы запіс
 acct_page_title	Уліковы запіс — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Гэты спосаб уваходу пакуль не ўклю�
 err_too_many	Занадта шмат спроб. Паўтарыце пазней.
 err_invalid_phone	Пазначце поўны нумар тэлефона з кодам краіны (напрыклад, +91…).
 err_bad_code	Гэты SMS-код няправільны або тэрмін яго дзеяння скончыўся.
+acct_sms_expired	Сеанс SMS скончыўся — запытайце новы код.
+acct_auth_timeout	Не ўдалося звязацца са службамі ўваходу. Праверце злучэнне і абнавіце старонку.
 err_generic	Нешта пайшло не так.
 acct_no_email	(няма электроннай пошты)
 acct_email_verified	Пошта пацверджана
@@ -119,3 +121,6 @@ acct_email_unverified	Пошта яшчэ не пацверджана — пра
 acct_phone_signed_in	Уваход па тэлефоне
 acct_you_are_in	Вы ўвайшлі.
 acct_verify_sent	Ліст пацверджання адасланы — праверце ўваходныя
+lang_search_placeholder	Пошук сярод {n} моў…
+lang_search_label	Пошук мовы
+lang_no_match	Няма супадзенняў

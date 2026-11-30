@@ -12,7 +12,7 @@
 # Writes static/media/link-preview.jpg: the real first screen at 1200x630
 # (the size every one of those apps accepts for a large preview), as a JPEG
 # under 300 KB (WhatsApp drops bigger pictures; some apps cannot read WebP).
-# Needs chromium (or google-chrome) and ImageMagick.
+# Needs google-chrome-stable (or $CHROME) and ImageMagick.
 set -euo pipefail
 
 SITE="$(cd "$(dirname "$0")/.." && pwd)"
@@ -23,11 +23,11 @@ H=630
 MAX_BYTES=300000
 
 BROWSER=""
-for b in chromium chromium-browser google-chrome google-chrome-stable; do
-  if command -v "$b" >/dev/null 2>&1; then BROWSER="$b"; break; fi
+for b in "${CHROME:-}" google-chrome-stable google-chrome; do
+  if [[ -n "$b" ]] && command -v "$b" >/dev/null 2>&1; then BROWSER="$b"; break; fi
 done
 if [[ -z "$BROWSER" ]]; then
-  echo "error: chromium or google-chrome required" >&2
+  echo "error: google-chrome-stable required (or set CHROME)" >&2
   exit 1
 fi
 if ! command -v magick >/dev/null 2>&1; then
@@ -40,6 +40,10 @@ trap 'rm -rf "$WORK"' EXIT
 
 # The page is a WebGL canvas: software GL so it also paints on a machine with
 # no display. The time budget covers the wasm download and the first frames.
+# Run from a desktop session (DISPLAY / WAYLAND_DISPLAY set), the headless
+# browser painted nothing ("only 1 colours"); it never needs the desktop's
+# display, so it gets neither.
+env -u DISPLAY -u WAYLAND_DISPLAY \
 "$BROWSER" --headless=new --no-first-run --user-data-dir="$WORK/profile" \
   --hide-scrollbars --use-angle=swiftshader --enable-unsafe-swiftshader \
   --ignore-gpu-blocklist --force-device-scale-factor=1 \

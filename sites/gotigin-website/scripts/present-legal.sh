@@ -27,6 +27,11 @@ if [[ ! -f "$PREVIEW" ]]; then
   exit 1
 fi
 PREVIEW_V="$(sha256sum "$PREVIEW" | cut -c1-10)"
+# The account page is hand-written HTML with the same preview tags: keep its
+# picture address in step with the picture (it kept an old ?v= otherwise).
+sed -i -E "s#(link-preview\.jpg\?v=)[0-9a-f]+#\1$PREVIEW_V#g" "$SITE/static/account/index.html"
+# Kept on one line wherever they appear (extended regex alternatives).
+NOWRAP='UDYAM-GJ-20-0301312|U62011GJ2026PTC179660|D-U-N-S|\+91 99677 17702'
 
 present() {
   local slug="$1" title="$2" description="$3" canonical="$4" md_name="$5"
@@ -48,6 +53,10 @@ present() {
     -V canonical="$canonical" \
     -V preview_v="$PREVIEW_V" \
     -o "$out_dir/index.html"
+  # Company ids and the phone number are one token each: a phone browser
+  # broke them at their hyphens ("UDYAM-GJ-20-" / "0301312"). Only body
+  # text carries them (never a <meta>/<title>/<link> attribute).
+  sed -i -E "/<(meta|title|link) /!s/($NOWRAP)/<span class=\"nowrap\">\1<\/span>/g" "$out_dir/index.html"
   cp "$md" "$SITE/static/${slug}.md"
   if [[ -d "$SITE/public" ]]; then
     mkdir -p "$SITE/public/$slug"

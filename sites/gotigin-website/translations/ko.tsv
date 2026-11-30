@@ -77,7 +77,7 @@ valid_to	2036년 6월 23일까지 유효
 registered_office	등기 사무소
 directors	이사
 contact	연락
-find_it	Memon으로 «그것을 찾다» · 발음 go-tee-geen
+find_it	Memon으로 «그것을 찾다» · 발음 go⁠-⁠tee⁠-⁠geen
 brands_line	사업 시스템 · 도구와 앱 · 통신
 account	계정
 acct_page_title	계정 — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	그 로그인 방법은 아직 사용할 수 없습니다.
 err_too_many	시도 횟수가 너무 많습니다. 나중에 다시 시도하세요.
 err_invalid_phone	국가 번호를 포함한 전체 전화번호를 입력하세요 (예: +91…).
 err_bad_code	SMS 코드가 틀렸거나 만료되었습니다.
+acct_sms_expired	SMS 세션이 만료되었습니다. 새 코드를 요청하세요.
+acct_auth_timeout	로그인 서비스에 연결할 수 없습니다. 인터넷 연결을 확인하고 페이지를 새로 고치세요.
 err_generic	문제가 발생했습니다.
 acct_no_email	(이메일 없음)
 acct_email_verified	이메일 인증됨
@@ -119,3 +121,6 @@ acct_email_unverified	이메일이 아직 인증되지 않았습니다 — 받�
 acct_phone_signed_in	휴대폰으로 로그인됨
 acct_you_are_in	로그인되었습니다.
 acct_verify_sent	인증 메일을 보냈습니다 — 받은편지함을 확인하세요
+lang_search_placeholder	언어 {n}개 검색…
+lang_search_label	언어 검색
+lang_no_match	일치하는 항목 없음

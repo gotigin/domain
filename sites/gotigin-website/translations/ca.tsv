@@ -77,7 +77,7 @@ valid_to	Vàlid fins al 23 de juny de 2036
 registered_office	Domicili social
 directors	Directors
 contact	Contacte
-find_it	Memon per a «troba-ho» · es pronuncia go-tee-geen
+find_it	Memon per a «troba-ho» · es pronuncia go⁠-⁠tee⁠-⁠geen
 brands_line	Sistemes de negoci · eines i aplicacions · comunicació
 account	Compte
 acct_page_title	Compte — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Aquest mètode d’inici de sessió encara no està activat.
 err_too_many	Massa intents. Torna-ho a provar més tard.
 err_invalid_phone	Fes servir el número de telèfon complet amb el prefix del país (p. ex. +91…).
 err_bad_code	Aquest codi SMS és incorrecte o ha caducat.
+acct_sms_expired	La sessió d'SMS ha caducat: demaneu un codi nou.
+acct_auth_timeout	No s’ha pogut connectar amb els serveis d’inici de sessió. Comprova la connexió a internet i actualitza la pàgina.
 err_generic	Alguna cosa ha anat malament.
 acct_no_email	(sense correu)
 acct_email_verified	Correu verificat
@@ -119,3 +121,6 @@ acct_email_unverified	El correu encara no està verificat — revisa la safata d
 acct_phone_signed_in	Sessió iniciada amb el telèfon
 acct_you_are_in	Has iniciat la sessió.
 acct_verify_sent	S'ha enviat el correu de verificació — reviseu la safata d'entrada
+lang_search_placeholder	Cerca entre {n} llengües…
+lang_search_label	Cerca llengües
+lang_no_match	Cap coincidència

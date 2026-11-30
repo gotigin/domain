@@ -15,7 +15,7 @@ trademark	MARCA REGISTRADA
 window_title	Gotigin — Onde a tecnologia encontra a descoberta
 slogan	Onde a tecnologia encontra a descoberta.
 hero_lede	Software para uso diário em negócios e pessoal — gratuito nos seus dispositivos.
-promise	PROMISE
+promise	PROMESSA
 promise_title	Produtos completos. Gratuitos para usar.
 promise_lede	Baixe e execute o produto completo sem custo. Cobramos apenas por serviços opcionais que você escolher.
 promise_free_title	Gratuito localmente
@@ -77,7 +77,7 @@ valid_to	Válido até 23 de junho de 2036
 registered_office	Sede registrada
 directors	Diretores
 contact	Contato
-find_it	Memon para “encontrar” · pronuncia-se go-tee-geen
+find_it	Memon para “encontrar” · pronuncia-se go⁠-⁠tee⁠-⁠geen
 brands_line	Sistemas de negócio · ferramentas e apps · comunicação
 account	Minha conta
 acct_page_title	Minha conta — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Essa forma de entrar ainda não está ativada.
 err_too_many	Muitas tentativas. Tente de novo mais tarde.
 err_invalid_phone	Use o número completo com o código do país (ex.: +91…).
 err_bad_code	Esse código SMS está errado ou expirou.
+acct_sms_expired	A sessão de SMS expirou — peça um novo código.
+acct_auth_timeout	Não foi possível acessar os serviços de login. Verifique sua conexão e atualize a página.
 err_generic	Algo deu errado.
 acct_no_email	(sem e-mail)
 acct_email_verified	E-mail verificado
@@ -119,3 +121,6 @@ acct_email_unverified	E-mail ainda não verificado — confira sua caixa de entr
 acct_phone_signed_in	Conectado pelo telefone
 acct_you_are_in	Você entrou.
 acct_verify_sent	E-mail de verificação enviado — confira sua caixa de entrada
+lang_search_placeholder	Busque entre {n} idiomas…
+lang_search_label	Buscar idiomas
+lang_no_match	Nenhum idioma corresponde

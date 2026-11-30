@@ -77,7 +77,7 @@ valid_to	2036-njy ýylyň 23-nji iýunyna çenli güýji bar
 registered_office	Hasaba alnan edara
 directors	Direktorlar
 contact	Aragatnaşyk
-find_it	Memon dilinde «ony tap» · aýdylyşy go-tee-geen
+find_it	Memon dilinde «ony tap» · aýdylyşy go⁠-⁠tee⁠-⁠geen
 brands_line	Işewürlik ulgamlary · gurallar we programmalar · aragatnaşyk
 account	Akkaunt
 acct_page_title	Akkaunt — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Bu giriş usuly entek açylmadyk.
 err_too_many	Synanyşyklar gaty köp. Soňrak gaýtadan synanyşyň.
 err_invalid_phone	Ýurt kody bilen doly telefon belgisini ulanyň (meselem +91…).
 err_bad_code	Bu SMS kody nädogry ýa-da möhleti geçen.
+acct_sms_expired	SMS sessiýasynyň möhleti gutardy — täze kod soraň.
+acct_auth_timeout	Giriş hyzmatlaryna birigip bolmady. Internet birikmäňizi barlaň we sahypany täzeläň.
 err_generic	Bir zat ýalňyş boldy.
 acct_no_email	(e-poçta ýok)
 acct_email_verified	E-poçta tassyklandy
@@ -119,3 +121,6 @@ acct_email_unverified	E-poçta entek tassyklanmady — gelen hatlaryňyzy barla�
 acct_phone_signed_in	Telefon bilen girildi
 acct_you_are_in	Siz girdiňiz.
 acct_verify_sent	Tassyklama haty iberildi — gelen hatlaryňyzy barlaň
+lang_search_placeholder	{n} dilden gözläň…
+lang_search_label	Dil gözlegi
+lang_no_match	Laýyk gelýän netije ýok

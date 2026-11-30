@@ -77,7 +77,7 @@ valid_to	Важи до 23 јуни 2036
 registered_office	Регистрирано седиште
 directors	Директори
 contact	Контакт
-find_it	Memon за „најди го“ · се изговара go-tee-geen
+find_it	Memon за „најди го“ · се изговара go⁠-⁠tee⁠-⁠geen
 brands_line	Бизнис-системи · алатки и апликации · комуникација
 account	Профил
 acct_page_title	Профил — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Тој начин на најава уште не е вклуч�
 err_too_many	Премногу обиди. Обидете се подоцна.
 err_invalid_phone	Користете целосен телефонски број со код на земјата (на пр. +91…).
 err_bad_code	Тој SMS-код е погрешен или е истечен.
+acct_sms_expired	Сесијата за SMS истече — побарајте нов код.
+acct_auth_timeout	Не успеавме да се поврземе со услугите за најава. Проверете ја врската и освежете ја страницата.
 err_generic	Нешто тргна наопаку.
 acct_no_email	(нема е-пошта)
 acct_email_verified	Е-поштата е потврдена
@@ -119,3 +121,6 @@ acct_email_unverified	Е-поштата уште не е потврдена — 
 acct_phone_signed_in	Најавени со телефон
 acct_you_are_in	Се најавивте.
 acct_verify_sent	Е-поштата за потврда е испратена — проверете го сандачето
+lang_search_placeholder	Пребарувајте меѓу {n} јазици…
+lang_search_label	Пребарување на јазици
+lang_no_match	Нема совпаѓања

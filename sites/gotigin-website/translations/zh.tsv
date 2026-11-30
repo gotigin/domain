@@ -77,7 +77,7 @@ valid_to	有效期至2036年6月23日
 registered_office	注册办事处
 directors	董事
 contact	联系
-find_it	Memon 语意为「找到它」· 读作 go-tee-geen
+find_it	Memon 语意为「找到它」· 读作 go⁠-⁠tee⁠-⁠geen
 brands_line	经营系统 · 工具与应用 · 通信
 account	账户
 acct_page_title	账户 — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	该登录方式尚未启用。
 err_too_many	尝试次数过多，请稍后再试。
 err_invalid_phone	请输入带国家代码的完整电话号码（例如 +91…）。
 err_bad_code	该短信验证码错误或已过期。
+acct_sms_expired	短信会话已过期，请重新获取验证码。
+acct_auth_timeout	无法连接登录服务。请检查网络连接并刷新页面。
 err_generic	出了点问题。
 acct_no_email	（无邮箱）
 acct_email_verified	邮箱已验证
@@ -119,3 +121,6 @@ acct_email_unverified	邮箱尚未验证——请查看收件箱
 acct_phone_signed_in	已通过手机登录
 acct_you_are_in	您已登录。
 acct_verify_sent	验证邮件已发送——请查看收件箱
+lang_search_placeholder	搜索 {n} 种语言…
+lang_search_label	搜索语言
+lang_no_match	没有匹配结果

@@ -77,7 +77,7 @@ valid_to	23 ଜୁନ 2036 ପର୍ଯ୍ୟନ୍ତ ବୈଧ
 registered_office	ପଞ୍ଜିକୃତ କାର୍ଯ୍ୟାଳୟ
 directors	ନିର୍ଦ୍ଦେଶକ
 contact	ଯୋଗାଯୋଗ
-find_it	Memon ଅର୍ଥ «ଖୋଜି ବାହାର କରନ୍ତୁ» · ଉଚ୍ଚାରଣ go-tee-geen
+find_it	Memon ଅର୍ଥ «ଖୋଜି ବାହାର କରନ୍ତୁ» · ଉଚ୍ଚାରଣ go⁠-⁠tee⁠-⁠geen
 brands_line	ବ୍ୟବସାୟ ବ୍ୟବସ୍ଥା · ଉପକରଣ ଓ ଆପ · ଯୋଗାଯୋଗ
 account	ଆକାଉଣ୍ଟ
 acct_page_title	ଆକାଉଣ୍ଟ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ସେହି ସାଇନ-ଇନ ପଦ୍ଧତି ଏଯାଏ
 err_too_many	ବହୁତ ଥର ଚେଷ୍ଟା ହେଲା। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।
 err_invalid_phone	ଦେଶ କୋଡ ସହ ପୂରା ଫୋନ ନମ୍ବର ଦିଅନ୍ତୁ (ଯେପରି +91…)।
 err_bad_code	ସେହି SMS କୋଡ ଭୁଲ ବା ଅବଧି ସରିଯାଇଛି।
+acct_sms_expired	SMS ସେସନ୍ ସମାପ୍ତ ହେଲା — ନୂଆ କୋଡ୍ ମାଗନ୍ତୁ।
+acct_auth_timeout	ସାଇନ-ଇନ ସେବା ସହିତ ଯୋଗାଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ଆପଣଙ୍କ ଇଣ୍ଟରନେଟ ସଂଯୋଗ ଯାଞ୍ଚ କରି ପୃଷ୍ଠାଟି ରିଫ୍ରେସ କରନ୍ତୁ।
 err_generic	କିଛି ଭୁଲ ହେଲା।
 acct_no_email	(ଇମେଲ ନାହିଁ)
 acct_email_verified	ଇମେଲ ଯାଞ୍ଚ ହେଲା
@@ -119,3 +121,6 @@ acct_email_unverified	ଇମେଲ ଏଯାଏଁ ଯାଞ୍ଚ ହୋଇନ�
 acct_phone_signed_in	ଫୋନରେ ସାଇନ ଇନ ହୋଇଛି
 acct_you_are_in	ଆପଣ ସାଇନ ଇନ ହୋଇଛନ୍ତି।
 acct_verify_sent	ସତ୍ୟାପନ ଇମେଲ ପଠାଗଲା — ଇନବକ୍ସ ଦେଖନ୍ତୁ
+lang_search_placeholder	{n} ଭାଷାରେ ଖୋଜନ୍ତୁ…
+lang_search_label	ଭାଷା ଖୋଜନ୍ତୁ
+lang_no_match	କିଛି ମେଳ ଖାଉନାହିଁ

@@ -35,14 +35,14 @@ close_lede	產品免費，服務可選。
 brands	品牌
 brand	品牌
 product	產品
-kumkaj_blurb	面向經營的操作係统。
-khaynjo_blurb	餐厅操作係统。餐桌、KOT、帳單、日结。
-moklanjo_blurb	快遞柜臺。訂舱、往來方、日賬。
+kumkaj_blurb	面向經營的操作系統。
+khaynjo_blurb	餐廳操作系統。餐桌、KOT、帳單、日結。
+moklanjo_blurb	快遞櫃臺。訂艙、往來方、日賬。
 kirano_blurb	Kirana。目錄、庫存、khata、GST 現金小票。
-tabiyat_blurb	藥房柜臺。批次、效期、庫存、GST 帳單。
-wadhu_blurb	Memon 语意為「更多」。工具 · 應用 · 更多。
+tabiyat_blurb	藥房櫃臺。批次、效期、庫存、GST 帳單。
+wadhu_blurb	Memon 語意為「更多」。工具 · 應用 · 更多。
 wadhu_note	可重用的工具、實用程式和應用。不是通訊軟體。
-sms_gateway_blurb	以 Android 為先的 SIM 訊息。LAN 和 Bluetooth 始终免費。
+sms_gateway_blurb	以 Android 為先的 SIM 訊息。LAN 和 Bluetooth 始終免費。
 sms_relay_blurb	給已配對閘道的可選網際網路層。
 connect_blurb	通往 WhatsApp Cloud API 的橋。
 ghalbol_blurb	通訊產品。
@@ -57,28 +57,28 @@ data_deletion	資料刪除
 deletion_blurb	如何申請刪除。
 support_blurb	電子郵件、電話和產品去向。
 help_blurb	名稱、產品和站點。
-about_blurb	公司登记與聯絡方式。
+about_blurb	公司登記與聯絡方式。
 cookies	Cookie
 cookies_blurb	gotigin.com 上的 Cookie。
 security	安全
-security_blurb	如何报告漏洞。
+security_blurb	如何報告漏洞。
 company	公司
 company_lede	私人有限公司。Dhoraji，Gujarat。2026年6月24日成立。
-registration	登记
+registration	登記
 cin	CIN
 incorporated	2026年6月24日成立
 share_capital	股本 ₹1,00,000
 limited_by_shares	股份有限 · Gujarat
-tax	税
-gst_regular	GST 常规 · 自2026年7月4日
+tax	稅
+gst_regular	GST 常規 · 自2026年7月4日
 recognition	認可
-issued	2026年7月8日签發
+issued	2026年7月8日簽發
 valid_to	有效期至2036年6月23日
 registered_office	註冊辦事處
 directors	董事
 contact	聯絡
-find_it	Memon 语意為「找到它」· 读作 go-tee-geen
-brands_line	經營係统 · 工具與應用 · 通信
+find_it	Memon 語意為「找到它」· 讀作 go⁠-⁠tee⁠-⁠geen
+brands_line	經營系統 · 工具與應用 · 通信
 account	帳戶
 acct_page_title	帳戶 — Gotigin
 acct_lede	登入以使用 Gotigin 公司網站的功能。選項與各產品網站相同——電子郵件、登入服務或手機。
@@ -112,6 +112,8 @@ err_not_allowed	該登入方式尚未啟用。
 err_too_many	嘗試次數過多，請稍後再試。
 err_invalid_phone	請輸入含國碼的完整電話號碼（例如 +91…）。
 err_bad_code	該簡訊驗證碼錯誤或已過期。
+acct_sms_expired	簡訊工作階段已過期，請重新索取驗證碼。
+acct_auth_timeout	無法連線至登入服務。請檢查網路連線並重新整理頁面。
 err_generic	發生了一些問題。
 acct_no_email	（沒有電子郵件）
 acct_email_verified	電子郵件已驗證
@@ -119,3 +121,6 @@ acct_email_unverified	電子郵件尚未驗證——請查看收件匣
 acct_phone_signed_in	已透過手機登入
 acct_you_are_in	您已登入。
 acct_verify_sent	驗證郵件已寄出——請查看收件匣
+lang_search_placeholder	搜尋 {n} 種語言…
+lang_search_label	搜尋語言
+lang_no_match	沒有符合的結果

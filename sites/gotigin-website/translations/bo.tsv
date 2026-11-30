@@ -14,24 +14,24 @@ email	གློག་འཕྲིན།
 trademark	ཚོང་རྟགས།
 window_title	Gotigin — ལག་རྩལ་དང་རྙེད་པ་འཕྲད་ས།
 slogan	ལག་རྩལ་དང་རྙེད་པ་འཕྲད་ས།
-hero_lede	Everyday software for business and personal use — free on your devices.
-promise	PROMISE
-promise_title	Full products. Free to use.
-promise_lede	Download and run the complete product at no cost. We charge only for optional services you choose.
-promise_free_title	Free locally
-promise_free_body	The full product on your devices stays free. No paywall on the core tool.
-promise_ads_title	No forced ads
-promise_ads_body	Use the software without ads that interrupt your work.
-promise_charge_title	Pay for services
-promise_charge_body	Optional cloud, demos, visits, and assistance — only when you ask for them.
-promise_open_title	Open where published
-promise_open_body	Public repositories. Local and LAN keep working offline.
-built_with	BUILT WITH
-tech_title	Rust and Makepad
-tech_lede	Most Gotigin products are written in Rust. GUIs use Makepad for fast apps and websites on desktop, mobile, and the web.
-tech_rust_body	Safe, fast, and reliable — built for software that handles real work every day.
-tech_makepad_body	One Rust UI stack for native apps and wasm sites — performant and local-first.
-close_lede	Products free. Services optional.
+hero_lede	ཚོང་ལས་དང་སྒེར་སྤྱོད་ཆེད་ཉིན་རེའི་མཉེན་ཆས། — ཁྱེད་ཀྱི་སྒྲིག་ཆས་སྟེང་རིན་མེད།
+promise	དམ་བཅའ།
+promise_title	ཐོན་རྫས་ཆ་ཚང་། བཀོལ་སྤྱོད་རིན་མེད།
+promise_lede	ཐོན་རྫས་ཆ་ཚང་རིན་མེད་དུ་ཕབ་ལེན་བྱས་ནས་སྤྱོད་ཆོག ཁྱེད་ཀྱིས་འདེམས་པའི་འདོད་བློའི་ཞབས་ཞུ་ཁོ་ནའི་རིན་ལེན།
+promise_free_title	ས་གནས་སུ་རིན་མེད།
+promise_free_body	ཁྱེད་ཀྱི་སྒྲིག་ཆས་སྟེང་གི་ཐོན་རྫས་ཆ་ཚང་རྟག་ཏུ་རིན་མེད། ལག་ཆ་གཙོ་བོ་ལ་རིན་སྒོ་མེད།
+promise_ads_title	བཙན་འཛུལ་གྱི་ཁྱབ་བསྒྲགས་མེད།
+promise_ads_body	ཁྱེད་ཀྱི་ལས་ཀར་བར་ཆད་བཟོ་བའི་ཁྱབ་བསྒྲགས་མེད་པར་མཉེན་ཆས་སྤྱོད།
+promise_charge_title	ཞབས་ཞུའི་རིན་སྤྲོད།
+promise_charge_body	འདོད་བློའི་སྤྲིན་ཞབས། ཚོད་ལྟ། ཐུག་འཕྲད། རོགས་རམ། — ཁྱེད་ཀྱིས་ཞུ་དུས་ཁོ་ནར།
+promise_open_title	སྤེལ་ཟིན་པ་རྣམས་སྒོ་ཕྱེ།
+promise_open_body	སྤྱི་སྤྱོད་མཛོད་ཁང་། ས་གནས་དང་ LAN དྲ་རྒྱ་མེད་ཀྱང་ལས་ཀ་བྱེད་མུས།
+built_with	འདི་དག་གིས་བཟོས།
+tech_title	Rust དང་ Makepad
+tech_lede	Gotigin གི་ཐོན་རྫས་མང་ཆེ་བ་ Rust ཐོག་བྲིས་ཡོད། GUI རྣམས་ཀྱིས་ Makepad བཀོལ་ནས་ཅོག་སྟེང་། ལག་ཐོགས། དྲ་རྒྱ་བཅས་སུ་མྱུར་བའི་ཉེར་སྤྱོད་དང་དྲ་ཚིགས་བཟོ།
+tech_rust_body	བདེ་འཇགས། མྱུར་པོ། ཡིད་རྟོན་རུང་བ། — ཉིན་རེར་ལས་ཀ་དངོས་སྒྲུབ་པའི་མཉེན་ཆས་ཆེད་བཟོས།
+tech_makepad_body	རང་སའི་ཉེར་སྤྱོད་དང་ wasm དྲ་ཚིགས་ཆེད་ Rust UI རིམ་པ་གཅིག — མྱུར་ལ་ས་གནས་གཙོ་བོར་འཛིན།
+close_lede	ཐོན་རྫས་རིན་མེད། ཞབས་ཞུ་འདོད་བློ་ལྟར།
 brands	རྟགས།
 brand	རྟགས།
 product	ཐོན་རྫས།
@@ -77,7 +77,7 @@ valid_to	23 ཟླ་དྲུག་ 2036 བར་ཆོག
 registered_office	ཐོ་འགོད་ཡིག་ཚང་།
 directors	ལམ་སྟོན་པ།
 contact	འབྲེལ་གཏུག
-find_it	Memon ནི་«རྙེད»ཡིན་ · ཀློག་སྟངས་ go-tee-geen
+find_it	Memon ནི་«རྙེད»ཡིན་ · ཀློག་སྟངས་ go⁠-⁠tee⁠-⁠geen
 brands_line	ཚོང་ལས་མ་ལག་ · ལག་ཆ་དང་ཉེར་སྤྱོད་ · འབྲེལ་འདྲིས།
 account	ཐོ་ཁོངས།
 acct_page_title	ཐོ་ཁོངས། — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ནང་འཛུལ་ཐབས་ལམ་དེ་ད་ད�
 err_too_many	ཚོད་ལྟ་མང་དྲགས་སོང་། རྗེས་སུ་ཡང་བསྐྱར་ཚོད་ལྟ་བྱེད་རོགས།
 err_invalid_phone	རྒྱལ་ཁབ་ཀྱི་ཨང་རྟགས་དང་བཅས་པའི་ཁ་པར་ཨང་གྲངས་ཆ་ཚང་བེད་སྤྱོད་རོགས། (དཔེར་ན། +91…)
 err_bad_code	SMS ཨང་རྟགས་དེ་ནོར་བའམ་དུས་ཡོལ་སོང་།
+acct_sms_expired	SMS ཚོགས་འདུའི་དུས་ཚོད་ཐིམ་སོང་། — ཨང་རྟགས་གསར་པ་ཞུ།
+acct_auth_timeout	ནང་འཛུལ་ཞབས་ཞུ་དང་འབྲེལ་བ་བྱེད་མ་ཐུབ། ཁྱེད་ཀྱི་དྲ་རྒྱའི་འབྲེལ་མཐུད་ལ་བརྟག་དཔྱད་བྱས་ནས་ཤོག་ངོས་གསར་བསྐྱར་བྱེད་རོགས།
 err_generic	ནོར་འཁྲུལ་ཞིག་བྱུང་སོང་།
 acct_no_email	(གློག་འཕྲིན་མེད།)
 acct_email_verified	གློག་འཕྲིན་ར་སྤྲོད་ཟིན།
@@ -119,3 +121,6 @@ acct_email_unverified	གློག་འཕྲིན་ད་དུང་ར་�
 acct_phone_signed_in	ཁ་པར་གྱིས་ནང་འཛུལ་ཟིན།
 acct_you_are_in	ཁྱེད་ནང་འཛུལ་ཟིན།
 acct_verify_sent	ར་སྤྲོད་གློག་འཕྲིན་བཏང་ཟིན་ — འབྱོར་སྒམ་ལ་ལྟ་རོགས།
+lang_search_placeholder	སྐད་ཡིག {n} ནང་ནས་འཚོལ་རོགས…
+lang_search_label	སྐད་ཡིག་འཚོལ་ཞིབ།
+lang_no_match	མཐུན་པ་མེད།

@@ -77,7 +77,7 @@ valid_to	23 জুন 2036 লৈকে বৈধ
 registered_office	পঞ্জীভুক্ত কাৰ্যালয়
 directors	পৰিচালক
 contact	যোগাযোগ
-find_it	Memon মানে «বিচাৰি উলিয়াওক» · উচ্চাৰণ go-tee-geen
+find_it	Memon মানে «বিচাৰি উলিয়াওক» · উচ্চাৰণ go⁠-⁠tee⁠-⁠geen
 brands_line	ব্যৱসায় ব্যৱস্থা · সঁজুলি আৰু এপ · যোগাযোগ
 account	একাউণ্ট
 acct_page_title	একাউণ্ট — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	এই ছাইন-ইন উপায় এতিয়াও
 err_too_many	বহুত বেছি চেষ্টা। পিছত আকৌ চেষ্টা কৰক।
 err_invalid_phone	দেশৰ ক’ডৰ সৈতে সম্পূৰ্ণ ফোন নম্বৰ দিয়ক (যেনে +91…)।
 err_bad_code	সেই SMS ক’ড ভুল বা ম্যাদ উকলিছে।
+acct_sms_expired	এছএমএছ ছেছন শেষ হৈছে — নতুন ক'ড অনুৰোধ কৰক।
+acct_auth_timeout	ছাইন-ইন সেৱাসমূহৰ সৈতে সংযোগ কৰিব পৰা নগ’ল। আপোনাৰ ইণ্টাৰনেট সংযোগ পৰীক্ষা কৰি পৃষ্ঠাটো পুনৰ লোড কৰক।
 err_generic	কিবা এটা ভুল হ’ল।
 acct_no_email	(ইমেইল নাই)
 acct_email_verified	ইমেইল সত্যাপিত
@@ -119,3 +121,6 @@ acct_email_unverified	ইমেইল এতিয়াও সত্যাপ�
 acct_phone_signed_in	ফোনেৰে ছাইন ইন কৰা হৈছে
 acct_you_are_in	আপুনি ছাইন ইন কৰিছে।
 acct_verify_sent	সত্যাপন ইমেইল পঠিওৱা হ'ল — ইনবক্স চাওক
+lang_search_placeholder	{n}টা ভাষাত বিচাৰক…
+lang_search_label	ভাষা বিচাৰক
+lang_no_match	একো নিমিলিল

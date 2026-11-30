@@ -77,7 +77,7 @@ valid_to	Giltigt till 23 juni 2036
 registered_office	Registrerat säte
 directors	Styrelseledamöter
 contact	Kontakt
-find_it	Memon för ”hitta det” · uttalas go-tee-geen
+find_it	Memon för ”hitta det” · uttalas go⁠-⁠tee⁠-⁠geen
 brands_line	Affärssystem · verktyg och appar · kommunikation
 account	Konto
 acct_page_title	Konto — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Den inloggningsmetoden är inte aktiverad än.
 err_too_many	För många försök. Försök igen senare.
 err_invalid_phone	Använd ett fullständigt telefonnummer med landsnummer (t.ex. +91…).
 err_bad_code	SMS-koden är fel eller har gått ut.
+acct_sms_expired	SMS-sessionen har gått ut — begär en ny kod.
+acct_auth_timeout	Det gick inte att nå inloggningstjänsterna. Kontrollera din anslutning och uppdatera sidan.
 err_generic	Något gick fel.
 acct_no_email	(ingen e-post)
 acct_email_verified	E-post verifierad
@@ -119,3 +121,6 @@ acct_email_unverified	E-posten är inte verifierad än — kolla din inkorg
 acct_phone_signed_in	Inloggad med telefon
 acct_you_are_in	Du är inloggad.
 acct_verify_sent	Verifieringsmejl skickat — kolla din inkorg
+lang_search_placeholder	Sök bland {n} språk…
+lang_search_label	Sök språk
+lang_no_match	Inget språk matchar

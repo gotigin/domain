@@ -14,24 +14,24 @@ email	Ka email
 trademark	KA MAR
 window_title	Gotigin — Haba ka teknologi i iakynduh bad ka jingshem
 slogan	Haba ka teknologi i iakynduh bad ka jingshem.
-hero_lede	Manglir software mangkhat business nee personal use — free aihon device anih.
-promise	PROMISE
-promise_title	Full product. Free to use.
-promise_lede	Download nee run complete product at no cost. We charge only optional services you choose.
-promise_free_title	Free locally
-promise_free_body	Full product aihon device anih stays free. No paywall on core tool.
-promise_ads_title	No forced ads
-promise_ads_body	Use software without ads that interrupt your work.
-promise_charge_title	Pay for services
-promise_charge_body	Optional cloud, demos, visits, nee assistance — only when you ask for them.
-promise_open_title	Open where published
-promise_open_body	Public code under github.com/gotigin. Local nee LAN keep working offline.
-built_with	BUILT WITH
-tech_title	Rust and Makepad
-tech_lede	Most Gotigin products written in Rust. GUIs use Makepad for fast apps nee websites on desktop, mobile, nee web.
-tech_rust_body	Safe, fast, nee reliable — built for software that handles real work every day.
-tech_makepad_body	One Rust UI stack for native apps nee wasm sites — performant nee local-first.
-close_lede	Products free. Services optional.
+hero_lede	Ki software ka man ka sngi na ka bynta ka kam khaii bad ka jingpyndonkam jong phi hi — khlem siew dor ha ki device jong phi.
+promise	KA JINGKULAR
+promise_title	Ki tiar kiba pura. Khlem siew ban pyndonkam.
+promise_lede	Download bad pyntrei ia ka tiar baroh kumba ka long khlem siew. Ngi shim dor tang na ka bynta ki jingshakri ba phi jied lada phi kwah.
+promise_free_title	Khlem siew ha ki device jong phi
+promise_free_body	Ka tiar baroh kumba ka long ha ki device jong phi ka sah khlem siew. Ym don paywall ha ka tiar kaba kongsan.
+promise_ads_title	Ym don ki ad ba pynbor
+promise_ads_body	Pyndonkam ia ka software khlem ki ad kiba pynkhuslai ia ka kam jong phi.
+promise_charge_title	Siew tang na ka bynta ki jingshakri
+promise_charge_body	Cloud, demo, jingwan khmih bad jingiarap lada phi kwah — tang haba phi kylli.
+promise_open_title	Plie ha ka jaka ba la pynpaw
+promise_open_body	Ki repository ba plie na ka bynta baroh. Local bad LAN ki trei khlem internet.
+built_with	LA SHNA DA
+tech_title	Rust bad Makepad
+tech_lede	Kham bun ki tiar jong Gotigin la thoh ha Rust. Ki GUI ki pyndonkam ia Makepad na ka bynta ki app bad ki website kiba stet ha desktop, mobile bad web.
+tech_rust_body	Shngain, stet bad lah ban ngeit — la shna na ka bynta ka software kaba trei ia ka kam shisha man ka sngi.
+tech_makepad_body	Kawei ka Rust UI stack na ka bynta ki app native bad ki site wasm — stet bad local shuwa.
+close_lede	Ki tiar khlem siew. Ki jingshakri lada phi kwah.
 brands	KI MAR
 brand	KA MAR
 product	KA JINGPULE
@@ -77,7 +77,7 @@ valid_to	Ka long valid haduh ka 23 June 2036
 registered_office	Ka office ba la register
 directors	Ki director
 contact	Ka contact
-find_it	Memon na ka bynta «iap shem» · la kren go-tee-geen
+find_it	Memon na ka bynta «iap shem» · la kren go⁠-⁠tee⁠-⁠geen
 brands_line	Ki system business · ki tiar bad ki app · iti khubor
 account	Ka account
 acct_page_title	Ka account — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Kata ka lad ban rung kam pat sdang.
 err_too_many	Bun palat ki jingpyrshang. Pyrshang biang hadien.
 err_invalid_phone	Pyndonkam ia u nombar phone baroh bad u code ri (kum +91…).
 err_bad_code	Uta u code SMS u bakla lane u la kut ka por.
+acct_sms_expired	Ka sesen SMS ka la tam — kylli ia ka code kaba thymmai.
+acct_auth_timeout	Ym lah ban kynduh ia ki jingshakri jingrung. Khmih ia ka internet jong phi bad pynthymmai ia kane ka sla.
 err_generic	Don ei ei kaba la bakla.
 acct_no_email	(ym don email)
 acct_email_verified	La pynshisha ia ka email
@@ -119,3 +121,6 @@ acct_email_unverified	Ym pat pynshisha ia ka email — peit ia ka inbox jong phi
 acct_phone_signed_in	La rung da ka phone
 acct_you_are_in	Phi la rung.
 acct_verify_sent	La phah ka email pynskhem — peit ia ka inbox jong phi
+lang_search_placeholder	Wad ha {n} ki ktien…
+lang_search_label	Wad ia ki ktien
+lang_no_match	Ym don ba iadei

@@ -14,24 +14,24 @@ email	ಇಮೇಲ್
 trademark	ಟ್ರೇಡ್‌ಮಾರ್ಕ್
 window_title	Gotigin — ತಾಂತ್ರಿಕತೆ ಶೋಧನೆನ್ ಸೇರುನ ಜಾಗೆ
 slogan	ತಾಂತ್ರಿಕತೆ ಶೋಧನೆನ್ ಸೇರುನ ಜಾಗೆ.
-hero_lede	Mannu software business je personal use ke — devices ma free.
-promise	PROMISE
-promise_title	Full products. Free to use.
-promise_lede	Complete product download karun run karo, kharch nahi. Hum optional services ke liye hi charge karte hain jo tum choose karte ho.
-promise_free_title	Free locally
-promise_free_body	Tumhare devices ma full product free rahega. Core tool ma paywall nahi.
-promise_ads_title	No forced ads
-promise_ads_body	Software use karo bina tumhare kaam ko interrupt karne wale ads ke saath.
-promise_charge_title	Pay for services
-promise_charge_body	Optional cloud, demos, visits, aur assistance — sirf jab tum maangte ho.
-promise_open_title	Open where published
-promise_open_body	Public code github.com/gotigin ma. Local and LAN offline bhi kaam karte hain.
-built_with	BUILT WITH
-tech_title	Rust and Makepad
-tech_lede	Zyada Gotigin products Rust ma likhe gaye hain. GUIs Makepad use karte hain desktop, mobile, aur web ke liye fast apps aur websites banane ke liye.
-tech_rust_body	Safe, fast, aur reliable — real work handle karne wale software ke liye bana hai.
-tech_makepad_body	Native apps aur wasm sites ke liye ek hi Rust UI stack — performant aur local-first.
-close_lede	Products free. Services optional.
+hero_lede	ವ್ಯಾಪಾರ ಬೊಕ್ಕ ಸ್ವಂತ ಬಳಕೆಗ್ ದಿನನಿತ್ಯದ ಸಾಫ್ಟ್‌ವೇರ್ — ಇರೆನ ಡಿವೈಸ್‌ಡ್ ಉಚಿತ.
+promise	ಭರವಸೆ
+promise_title	ಪೂರ್ಣ ಪ್ರಾಡಕ್ಟ್‌ಲು. ಬಳಸಿಯೆರೆ ಉಚಿತ.
+promise_lede	ಪೂರ್ಣ ಪ್ರಾಡಕ್ಟ್‌ನ್ ಒಂಜಿ ಪೈಸೆಲಾ ಇಜ್ಜಂದೆ ಡೌನ್‌ಲೋಡ್ ಮಲ್ತ್‌ದ್ ನಡಪಾಲೆ. ಈರ್ ಆಯ್ಕೆ ಮಲ್ಪುನ ಐಚ್ಛಿಕ ಸೇವೆಲೆಗ್ ಮಾತ್ರ ಎಂಕುಲು ದುಡ್ಡು ದೆಪ್ಪುವ.
+promise_free_title	ಸ್ಥಳೀಯವಾದ್ ಉಚಿತ
+promise_free_body	ಇರೆನ ಡಿವೈಸ್‌ಡ್ ಪೂರ್ಣ ಪ್ರಾಡಕ್ಟ್ ಉಚಿತವಾದೇ ಉಪ್ಪುಂಡು. ಮುಖ್ಯ ಟೂಲ್‌ಗ್ ಪೇವಾಲ್ ಇಜ್ಜಿ.
+promise_ads_title	ಬಲವಂತದ ಜಾಹೀರಾತ್ ಇಜ್ಜಿ
+promise_ads_body	ಇರೆನ ಬೇಲೆಗ್ ಅಡ್ಡಿ ಮಲ್ಪುನ ಜಾಹೀರಾತ್ ಇಜ್ಜಂದೆ ಸಾಫ್ಟ್‌ವೇರ್ ಬಳಸ್‌ಲೆ.
+promise_charge_title	ಸೇವೆಲೆಗ್ ಪಾವತಿ
+promise_charge_body	ಐಚ್ಛಿಕ ಕ್ಲೌಡ್, ಡೆಮೊ, ಭೇಟಿ ಬೊಕ್ಕ ಸಹಾಯ — ಈರ್ ಕೇನುನಗ ಮಾತ್ರ.
+promise_open_title	ಪ್ರಕಟಿಸಾಯಿನಲ್ಪ ಮುಕ್ತ
+promise_open_body	ಸಾರ್ವಜನಿಕ ರೆಪೊಸಿಟರಿಲು. ಲೋಕಲ್ ಬೊಕ್ಕ LAN ಇಂಟರ್ನೆಟ್ ಇಜ್ಜಂದೆಲಾ ಬೇಲೆ ಮಲ್ಪುಂಡು.
+built_with	ಇಂದೆಟ್ ಮಲ್ತಿನವು
+tech_title	Rust ಬೊಕ್ಕ Makepad
+tech_lede	Gotigin ದ ಮಸ್ತ್ ಪ್ರಾಡಕ್ಟ್‌ಲು Rust ಡ್ ಬರೆತಿನವು. GUI ಗ್ Makepad ಬಳಸುವೆರ್ — ಡೆಸ್ಕ್‌ಟಾಪ್, ಮೊಬೈಲ್ ಬೊಕ್ಕ ವೆಬ್‌ಡ್ ವೇಗದ ಆ್ಯಪ್‌ಲು ಬೊಕ್ಕ ವೆಬ್‌ಸೈಟ್‌ಲೆಗ್.
+tech_rust_body	ಸುರಕ್ಷಿತ, ವೇಗದ ಬೊಕ್ಕ ನಂಬುಗೆದ — ದಿನಾಲಾ ನಿಜವಾಯಿನ ಬೇಲೆನ್ ನಿಭಾಯಿಸುನ ಸಾಫ್ಟ್‌ವೇರ್‌ಗಾದ್ ಮಲ್ತಿನವು.
+tech_makepad_body	ನೇಟಿವ್ ಆ್ಯಪ್‌ಲು ಬೊಕ್ಕ wasm ಸೈಟ್‌ಲೆಗ್ ಒಂಜೇ Rust UI ಸ್ಟ್ಯಾಕ್ — ವೇಗದ ಬೊಕ್ಕ ಲೋಕಲ್-ಮೊದಲ್.
+close_lede	ಪ್ರಾಡಕ್ಟ್‌ಲು ಉಚಿತ. ಸೇವೆಲು ಐಚ್ಛಿಕ.
 brands	ಬ್ರಾಂಡ್
 brand	ಬ್ರಾಂಡ್
 product	ಉತ್ಪನ್ನ
@@ -77,7 +77,7 @@ valid_to	23 ಜೂನ್ 2036 ಮುಟ್ಟ ಮಾನ್ಯ
 registered_office	ನೋಂದಾಯಿತ ಕಚೇರಿ
 directors	ನಿರ್ದೇಶಕ
 contact	ಸಂಪರ್ಕ
-find_it	Memon ಅಂದ್ «ನಾಡ್» · ಉಚ್ಚಾರ go-tee-geen
+find_it	Memon ಅಂದ್ «ನಾಡ್» · ಉಚ್ಚಾರ go⁠-⁠tee⁠-⁠geen
 brands_line	ವ್ಯಾಪಾರ ವ್ಯವಸ್ಥೆ · ಸಾಧನ ಬೊಕ್ಕ ಆ್ಯಪ್ · ಸಂವಹನ
 account	ಖಾತೆ
 acct_page_title	ಖಾತೆ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ಈ ಸೈನ್-ಇನ್ ವಿಧಾನ ಇಂಚಿಪ್ಪ
 err_too_many	ಮಸ್ತ್ ಪ್ರಯತ್ನ ಆಂಡ್. ಬುಕ್ಕ ಕುಡ ಪ್ರಯತ್ನ ಮಲ್ಪುಲೆ.
 err_invalid_phone	ದೇಶೊದ ಕೋಡ್‌ದೊಟ್ಟುಗು ಮಾತ ಫೋನ್ ನಂಬರ್ ಬಳಸಲೆ (ಉದಾ. +91…).
 err_bad_code	ಆ SMS ಕೋಡ್ ತಪ್ಪು ಅತ್ತಂಡ ಅವಧಿ ಮುಗಿಂಡ್.
+acct_sms_expired	ಎಸ್ಸೆಮ್ಮೆಸ್ ಸೆಶನ್ ಮುಗಿತ್ ಪೋಯಿ — ಪೊಸ ಕೋಡ್ ಕೇಳ್ಲೆ.
+acct_auth_timeout	ಸೈನ್-ಇನ್ ಸೇವೆಲೆನ ಸಂಪರ್ಕ ತಿಕ್ಕಿಜಿ. ಇರೆನ ಇಂಟರ್ನೆಟ್ ಸಂಪರ್ಕೊನು ಒರ ತೂಲೆ, ಬುಕ್ಕ ಪುಟೊನು ಪೊಸ ಮಲ್ಪುಲೆ.
 err_generic	ದಾದೋ ತಪ್ಪಾಂಡ್.
 acct_no_email	(ಇಮೇಲ್ ಇಜ್ಜಿ)
 acct_email_verified	ಇಮೇಲ್ ಪರಿಶೀಲನೆ ಆಂಡ್
@@ -119,3 +121,6 @@ acct_email_unverified	ಇಮೇಲ್ ಇಂಚಿಪ್ಪ ಪರಿಶೀಲ�
 acct_phone_signed_in	ಫೋನ್‌ಡ್ ಸೈನ್ ಇನ್ ಆಂಡ್
 acct_you_are_in	ಈರ್ ಸೈನ್ ಇನ್ ಆದುಲ್ಲರ್.
 acct_verify_sent	ಖಚಿತ ಇಮೇಲ್ ಕಡಪುಡ್ಡ್ — ಇನ್‌ಬಾಕ್ಸ್ ತೂಲೆ
+lang_search_placeholder	{n} ಬಾಸೆಲೆಡ್ ನಾಡ್ಲೆ…
+lang_search_label	ಬಾಸೆಲೆನ್ ನಾಡ್ಲೆ
+lang_no_match	ಒವ್ವೇ ಬಾಸೆ ಸರಿ ಆಪುಜಿ

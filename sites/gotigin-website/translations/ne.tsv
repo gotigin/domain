@@ -77,7 +77,7 @@ valid_to	23 जुन 2036 सम्म मान्य
 registered_office	दर्ता कार्यालय
 directors	निर्देशकहरू
 contact	सम्पर्क
-find_it	Memon मा «यो भेट्टाऊ» · उच्चारण go-tee-geen
+find_it	Memon मा «यो भेट्टाऊ» · उच्चारण go⁠-⁠tee⁠-⁠geen
 brands_line	व्यवसाय प्रणाली · औजार र एप · सञ्चार
 account	खाता
 acct_page_title	खाता — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	यो साइन-इन तरिका अझै सक्�
 err_too_many	धेरै प्रयास भए। पछि फेरि प्रयास गर्नुहोस्।
 err_invalid_phone	देशको कोडसहित पूरा फोन नम्बर लेख्नुहोस् (जस्तै +91…)।
 err_bad_code	त्यो SMS कोड गलत छ वा म्याद सकियो।
+acct_sms_expired	एसएमएस सत्र सकियो — नयाँ कोड माग्नुहोस्।
+acct_auth_timeout	साइन-इन सेवाहरूसम्म पुग्न सकिएन। आफ्नो इन्टरनेट जडान जाँच गरेर पृष्ठ ताजा पार्नुहोस्।
 err_generic	केही गडबड भयो।
 acct_no_email	(इमेल छैन)
 acct_email_verified	इमेल प्रमाणित
@@ -119,3 +121,6 @@ acct_email_unverified	इमेल अझै प्रमाणित भएक�
 acct_phone_signed_in	फोनबाट साइन इन भयो
 acct_you_are_in	तपाईं साइन इन हुनुहुन्छ।
 acct_verify_sent	प्रमाणीकरण इमेल पठाइयो — इनबक्स हेर्नुहोस्
+lang_search_placeholder	{n} भाषामा खोज्नुहोस्…
+lang_search_label	भाषा खोज्नुहोस्
+lang_no_match	केही मिलेन

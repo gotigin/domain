@@ -14,24 +14,24 @@ email	ਈਮੇਲ
 trademark	ਟ੍ਰੇਡਮਾਰਕ
 window_title	Gotigin — ਜਿੱਥੇ ਤਕਨਾਲੋਜੀ ਖੋਜ ਨੂੰ ਮਿਲਦੀ ਹੈ
 slogan	ਜਿੱਥੇ ਤਕਨਾਲੋਜੀ ਖੋਜ ਨੂੰ ਮਿਲਦੀ ਹੈ।
-hero_lede	Everyday software for business and personal use — free on your devices.
-promise	ਉੱਦੇਸ਼
-promise_title	Full products. Free to use.
-promise_lede	Download and run the complete product at no cost. We charge only for optional services you choose.
-promise_free_title	ਮੁਫ਼ਤ ਸਥਾਨਕ ਤੌਰ 'ਤੇ
-promise_free_body	The full product on your devices stays free. No paywall on the core tool.
-promise_ads_title	ਕੋਈ ਜਬਰਦਸਤ ਵਿਗਿਆਪਨ ਨਹੀਂ
-promise_ads_body	Use the software without ads that interrupt your work.
-promise_charge_title	ਸੇਵਾਵਾਂ ਲਈ ਭੁਗਤਾਨ ਕਰੋ
-promise_charge_body	Optional cloud, demos, visits, and assistance — only when you ask for them.
-promise_open_title	ਜਿੱਥੇ ਖੁੱਲ੍ਹਾ ਹੈ, ਉੱਥੇ ਖੁੱਲ੍ਹਾ
-promise_open_body	Public repositories. Local and LAN keep working offline.
-built_with	ਇਸ ਨਾਲ ਬਣਾਇਆ ਗਿਆ ਹੈ
-tech_title	ਰਸਟ ਅਤੇ ਮੇਕਪੈਡ
-tech_lede	Most Gotigin products are written in Rust. GUIs use Makepad for fast apps and websites on desktop, mobile, and the web.
-tech_rust_body	Safe, fast, and reliable — built for software that handles real work every day.
-tech_makepad_body	One Rust UI stack for native apps and wasm sites — performant and local-first.
-close_lede	Products free. Services optional.
+hero_lede	ਕਾਰੋਬਾਰ ਅਤੇ ਨਿੱਜੀ ਵਰਤੋਂ ਲਈ ਰੋਜ਼ਾਨਾ ਦਾ ਸਾਫ਼ਟਵੇਅਰ — ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ 'ਤੇ ਮੁਫ਼ਤ।
+promise	ਵਾਅਦਾ
+promise_title	ਪੂਰੇ ਉਤਪਾਦ। ਵਰਤੋਂ ਮੁਫ਼ਤ।
+promise_lede	ਪੂਰਾ ਉਤਪਾਦ ਬਿਨਾਂ ਕਿਸੇ ਖ਼ਰਚੇ ਦੇ ਡਾਊਨਲੋਡ ਕਰੋ ਅਤੇ ਚਲਾਓ। ਅਸੀਂ ਸਿਰਫ਼ ਉਹਨਾਂ ਵਿਕਲਪਿਕ ਸੇਵਾਵਾਂ ਦੇ ਪੈਸੇ ਲੈਂਦੇ ਹਾਂ ਜੋ ਤੁਸੀਂ ਚੁਣਦੇ ਹੋ।
+promise_free_title	ਤੁਹਾਡੇ ਡਿਵਾਈਸ 'ਤੇ ਮੁਫ਼ਤ
+promise_free_body	ਤੁਹਾਡੇ ਡਿਵਾਈਸਾਂ 'ਤੇ ਪੂਰਾ ਉਤਪਾਦ ਮੁਫ਼ਤ ਰਹਿੰਦਾ ਹੈ। ਮੁੱਖ ਟੂਲ 'ਤੇ ਕੋਈ ਪੇਵਾਲ ਨਹੀਂ।
+promise_ads_title	ਕੋਈ ਜ਼ਬਰਦਸਤੀ ਇਸ਼ਤਿਹਾਰ ਨਹੀਂ
+promise_ads_body	ਸਾਫ਼ਟਵੇਅਰ ਉਹਨਾਂ ਇਸ਼ਤਿਹਾਰਾਂ ਤੋਂ ਬਿਨਾਂ ਵਰਤੋ ਜੋ ਤੁਹਾਡੇ ਕੰਮ ਵਿੱਚ ਰੁਕਾਵਟ ਪਾਉਂਦੇ ਹਨ।
+promise_charge_title	ਸੇਵਾਵਾਂ ਲਈ ਭੁਗਤਾਨ
+promise_charge_body	ਵਿਕਲਪਿਕ ਕਲਾਊਡ, ਡੈਮੋ, ਦੌਰੇ ਅਤੇ ਸਹਾਇਤਾ — ਸਿਰਫ਼ ਜਦੋਂ ਤੁਸੀਂ ਮੰਗੋ।
+promise_open_title	ਜਿੱਥੇ ਪ੍ਰਕਾਸ਼ਿਤ, ਉੱਥੇ ਖੁੱਲ੍ਹਾ
+promise_open_body	ਜਨਤਕ ਰਿਪੋਜ਼ਟਰੀਆਂ। ਲੋਕਲ ਅਤੇ LAN ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ ਦੇ ਕੰਮ ਕਰਦੇ ਰਹਿੰਦੇ ਹਨ।
+built_with	ਇਸ ਨਾਲ ਬਣਿਆ
+tech_title	Rust ਅਤੇ Makepad
+tech_lede	Gotigin ਦੇ ਜ਼ਿਆਦਾਤਰ ਉਤਪਾਦ Rust ਵਿੱਚ ਲਿਖੇ ਗਏ ਹਨ। GUI ਲਈ Makepad ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ — ਡੈਸਕਟਾਪ, ਮੋਬਾਈਲ ਅਤੇ ਵੈੱਬ 'ਤੇ ਤੇਜ਼ ਐਪਾਂ ਅਤੇ ਵੈੱਬਸਾਈਟਾਂ ਲਈ।
+tech_rust_body	ਸੁਰੱਖਿਅਤ, ਤੇਜ਼ ਅਤੇ ਭਰੋਸੇਯੋਗ — ਉਸ ਸਾਫ਼ਟਵੇਅਰ ਲਈ ਬਣਿਆ ਜੋ ਹਰ ਰੋਜ਼ ਅਸਲ ਕੰਮ ਸੰਭਾਲਦਾ ਹੈ।
+tech_makepad_body	ਨੇਟਿਵ ਐਪਾਂ ਅਤੇ wasm ਸਾਈਟਾਂ ਲਈ ਇੱਕੋ Rust UI ਸਟੈਕ — ਤੇਜ਼ ਅਤੇ ਲੋਕਲ-ਪਹਿਲਾਂ।
+close_lede	ਉਤਪਾਦ ਮੁਫ਼ਤ। ਸੇਵਾਵਾਂ ਵਿਕਲਪਿਕ।
 brands	ਬ੍ਰਾਂਡ
 brand	ਬ੍ਰਾਂਡ
 product	ਉਤਪਾਦ
@@ -77,7 +77,7 @@ valid_to	23 ਜੂਨ 2036 ਤੱਕ ਵੈਧ
 registered_office	ਰਜਿਸਟਰਡ ਦਫ਼ਤਰ
 directors	ਨਿਰਦੇਸ਼ਕ
 contact	ਸੰਪਰਕ
-find_it	Memon ਵਿੱਚ «ਇਸਨੂੰ ਲੱਭੋ» · ਉਚਾਰਨ go-tee-geen
+find_it	Memon ਵਿੱਚ «ਇਸਨੂੰ ਲੱਭੋ» · ਉਚਾਰਨ go⁠-⁠tee⁠-⁠geen
 brands_line	ਕਾਰੋਬਾਰੀ ਸਿਸਟਮ · ਸੰਦ ਅਤੇ ਐਪ · ਸੰਚਾਰ
 account	ਖਾਤਾ
 acct_page_title	ਖਾਤਾ — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ਸਾਈਨ-ਇਨ ਦਾ ਇਹ ਤਰੀਕਾ ਅਜੇ ਚ�
 err_too_many	ਬਹੁਤ ਜ਼ਿਆਦਾ ਕੋਸ਼ਿਸ਼ਾਂ। ਬਾਅਦ ਵਿੱਚ ਫਿਰ ਕੋਸ਼ਿਸ਼ ਕਰੋ।
 err_invalid_phone	ਦੇਸ਼ ਕੋਡ ਸਮੇਤ ਪੂਰਾ ਫ਼ੋਨ ਨੰਬਰ ਪਾਓ (ਜਿਵੇਂ +91…)।
 err_bad_code	ਇਹ SMS ਕੋਡ ਗਲਤ ਹੈ ਜਾਂ ਮਿਆਦ ਪੁੱਗ ਗਈ ਹੈ।
+acct_sms_expired	SMS ਸੈਸ਼ਨ ਦੀ ਮਿਆਦ ਪੁੱਗ ਗਈ — ਨਵਾਂ ਕੋਡ ਮੰਗੋ।
+acct_auth_timeout	ਸਾਈਨ-ਇਨ ਸੇਵਾਵਾਂ ਨਾਲ ਸੰਪਰਕ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਆਪਣਾ ਇੰਟਰਨੈੱਟ ਜਾਂਚੋ ਅਤੇ ਪੰਨਾ ਤਾਜ਼ਾ ਕਰੋ।
 err_generic	ਕੁਝ ਗਲਤ ਹੋ ਗਿਆ।
 acct_no_email	(ਈਮੇਲ ਨਹੀਂ)
 acct_email_verified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਹੋ ਗਈ
@@ -119,3 +121,6 @@ acct_email_unverified	ਈਮੇਲ ਦੀ ਪੁਸ਼ਟੀ ਅਜੇ ਨਹੀ
 acct_phone_signed_in	ਫ਼ੋਨ ਨਾਲ ਸਾਈਨ ਇਨ ਹੈ
 acct_you_are_in	ਤੁਸੀਂ ਸਾਈਨ ਇਨ ਹੋ।
 acct_verify_sent	ਪੁਸ਼ਟੀ ਈਮੇਲ ਭੇਜੀ ਗਈ — ਆਪਣਾ ਇਨਬੌਕਸ ਵੇਖੋ
+lang_search_placeholder	{n} ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਖੋਜੋ…
+lang_search_label	ਭਾਸ਼ਾਵਾਂ ਖੋਜੋ
+lang_no_match	ਕੁਝ ਨਹੀਂ ਮਿਲਿਆ

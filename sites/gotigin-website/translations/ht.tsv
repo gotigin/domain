@@ -77,7 +77,7 @@ valid_to	Valab jiska 23 jen 2036
 registered_office	Biwo anrejistre
 directors	Direktè
 contact	Kontak
-find_it	Memon pou «jwenn li» · pwononse go-tee-geen
+find_it	Memon pou «jwenn li» · pwononse go⁠-⁠tee⁠-⁠geen
 brands_line	Sistèm biznis · zouti ak aplikasyon · kominikasyon
 account	Kont
 acct_page_title	Kont — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Fason koneksyon sa a poko aktive.
 err_too_many	Twòp esè. Eseye ankò pita.
 err_invalid_phone	Sèvi ak yon nimewo telefòn konplè ak kòd peyi a (pa egzanp +91…).
 err_bad_code	Kòd SMS sa a pa bon oswa li ekspire.
+acct_sms_expired	Sesyon SMS la fini — mande yon nouvo kòd.
+acct_auth_timeout	Nou pa t ka jwenn sèvis koneksyon yo. Verifye koneksyon entènèt ou epi rafrechi paj la.
 err_generic	Gen yon bagay ki mal pase.
 acct_no_email	(pa gen imèl)
 acct_email_verified	Imèl verifye
@@ -119,3 +121,6 @@ acct_email_unverified	Imèl la poko verifye — gade bwat resepsyon ou
 acct_phone_signed_in	Konekte ak telefòn
 acct_you_are_in	Ou konekte.
 acct_verify_sent	Imèl verifikasyon an voye — tcheke bwat resepsyon ou
+lang_search_placeholder	Chèche nan {n} lang…
+lang_search_label	Chèche lang
+lang_no_match	Pa gen anyen ki koresponn

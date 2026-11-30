@@ -77,7 +77,7 @@ valid_to	23 iyun 2036-dək etibarlıdır
 registered_office	Qeydiyyat ünvanı
 directors	Direktorlar
 contact	Əlaqə
-find_it	Memonca «onu tap» · tələffüz go-tee-geen
+find_it	Memonca «onu tap» · tələffüz go⁠-⁠tee⁠-⁠geen
 brands_line	Biznes sistemləri · alətlər və tətbiqlər · ünsiyyət
 account	Hesab
 acct_page_title	Hesab — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Bu giriş üsulu hələ aktiv deyil.
 err_too_many	Həddən çox cəhd. Sonra yenidən cəhd edin.
 err_invalid_phone	Ölkə kodu ilə tam telefon nömrəsi istifadə edin (məs. +91…).
 err_bad_code	Bu SMS kodu səhvdir və ya vaxtı keçib.
+acct_sms_expired	SMS sessiyasının vaxtı bitdi — yeni kod istəyin.
+acct_auth_timeout	Giriş xidmətlərinə qoşulmaq mümkün olmadı. İnternet bağlantınızı yoxlayın və səhifəni yeniləyin.
 err_generic	Nəsə səhv getdi.
 acct_no_email	(e-poçt yoxdur)
 acct_email_verified	E-poçt təsdiqlənib
@@ -119,3 +121,6 @@ acct_email_unverified	E-poçt hələ təsdiqlənməyib — gələnlər qutusuna 
 acct_phone_signed_in	Telefonla daxil olunub
 acct_you_are_in	Daxil oldunuz.
 acct_verify_sent	Təsdiq e-poçtu göndərildi — gələnlər qutusuna baxın
+lang_search_placeholder	{n} dildə axtarın…
+lang_search_label	Dil axtarın
+lang_no_match	Uyğun dil yoxdur

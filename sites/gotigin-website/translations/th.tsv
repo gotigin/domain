@@ -77,7 +77,7 @@ valid_to	ใช้ได้​ถึง 23 มิถุนายน 2036
 registered_office	สำนักงาน​จด​ทะเบียน
 directors	กรรมการ
 contact	ติดต่อ
-find_it	Memon ของ «หา​ให้​เจอ» · อ่าน​ว่า go-tee-geen
+find_it	Memon ของ «หา​ให้​เจอ» · อ่าน​ว่า go⁠-⁠tee⁠-⁠geen
 brands_line	ระบบ​ธุรกิจ · เครื่อง​มือ​และ​แอป · การ​สื่อสาร
 account	บัญชี
 acct_page_title	บัญชี — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	วิธี​เข้า​สู่​ระบบ​นั�
 err_too_many	ลอง​หลาย​ครั้ง​เกิน​ไป โปรด​ลอง​ใหม่​ภาย​หลัง
 err_invalid_phone	ใช้​เบอร์​โทรศัพท์​เต็ม​พร้อม​รหัส​ประเทศ (เช่น +91…)
 err_bad_code	รหัส SMS ไม่​ถูก​ต้อง​หรือ​หมด​อายุ​แล้ว
+acct_sms_expired	เซสชัน SMS หมด​อายุ​แล้ว — ขอ​รหัส​ใหม่
+acct_auth_timeout	ไม่​สามารถ​เชื่อม​ต่อ​กับ​บริการ​เข้า​สู่​ระบบ​ได้ โปรด​ตรวจ​สอบ​การ​เชื่อม​ต่อ​อินเทอร์เน็ต​แล้ว​โหลด​หน้า​นี้​ใหม่
 err_generic	เกิด​ข้อ​ผิด​พลาด
 acct_no_email	(ไม่มี​อีเมล)
 acct_email_verified	ยืนยัน​อีเมล​แล้ว
@@ -119,3 +121,6 @@ acct_email_unverified	ยัง​ไม่​ได้​ยืนยัน​�
 acct_phone_signed_in	เข้า​สู่​ระบบ​ด้วย​โทรศัพท์​แล้ว
 acct_you_are_in	คุณ​เข้า​สู่​ระบบ​แล้ว
 acct_verify_sent	ส่ง​อีเมล​ยืนยัน​แล้ว — ตรวจ​สอบ​กล่อง​จดหมาย
+lang_search_placeholder	ค้นหา​จาก {n} ภาษา…
+lang_search_label	ค้นหา​ภาษา
+lang_no_match	ไม่มี​ภาษา​ที่​ตรง​กัน

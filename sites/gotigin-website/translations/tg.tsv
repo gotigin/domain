@@ -77,7 +77,7 @@ valid_to	То 23 июни 2036 эътибор дорад
 registered_office	Идораи бақайдшуда
 directors	Директорон
 contact	Тамос
-find_it	Memon барои «ёбаш» · талаффуз go-tee-geen
+find_it	Memon барои «ёбаш» · талаффуз go⁠-⁠tee⁠-⁠geen
 brands_line	Системаҳои тиҷорат · асбоб ва барномаҳо · муошират
 account	Аккаунт
 acct_page_title	Аккаунт — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Ин усули воридшавӣ ҳоло фаъол нашу�
 err_too_many	Кӯшишҳо аз ҳад зиёданд. Баъдтар боз кӯшиш кунед.
 err_invalid_phone	Рақами пурраи телефонро бо рамзи кишвар истифода баред (масалан +91…).
 err_bad_code	Ин рамзи SMS нодуруст аст ё мӯҳлаташ гузаштааст.
+acct_sms_expired	Сессияи SMS ба охир расид — рамзи нав дархост кунед.
+acct_auth_timeout	Ба хадамоти воридшавӣ пайваст шудан нашуд. Пайвасти интернетро санҷед ва саҳифаро нав кунед.
 err_generic	Хатое рух дод.
 acct_no_email	(почтаи электронӣ нест)
 acct_email_verified	Почта тасдиқ шуд
@@ -119,3 +121,6 @@ acct_email_unverified	Почта ҳанӯз тасдиқ нашудааст — 
 acct_phone_signed_in	Бо телефон ворид шуд
 acct_you_are_in	Шумо ворид шудед.
 acct_verify_sent	Номаи тасдиқ фиристода шуд — қуттии воридотро бинед
+lang_search_placeholder	Ҷустуҷӯ дар {n} забон…
+lang_search_label	Ҷустуҷӯи забонҳо
+lang_no_match	Натиҷаи мувофиқ нест

@@ -77,7 +77,7 @@ valid_to	صالح حتى 23 يونيو 2036
 registered_office	المكتب المسجّل
 directors	المديرون
 contact	اتصال
-find_it	Memon لـ«اعثر عليه» · يُلفظ go-tee-geen
+find_it	Memon لـ«اعثر عليه» · يُلفظ go⁠-⁠tee⁠-⁠geen
 brands_line	أنظمة أعمال · أدوات وتطبيقات · اتصال
 account	الحساب
 acct_page_title	الحساب — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	طريقة تسجيل الدخول هذه غير مفعّلة ب
 err_too_many	محاولات كثيرة جدًا. حاول لاحقًا.
 err_invalid_phone	استخدم رقم هاتف كاملًا مع رمز الدولة (مثل +91…).
 err_bad_code	رمز SMS هذا خاطئ أو منتهي الصلاحية.
+acct_sms_expired	انتهت جلسة الرسالة النصية — اطلب رمزًا جديدًا.
+acct_auth_timeout	تعذّر الوصول إلى خدمات تسجيل الدخول. تحقّق من اتصالك بالإنترنت وحدّث الصفحة.
 err_generic	حدث خطأ ما.
 acct_no_email	(لا بريد)
 acct_email_verified	تم التحقق من البريد
@@ -119,3 +121,6 @@ acct_email_unverified	لم يُتحقق من البريد بعد — راجع ص
 acct_phone_signed_in	مسجّل الدخول بالهاتف
 acct_you_are_in	لقد سجّلت الدخول.
 acct_verify_sent	أُرسلت رسالة التحقق — راجع صندوق الوارد
+lang_search_placeholder	ابحث في {n} لغة…
+lang_search_label	البحث في اللغات
+lang_no_match	لا يوجد تطابق

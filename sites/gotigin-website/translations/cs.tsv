@@ -77,7 +77,7 @@ valid_to	Platné do 23. června 2036
 registered_office	Sídlo
 directors	Jednatelé
 contact	Kontakt
-find_it	Memon pro „najdi to“ · vyslovuje se go-tee-geen
+find_it	Memon pro „najdi to“ · vyslovuje se go⁠-⁠tee⁠-⁠geen
 brands_line	Podnikové systémy · nástroje a aplikace · komunikace
 account	Můj účet
 acct_page_title	Můj účet — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Tento způsob přihlášení zatím není zapnutý.
 err_too_many	Příliš mnoho pokusů. Zkuste to později.
 err_invalid_phone	Použijte celé telefonní číslo s předvolbou země (např. +91…).
 err_bad_code	Tento kód z SMS je nesprávný nebo vypršel.
+acct_sms_expired	Relace SMS vypršela — vyžádejte si nový kód.
+acct_auth_timeout	Nepodařilo se spojit se službami přihlášení. Zkontrolujte připojení k internetu a obnovte stránku.
 err_generic	Něco se pokazilo.
 acct_no_email	(žádný e-mail)
 acct_email_verified	E-mail ověřen
@@ -119,3 +121,6 @@ acct_email_unverified	E-mail zatím není ověřený — zkontrolujte doručenou
 acct_phone_signed_in	Přihlášeno telefonem
 acct_you_are_in	Jste přihlášeni.
 acct_verify_sent	Ověřovací e-mail odeslán — zkontrolujte doručenou poštu
+lang_search_placeholder	Hledejte mezi {n} jazyky…
+lang_search_label	Hledání jazyků
+lang_no_match	Neodpovídá žádný jazyk

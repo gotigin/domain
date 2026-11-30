@@ -77,7 +77,7 @@ valid_to	2036-жылдын 23-июнуна чейин жарактуу
 registered_office	Катталган кеңсе
 directors	Директорлор
 contact	Байланыш
-find_it	Memon тилинде «аны тап» · айтылышы go-tee-geen
+find_it	Memon тилинде «аны тап» · айтылышы go⁠-⁠tee⁠-⁠geen
 brands_line	Бизнес системалары · куралдар жана колдонмолор · байланыш
 account	Аккаунт
 acct_page_title	Аккаунт — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Бул кирүү ыкмасы азырынча күйгүзүл
 err_too_many	Аракеттер өтө көп. Кийинчерээк кайталаңыз.
 err_invalid_phone	Өлкө коду менен толук телефон номерин колдонуңуз (мис. +91…).
 err_bad_code	Бул SMS коду туура эмес же мөөнөтү өткөн.
+acct_sms_expired	SMS сеансынын мөөнөтү бүттү — жаңы код сураңыз.
+acct_auth_timeout	Кирүү кызматтарына туташуу мүмкүн болбоду. Интернет байланышын текшерип, баракты жаңылаңыз.
 err_generic	Бир нерсе туура эмес болду.
 acct_no_email	(электрондук почта жок)
 acct_email_verified	Почта ырасталды
@@ -119,3 +121,6 @@ acct_email_unverified	Почта азырынча ырасталган эмес 
 acct_phone_signed_in	Телефон менен кирди
 acct_you_are_in	Сиз кирдиңиз.
 acct_verify_sent	Ырастоо каты жөнөтүлдү — кирүүчү кутуну текшериңиз
+lang_search_placeholder	{n} тилден издөө…
+lang_search_label	Тилдерди издөө
+lang_no_match	Туура келген натыйжа жок

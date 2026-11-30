@@ -77,7 +77,7 @@ valid_to	23 జూన్ 2036 వరకు చెల్లుతుంది
 registered_office	నమోదైన కార్యాలయం
 directors	డైరెక్టర్లు
 contact	సంప్రదింపు
-find_it	Memon‌లో «దాన్ని కనుగొను» · ఉచ్చారణ go-tee-geen
+find_it	Memon‌లో «దాన్ని కనుగొను» · ఉచ్చారణ go⁠-⁠tee⁠-⁠geen
 brands_line	వ్యాపార వ్యవస్థలు · పనిముట్లు మరియు యాప్‌లు · సంభాషణ
 account	ఖాతా
 acct_page_title	ఖాతా — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ఈ సైన్-ఇన్ పద్ధతి ఇంకా ఆ�
 err_too_many	చాలా ప్రయత్నాలు జరిగాయి. తర్వాత మళ్లీ ప్రయత్నించండి.
 err_invalid_phone	దేశ కోడ్‌తో పూర్తి ఫోన్ నంబర్ ఇవ్వండి (ఉదా. +91…).
 err_bad_code	ఆ SMS కోడ్ తప్పు లేదా గడువు ముగిసింది.
+acct_sms_expired	SMS సెషన్ గడువు ముగిసింది — కొత్త కోడ్ అభ్యర్థించండి.
+acct_auth_timeout	సైన్-ఇన్ సేవలను చేరుకోవడం సాధ్యపడలేదు. మీ ఇంటర్నెట్ తనిఖీ చేసి, పేజీని రిఫ్రెష్ చేయండి.
 err_generic	ఏదో తప్పు జరిగింది.
 acct_no_email	(ఇమెయిల్ లేదు)
 acct_email_verified	ఇమెయిల్ ధృవీకరించబడింది
@@ -119,3 +121,6 @@ acct_email_unverified	ఇమెయిల్ ఇంకా ధృవీకరి�
 acct_phone_signed_in	ఫోన్‌తో సైన్ ఇన్ అయ్యారు
 acct_you_are_in	మీరు సైన్ ఇన్ అయ్యారు.
 acct_verify_sent	ధృవీకరణ ఇమెయిల్ పంపబడింది — మీ ఇన్‌బాక్స్ చూడండి
+lang_search_placeholder	{n} భాషల్లో వెతకండి…
+lang_search_label	భాషలను వెతకండి
+lang_no_match	ఏదీ సరిపోలలేదు

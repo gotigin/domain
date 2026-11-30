@@ -77,7 +77,7 @@ valid_to	23 جون 2036 تائين صحيح
 registered_office	رجسٽرڊ آفيس
 directors	ڊائريڪٽر
 contact	رابطو
-find_it	Memon جو مطلب «ڳوليو» · اچار go-tee-geen
+find_it	Memon جو مطلب «ڳوليو» · اچار go⁠-⁠tee⁠-⁠geen
 brands_line	ڪاروباري نظام · اوزار ۽ ايپس · رابطو
 account	کاتو
 acct_page_title	کاتو — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	هي سائن ان طريقو اڃا فعال ناهي.
 err_too_many	تمام گهڻيون ڪوششون. پوءِ ٻيهر ڪوشش ڪريو.
 err_invalid_phone	ملڪ جي ڪوڊ سان پورو فون نمبر استعمال ڪريو (مثال طور +91…).
 err_bad_code	اهو SMS ڪوڊ غلط آهي يا ان جي مدت ختم ٿي وئي.
+acct_sms_expired	ايس ايم ايس سيشن ختم ٿي وئي — نئون ڪوڊ گهرايو.
+acct_auth_timeout	سائن ان جي خدمتن سان رابطو نه ٿي سگهيو. پنهنجو انٽرنيٽ جانچيو ۽ صفحو تازو ڪريو.
 err_generic	ڪجهه غلط ٿي ويو.
 acct_no_email	(اي ميل ناهي)
 acct_email_verified	اي ميل تصديق ٿيل
@@ -119,3 +121,6 @@ acct_email_unverified	اي ميل اڃا تصديق ٿيل ناهي — پنهن
 acct_phone_signed_in	فون سان سائن ان ٿيل
 acct_you_are_in	توهان سائن ان آهيو.
 acct_verify_sent	تصديقي اي ميل موڪلي وئي — پنهنجو ان باڪس ڏسو
+lang_search_placeholder	{n} ٻولين ۾ ڳوليو…
+lang_search_label	ٻوليون ڳوليو
+lang_no_match	ڪا ٻولي نه ملي

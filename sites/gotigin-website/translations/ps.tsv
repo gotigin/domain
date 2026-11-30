@@ -77,7 +77,7 @@ valid_to	تر 23 جون 2036 پورې معتبر
 registered_office	ثبت شوی دفتر
 directors	مدیران
 contact	اړیکه
-find_it	Memon د «ومومئ یې» لپاره · تلفظ go-tee-geen
+find_it	Memon د «ومومئ یې» لپاره · تلفظ go⁠-⁠tee⁠-⁠geen
 brands_line	سوداګریز سیسټمونه · وسایل او اپلیکیشنونه · اړیکه
 account	حساب
 acct_page_title	حساب — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	د ننوتلو هغه لار لا فعاله شوې نه ده.
 err_too_many	ډېرې هڅې. وروسته بیا هڅه وکړئ.
 err_invalid_phone	د هېواد له کوډ سره بشپړه د تلیفون شمېره وکاروئ (لکه +91…).
 err_bad_code	هغه SMS کوډ غلط یا پای ته رسېدلی دی.
+acct_sms_expired	د SMS ناسته پای ته ورسیده — نوی کوډ وغواړئ.
+acct_auth_timeout	د ننوتلو خدمتونو ته لاسرسی ونه شو. خپل انټرنېټ وګورئ او پاڼه تازه کړئ.
 err_generic	یوه ستونزه رامنځته شوه.
 acct_no_email	(برېښنالیک نشته)
 acct_email_verified	برېښنالیک تایید شو
@@ -119,3 +121,6 @@ acct_email_unverified	برېښنالیک لا تایید شوی نه دی — خ
 acct_phone_signed_in	په تلیفون ننوتلی
 acct_you_are_in	تاسو ننوتلي یاست.
 acct_verify_sent	د تایید برېښنالیک ولېږل شو — خپل انباکس وګورئ
+lang_search_placeholder	په {n} ژبو کې ولټوئ…
+lang_search_label	ژبې ولټوئ
+lang_no_match	هېڅ ژبه سمون نه خوري

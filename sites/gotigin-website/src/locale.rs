@@ -101,7 +101,7 @@ pub const EN: &[(&str, &str)] = &[
     ("registered_office", "Registered office"),
     ("directors", "Directors"),
     ("contact", "Contact"),
-    ("find_it", "Memon for “find it” · pronounced go-tee-geen"),
+    ("find_it", "Memon for “find it” · pronounced go⁠-⁠tee⁠-⁠geen"),
     ("brands_line", "Business systems · tools and apps · communication"),
     ("account", "Account"),
     ("acct_page_title", "Account — Gotigin"),
@@ -136,6 +136,8 @@ pub const EN: &[(&str, &str)] = &[
     ("err_too_many", "Too many attempts. Try again later."),
     ("err_invalid_phone", "Use a full phone number with country code (e.g. +91…)."),
     ("err_bad_code", "That SMS code is wrong or expired."),
+    ("acct_sms_expired", "SMS session expired — request a new code."),
+    ("acct_auth_timeout", "Could not reach sign-in services. Check your connection and refresh."),
     ("err_generic", "Something went wrong."),
     ("acct_no_email", "(no email)"),
     ("acct_email_verified", "Email verified"),
@@ -143,6 +145,9 @@ pub const EN: &[(&str, &str)] = &[
     ("acct_phone_signed_in", "Signed in with phone"),
     ("acct_you_are_in", "You’re signed in."),
     ("acct_verify_sent", "Verification email sent — check your inbox"),
+    ("lang_search_placeholder", "Search {n} languages…"),
+    ("lang_search_label", "Search languages"),
+    ("lang_no_match", "No match"),
 ];
 
 /// `ui.rs` text that is not site copy: brand and product names, ids, URLs,
@@ -188,7 +193,8 @@ pub const UI_SKIP: &[&str] = &[
     "/security",
     "GOTIGIN SOFTWARE & HARDWARE PRIVATE LIMITED",
     "U62011GJ2026PTC179660",
-    "Udyam UDYAM-GJ-20-0301312",
+    "Udyam",
+    "UDYAM-GJ-20-0301312",
     "D-U-N-S 581757966",
     "PAN AANCG1628G",
     "TAN RKTG08602G",
@@ -284,9 +290,38 @@ mod tests {
         checks::every_pack_draws_with_its_fonts(DIR, &crate::script_font_files);
     }
 
+    /// Headings and nav draw with the bold faces (`Ui*Bold` in `ui.rs`).
+    #[test]
+    fn every_translation_draws_with_the_bold_site_fonts() {
+        checks::every_pack_draws_with_its_fonts(DIR, &crate::script_bold_font_files);
+    }
+
     #[test]
     fn words_are_marked_where_the_script_has_no_spaces() {
         checks::words_are_marked_in_scripts_without_spaces(DIR);
+    }
+
+    /// No pack keeps an English sentence, and the `promise` eyebrow is
+    /// translated. The scaffold left whole English (or romanised
+    /// pseudo-English) rows in a dozen packs that the key check above
+    /// accepted; one-word rows such as "Menu" or "Cookies" are real words in
+    /// several languages, so only rows of two or more words are checked.
+    #[test]
+    fn no_pack_keeps_an_english_sentence() {
+        let mut problems = Vec::new();
+        for code in crate::site_i18n::table_languages() {
+            let Some(pack) = checks::read_pack(DIR, code) else { continue };
+            for (key, english) in EN {
+                let words = english
+                    .split(|c: char| !c.is_alphabetic())
+                    .filter(|w| w.chars().count() >= 3)
+                    .count();
+                if (words >= 2 || *key == "promise") && pack.get(*key).map(String::as_str) == Some(*english) {
+                    problems.push(format!("{code}/{key}: still English"));
+                }
+            }
+        }
+        assert!(problems.is_empty(), "English stand-ins:\n{}", problems.join("\n"));
     }
 
     #[test]

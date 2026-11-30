@@ -77,7 +77,7 @@ valid_to	معتبر تا ۲۳ ژوئن ۲۰۳۶
 registered_office	دفتر ثبت‌شده
 directors	مدیران
 contact	تماس
-find_it	Memon برای «پیدایش کن» · تلفظ go-tee-geen
+find_it	Memon برای «پیدایش کن» · تلفظ go⁠-⁠tee⁠-⁠geen
 brands_line	سامانه‌های کسب‌وکار · ابزارها و برنامه‌ها · ارتباط
 account	حساب
 acct_page_title	حساب — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	این روش ورود هنوز فعال نشده است.
 err_too_many	تلاش‌ها بیش از حد است. بعداً دوباره امتحان کنید.
 err_invalid_phone	شماره تلفن کامل با کد کشور به کار ببرید (مثلاً +91…).
 err_bad_code	این کد پیامکی نادرست یا منقضی است.
+acct_sms_expired	نشست پیامک منقضی شد — کد جدید درخواست کنید.
+acct_auth_timeout	دسترسی به خدمات ورود ممکن نشد. اتصال اینترنت خود را بررسی کنید و صفحه را بازخوانی کنید.
 err_generic	مشکلی پیش آمد.
 acct_no_email	(بدون ایمیل)
 acct_email_verified	ایمیل تأیید شد
@@ -119,3 +121,6 @@ acct_email_unverified	ایمیل هنوز تأیید نشده — صندوق و�
 acct_phone_signed_in	با تلفن وارد شده
 acct_you_are_in	وارد شده‌اید.
 acct_verify_sent	ایمیل تأیید فرستاده شد — صندوق ورودی را بررسی کنید
+lang_search_placeholder	جستجو در {n} زبان…
+lang_search_label	جستجوی زبان‌ها
+lang_no_match	هیچ زبانی پیدا نشد

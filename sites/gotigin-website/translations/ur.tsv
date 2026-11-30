@@ -112,6 +112,8 @@ err_not_allowed	سائن ان کا یہ طریقہ ابھی چالو نہیں۔
 err_too_many	کوششیں بہت زیادہ ہیں۔ بعد میں پھر کریں۔
 err_invalid_phone	ملک کے کوڈ کے ساتھ پورا فون نمبر لکھیں (مثلاً +91…)۔
 err_bad_code	وہ SMS کوڈ غلط ہے یا ختم ہو چکا۔
+acct_sms_expired	ایس ایم ایس سیشن کی میعاد ختم ہو گئی — نیا کوڈ طلب کریں۔
+acct_auth_timeout	سائن ان کی خدمات سے رابطہ نہیں ہو سکا۔ اپنا انٹرنیٹ جانچیں اور صفحہ تازہ کریں۔
 err_generic	کچھ غلط ہو گیا۔
 acct_no_email	(ای میل نہیں)
 acct_email_verified	ای میل تصدیق شدہ ہے
@@ -119,3 +121,6 @@ acct_email_unverified	ای میل ابھی تصدیق شدہ نہیں — ان �
 acct_phone_signed_in	فون سے سائن ان
 acct_you_are_in	آپ سائن ان ہیں۔
 acct_verify_sent	تصدیقی ای میل بھیج دی گئی — ان باکس دیکھیں
+lang_search_placeholder	{n} زبانوں میں تلاش کریں…
+lang_search_label	زبانیں تلاش کریں
+lang_no_match	کوئی زبان نہیں ملی

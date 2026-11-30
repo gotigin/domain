@@ -14,24 +14,24 @@ email	E-mail
 trademark	THIL NEIH
 window_title	Gotigin — Technology leh hmuhchhuah inhmuhna
 slogan	Technology leh hmuhchhuah inhmuhna.
-hero_lede	Bawrhih software business angha personal use-ngai — device-mi khawng a hlo.
-promise	PROMISE
-promise_title	Full product. Use free.
-promise_lede	Complete product-a download an run cost-free. Optional service-mi khawng a hlo.
-promise_free_title	Free locally
-promise_free_body	Device-mi khawng full product-a free a hlo. Core tool-ngai paywall aia.
-promise_ads_title	No forced ads
-promise_ads_body	Work-ngai interrupt an ads software use.
-promise_charge_title	Pay for services
-promise_charge_body	Optional cloud, demos, visits, assistance — khawng a hlo.
-promise_open_title	Open where published
-promise_open_body	Public code github.com/gotigin-ngai. Local an LAN offline working.
-built_with	BUILT WITH
-tech_title	Rust and Makepad
-tech_lede	Most Gotigin products Rust-mi written. GUIs Makepad use fast apps websites desktop, mobile, web.
-tech_rust_body	Safe, fast, reliable — everyday real work software built.
-tech_makepad_body	One Rust UI stack native apps wasm sites — performant local-first.
-close_lede	Products free. Services optional.
+hero_lede	Sumdawnna leh mimal hmanna atan nitin software — i hmanruaah a man lovin.
+promise	THUTIAM
+promise_title	Thil famkim. A man lovin hman theih.
+promise_lede	Thil famkim chu a man lovin download la, hmang rawh. I thlan service duhthlan chauh kan chawi.
+promise_free_title	I hmanruaah a man lovin
+promise_free_body	I hmanruaah thil famkim chu a man lovin a awm reng. Hmanrua pui berah paywall a awm lo.
+promise_ads_title	Ad tihnawrhna a awm lo
+promise_ads_body	I hna tibuaitu ad awm lovin software hi hmang rawh.
+promise_charge_title	Service man pek
+promise_charge_body	Duhthlan cloud, demo, tlawhna leh ṭanpuina — i dil hunah chauh.
+promise_open_title	Tihchhuahna hmunah a inhawng
+promise_open_body	Mipui repository-te. Local leh LAN chu internet tel lovin a thawk reng.
+built_with	HEIHIN SIAM A NI
+tech_title	Rust leh Makepad
+tech_lede	Gotigin thil siam tam zawk chu Rust-in ziak a ni. GUI te hian desktop, mobile leh web-a app leh website rang tak atan Makepad an hmang.
+tech_rust_body	Him, rang leh rinawm — nitin hna tak tak thawktu software atan siam a ni.
+tech_makepad_body	Native app leh wasm site atan Rust UI stack pakhat — rang tak leh local hmasa.
+close_lede	Thil siam a man lovin. Service duhthlan.
 brands	THIL NEIHTE
 brand	THIL NEIH
 product	THIL SIAM
@@ -77,7 +77,7 @@ valid_to	23 June 2036 thleng a tling
 registered_office	Office inziak
 directors	Director te
 contact	Biak
-find_it	Memon chuan «zawng rawh» a ti · go-tee-geen tiin a aw
+find_it	Memon chuan «zawng rawh» a ti · go⁠-⁠tee⁠-⁠geen tiin a aw
 brands_line	Sumdawn system · hmanraw leh app · thuchah
 account	Akaunt
 acct_page_title	Akaunt — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	He luh kawng hi tun thleng hian a ṭan lo.
 err_too_many	Tum tam lutuk. A hnuah tum leh rawh.
 err_invalid_phone	Ram code nen fon number pum hmang rawh (entirnan +91…).
 err_bad_code	SMS code chu a dik lo emaw a hun a tawp tawh.
+acct_sms_expired	SMS session a tawp tawh — code thar dil rawh.
+acct_auth_timeout	Luhna rawngbawlna nen kan inzawm thei lo. I internet inzawmna en la, phek hi tihthar leh rawh.
 err_generic	Engemaw a dik lo.
 acct_no_email	(e-mail a awm lo)
 acct_email_verified	E-mail finfiah a ni
@@ -119,3 +121,6 @@ acct_email_unverified	E-mail a la finfiah lo — i inbox en rawh
 acct_phone_signed_in	Fon hmangin i lut
 acct_you_are_in	I lut tawh.
 acct_verify_sent	Thutlukna e-mail a thawn a — inbox en rawh
+lang_search_placeholder	Ṭawng {n} zawng rawh…
+lang_search_label	Ṭawng zawng rawh
+lang_no_match	Hmuh tur a awm lo

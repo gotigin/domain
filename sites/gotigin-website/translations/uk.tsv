@@ -77,7 +77,7 @@ valid_to	Дійсне до 23 червня 2036
 registered_office	Юридична адреса
 directors	Директори
 contact	Контакт
-find_it	Memon для «знайти це» · вимовляється go-tee-geen
+find_it	Memon для «знайти це» · вимовляється go⁠-⁠tee⁠-⁠geen
 brands_line	Системи для бізнесу · інструменти й застосунки · зв’язок
 account	Обліковий запис
 acct_page_title	Обліковий запис — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Цей спосіб входу ще не ввімкнено.
 err_too_many	Забагато спроб. Повторіть пізніше.
 err_invalid_phone	Вкажіть повний номер телефону з кодом країни (наприклад, +91…).
 err_bad_code	Цей SMS-код неправильний або прострочений.
+acct_sms_expired	Сеанс SMS закінчився — запросіть новий код.
+acct_auth_timeout	Не вдалося зв’язатися зі службами входу. Перевірте підключення й оновіть сторінку.
 err_generic	Щось пішло не так.
 acct_no_email	(немає пошти)
 acct_email_verified	Пошту підтверджено
@@ -119,3 +121,6 @@ acct_email_unverified	Пошту ще не підтверджено — пере
 acct_phone_signed_in	Вхід за телефоном
 acct_you_are_in	Ви ввійшли.
 acct_verify_sent	Лист підтвердження надіслано — перевірте вхідні
+lang_search_placeholder	Пошук серед {n} мов…
+lang_search_label	Пошук мови
+lang_no_match	Немає збігів

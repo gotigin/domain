@@ -77,7 +77,7 @@ valid_to	23 ജൂൺ 2036 വരെ സാധു
 registered_office	രജിസ്റ്റർ ചെയ്ത ഓഫീസ്
 directors	ഡയറക്ടർമാർ
 contact	ബന്ധം
-find_it	Memon-ൽ «അത് കണ്ടെത്തുക» · ഉച്ചാരണം go-tee-geen
+find_it	Memon-ൽ «അത് കണ്ടെത്തുക» · ഉച്ചാരണം go⁠-⁠tee⁠-⁠geen
 brands_line	ബിസിനസ് സംവിധാനങ്ങൾ · ഉപകരണങ്ങളും ആപ്പുകളും · ആശയവിനിമയം
 account	അക്കൗണ്ട്
 acct_page_title	അക്കൗണ്ട് — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	ആ സൈൻ-ഇൻ രീതി ഇതുവരെ സജീ�
 err_too_many	വളരെയധികം ശ്രമങ്ങൾ. പിന്നീട് വീണ്ടും ശ്രമിക്കൂ.
 err_invalid_phone	രാജ്യ കോഡോടെ പൂർണ്ണ ഫോൺ നമ്പർ നൽകൂ (ഉദാ. +91…).
 err_bad_code	ആ SMS കോഡ് തെറ്റാണ് അല്ലെങ്കിൽ കാലഹരണപ്പെട്ടു.
+acct_sms_expired	SMS സെഷൻ കാലഹരണപ്പെട്ടു — പുതിയ കോഡ് അഭ്യർത്ഥിക്കുക.
+acct_auth_timeout	സൈൻ-ഇൻ സേവനങ്ങളുമായി ബന്ധപ്പെടാനായില്ല. നിങ്ങളുടെ ഇന്റർനെറ്റ് പരിശോധിച്ച് പേജ് പുതുക്കൂ.
 err_generic	എന്തോ പിശക് സംഭവിച്ചു.
 acct_no_email	(ഇമെയിൽ ഇല്ല)
 acct_email_verified	ഇമെയിൽ സ്ഥിരീകരിച്ചു
@@ -119,3 +121,6 @@ acct_email_unverified	ഇമെയിൽ ഇതുവരെ സ്ഥിരീ�
 acct_phone_signed_in	ഫോൺ വഴി സൈൻ ഇൻ ചെയ്തിരിക്കുന്നു
 acct_you_are_in	നിങ്ങൾ സൈൻ ഇൻ ചെയ്തിരിക്കുന്നു.
 acct_verify_sent	സ്ഥിരീകരണ ഇമെയിൽ അയച്ചു — നിങ്ങളുടെ ഇൻബോക്സ് നോക്കൂ
+lang_search_placeholder	{n} ഭാഷകളിൽ തിരയൂ…
+lang_search_label	ഭാഷകൾ തിരയൂ
+lang_no_match	ഒന്നും പൊരുത്തപ്പെടുന്നില്ല

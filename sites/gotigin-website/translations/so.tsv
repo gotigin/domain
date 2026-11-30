@@ -77,7 +77,7 @@ valid_to	Waxay shaqeynaysaa ilaa 23 Juun 2036
 registered_office	Xafiiska diiwaangashan
 directors	Agaasimayaasha
 contact	Xiriir
-find_it	Memon oo macnaheedu yahay «hel» · loo dhawaaqo go-tee-geen
+find_it	Memon oo macnaheedu yahay «hel» · loo dhawaaqo go⁠-⁠tee⁠-⁠geen
 brands_line	Nidaamyada ganacsiga · qalab iyo app · isgaarsiin
 account	Akoon
 acct_page_title	Akoon — Gotigin
@@ -112,6 +112,8 @@ err_not_allowed	Habkaas soo galitaanku weli lama shidin.
 err_too_many	Isku dayo aad u badan. Mar kale isku day hadhow.
 err_invalid_phone	Isticmaal lambarka taleefanka oo dhammaystiran oo leh koodhka waddanka (tusaale +91…).
 err_bad_code	Koodhkaas SMS waa khalad ama wuu dhacay.
+acct_sms_expired	Fadhiga SMS wuu dhacay — codso koodh cusub.
+acct_auth_timeout	Lama gaari karin adeegyada soo galitaanka. Hubi xiriirka internetkaaga, kadibna cusboonaysii bogga.
 err_generic	Wax baa khaldamay.
 acct_no_email	(iimayl ma jiro)
 acct_email_verified	Iimaylka waa la xaqiijiyay
@@ -119,3 +121,6 @@ acct_email_unverified	Iimaylka weli lama xaqiijin — eeg sanduuqa fariimahaaga
 acct_phone_signed_in	Waxaad ku gashay taleefan
 acct_you_are_in	Waad soo gashay.
 acct_verify_sent	Iimaylka xaqiijinta waa la diray — eeg sanduuqa fariimahaaga
+lang_search_placeholder	Ka raadi {n} luqadood…
+lang_search_label	Raadi luqadaha
+lang_no_match	Ma jiro wax u dhigma
