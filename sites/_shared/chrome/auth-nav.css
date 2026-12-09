@@ -1,4 +1,6 @@
-/* HTML topnav only. Login is a normal .topnav a[data-nav=login]. */
+/* Language picker (lang-nav.js) and signed-in menu (auth-nav.js): HTML
+   topnav / topbar, the shop and account pages' top bar, and the float panel
+   the Makepad home opens (#lang). Login is a normal .topnav a[data-nav=login]. */
 
 .topnav .site-auth-chrome,
 .topnav .site-lang-chrome,
@@ -30,6 +32,16 @@
   color: inherit;
   background: transparent;
   box-sizing: border-box;
+}
+
+/* Shop / account pages: a bar above the page with the language button (and
+   the avatar when signed in) at its end. Light pages: an outlined chip. */
+.site-page-chrome .site-lang-btn {
+  border: 1px solid rgba(127, 127, 127, 0.45);
+  background: rgba(127, 127, 127, 0.08);
+}
+.site-page-chrome .site-lang-btn:hover {
+  background: rgba(127, 127, 127, 0.16);
 }
 
 /* Match sibling nav chips when the page uses panel-backed links */
@@ -70,17 +82,15 @@
 }
 
 .site-lang-chrome { position: relative; }
-/* The Makepad home's <body> sets no font, so the float picker would fall back
-   to the browser default (a serif). Same stack as legal.css's body. */
-#site-lang-float,
-.site-lang-pop {
-  font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
-}
 .site-lang-pop {
   position: absolute;
   top: calc(100% + 0.35rem);
   right: 0;
   left: auto;
+  /* Under the button, at its end edge: the right in LTR, the left in RTL
+     (where the button sits), so the panel opens inside the window. */
+  inset-inline-end: 0;
+  inset-inline-start: auto;
   z-index: 40;
   min-width: 16rem;
   max-width: min(22rem, 92vw);
@@ -142,6 +152,9 @@
 }
 .site-lang-menu li {
   display: flex;
+  /* Each name sized to itself at the line's start (right in RTL), so its
+     own direction (dir=auto) cannot push it to the other side. */
+  align-items: flex-start;
   flex-direction: column;
   gap: 0.1rem;
   padding: 0.45rem 0.55rem;
@@ -185,8 +198,11 @@
   .site-lang-pop,
   #site-lang-float .site-lang-pop {
     position: fixed;
-    top: auto;
-    bottom: 0.75rem;
+    /* Top of the screen, under the top bar: the search field stays where
+       it is while the list shrinks to the matches, above the on-screen
+       keyboard (a sheet at the bottom jumped down and went under it). */
+    top: calc(env(safe-area-inset-top, 0px) + 4rem);
+    bottom: auto;
     left: 0.75rem;
     right: 0.75rem;
     max-width: none;
@@ -194,6 +210,12 @@
   }
 }
 
+/* The page bar sits outside .shop-main / .account-main: without this the
+   menu draws in the browser serif. "Gotigin Scripts" is the fallback face
+   lang-nav.js declares (Ol Chiki, Meetei Mayek, Thaana). */
+.site-auth-chrome {
+  font-family: system-ui, sans-serif, "Gotigin Scripts";
+}
 .site-auth-chrome--menu {
   position: relative;
 }
@@ -202,10 +224,48 @@
   cursor: pointer;
   font: inherit;
 }
+
+/* Makepad home: avatar covers the canvas Login / initials chip (left of EN). */
+#site-auth-float,
+.site-auth-chrome--float {
+  position: fixed;
+  top: calc(env(safe-area-inset-top, 0px) + 10px);
+  right: 4.75rem;
+  z-index: 2147482990;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.35rem;
+  border-radius: 0.45rem;
+  background: rgba(18, 16, 42, 0.92);
+  color: #f7f6fb;
+  box-sizing: border-box;
+  pointer-events: auto;
+}
+#site-auth-float[hidden],
+.site-auth-chrome--float[hidden] {
+  display: none !important;
+}
+#site-auth-float .site-auth-menu,
+.site-auth-chrome--float .site-auth-menu {
+  z-index: 2147483001;
+  top: calc(100% + 0.35rem);
+}
+@media (max-width: 720px) {
+  #site-auth-float,
+  .site-auth-chrome--float {
+    right: 3.75rem;
+    top: calc(env(safe-area-inset-top, 0px) + 8px);
+  }
+}
 .site-auth-menu {
   position: absolute;
   top: calc(100% + 0.35rem);
   right: 0;
+  inset-inline-end: 0;
+  inset-inline-start: auto;
   z-index: 50;
   min-width: 10.5rem;
   padding: 0.35rem;
@@ -217,7 +277,9 @@
 .site-auth-menu[hidden] {
   display: none !important;
 }
-.site-auth-menu-item {
+/* Two classes: the Sign out item is also .site-auth-logout, whose nav-chip
+   rule (.topbar .site-auth-logout, centred inline-flex) would win otherwise. */
+.site-auth-menu .site-auth-menu-item {
   display: block;
   width: 100%;
   box-sizing: border-box;
@@ -229,10 +291,13 @@
   font: inherit;
   font-weight: 600;
   font-size: 0.9rem;
-  text-align: left;
+  text-align: start;
   text-decoration: none;
   cursor: pointer;
 }
-.site-auth-menu-item:hover {
+.site-auth-menu .site-auth-menu-item:hover {
   background: rgba(255, 255, 255, 0.1);
+}
+.site-auth-avatar--anon svg {
+  display: block;
 }

@@ -134,7 +134,7 @@ if (typeof window !== "undefined") {
   window.__SITE_AUTH__ = auth;
   window.__SITE_APP__ = app;
   window.__SITE_PRODUCT_NAME__ = "Gotigin";
-  window.__SITE_ACCOUNT_HREF__ = window.__SITE_ACCOUNT_HREF__ || "#";
+  window.__SITE_ACCOUNT_HREF__ = window.__SITE_ACCOUNT_HREF__ || "/account";
   window.__SITE_SIGN_IN_GOOGLE__ = () =>
     signInWithPopup(auth, new GoogleAuthProvider());
   window.__SITE_SIGN_IN_EMAIL__ = (email, password) =>

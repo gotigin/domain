@@ -69,6 +69,11 @@ rsync -a --exclude='*.br' "$WASM_PKG/" "$OUT/"
 "$SITE/scripts/overlay-legal-onto-pkg.sh" "$OUT"
 mkdir -p "$OUT/js"
 cp "$SITE/static/js/firebase-init.js" "$OUT/js/firebase-init.js"
+cp "$SITE/static/js/auth-nav.js" "$OUT/js/auth-nav.js"
+cp "$SITE/static/js/lang-nav.js" "$OUT/js/lang-nav.js"
+cp "$SITE/static/js/site-i18n.js" "$OUT/js/site-i18n.js"
+mkdir -p "$OUT/css"
+cp "$SITE/static/css/auth-nav.css" "$OUT/css/auth-nav.css"
 # Language packs (site i18n): the wasm and site-i18n.js fetch /i18n/<code>.tsv.
 mkdir -p "$OUT/i18n"
 cp "$SITE"/translations/*.tsv "$OUT/i18n/"
@@ -180,6 +185,14 @@ if ! grep -q "data deletion" "$OUT/data-deletion/index.html"; then
 fi
 if ! grep -q 'application/ld+json' "$OUT/index.html" || ! grep -q '<noscript>' "$OUT/index.html"; then
   echo "error: crawlable JSON-LD / noscript missing from staged index.html" >&2
+  exit 1
+fi
+if ! grep -q 'firebase-init.js' "$OUT/index.html"; then
+  echo "error: wasm shell missing firebase-init.js" >&2
+  exit 1
+fi
+if ! grep -q 'auth-nav.js' "$OUT/index.html"; then
+  echo "error: wasm shell missing auth-nav.js" >&2
   exit 1
 fi
 if ! grep -q 'lang-nav.js' "$OUT/index.html"; then
