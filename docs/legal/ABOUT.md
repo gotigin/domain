@@ -1,6 +1,6 @@
 # About Gotigin
 
-_Last updated: 25 November 2026_
+_Last updated: 3 December 2026_
 
 **Gotigin** is a trademark. In Memon, Gotigin means *find it*
 (*go-tee-geen*). Slogan: *Where Technology Meets Discovery*. The visual
@@ -23,10 +23,21 @@ Order is always **Trademark → Company → Brand → Product**.
 
 ## Business
 
-The company develops, designs, markets, and distributes software for
-computers, mobile devices, and other electronics; sells and supports hardware
-and related accessories; and provides installation, maintenance,
-customization, and technical support.
+Gotigin is a **product company**. We design, build, market, and sell our own
+software products under product brands. We are **not** a consultancy, agency,
+or custom software shop: we do not sell outsourced development or client
+project work as our business model.
+
+**How we sell.** Customers download and run complete products on their own
+devices at no cost. Revenue is product-led: optional paid cloud subscriptions
+(sync, quota, support) and related product add-ons. Product support is for
+customers of Gotigin software — not third-party build-for-hire.
+
+**What we ship.** Under **Kumkaj**, concrete business operating system apps for
+specific trades (restaurant, courier desk, kirana, pharmacy). Sister brands
+**Wadhu** (messaging tools) and **Ghal Bol** (communication) follow the same
+own-product model. Where a product needs it, we may also sell related hardware
+accessories.
 
 ## Brands and products
 

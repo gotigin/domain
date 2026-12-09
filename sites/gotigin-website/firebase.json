@@ -163,5 +163,17 @@
       "port": 9011,
       "host": "127.0.0.1"
     }
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true,
+      "googleSignIn": {
+        "oAuthBrandDisplayName": "Gotigin",
+        "supportEmail": "support@gotigin.com",
+        "authorizedRedirectUris": [
+          "https://gotigin.com/__/auth/handler"
+        ]
+      }
+    }
   }
 }

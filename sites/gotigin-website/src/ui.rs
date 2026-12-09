@@ -589,7 +589,7 @@ script_mod! {
                             promise := BandAlt{
                                 Eyebrow{ body: "PROMISE" }
                                 promise_title := Subhead{ body: "Full products. Free to use." }
-                                promise_lede := Lede{ body: "Download and run the complete product at no cost. We charge only for optional services you choose." }
+                                promise_lede := Lede{ body: "Download and run the complete product at no cost. Optional paid cloud adds sync and support when you subscribe." }
                                 promise_row := AppGrid{
                                     PanelCard{
                                         CardTitle{ body: "Free locally" }
@@ -602,8 +602,8 @@ script_mod! {
                                 }
                                 promise_row2 := AppGrid{
                                     PanelCard{
-                                        CardTitle{ body: "Pay for services" }
-                                        CardBody{ body: "Optional cloud, demos, visits, and assistance — only when you ask for them." }
+                                        CardTitle{ body: "Optional cloud" }
+                                        CardBody{ body: "Yearly cloud for sync, quota, and dedicated support — only if you subscribe." }
                                     }
                                     p_github := ProductCard{
                                         PanelCard{
@@ -983,7 +983,7 @@ script_mod! {
                                     CardTitle{ body: "Gotigin" }
                                 }
                                 close_title := Subhead{ body: "Where Technology Meets Discovery." }
-                                close_lede := Lede{ body: "Products free. Services optional." }
+                                close_lede := Lede{ body: "Products free. Cloud optional." }
                                 names := View{
                                     width: Fill height: Fit
                                     flow: Down
