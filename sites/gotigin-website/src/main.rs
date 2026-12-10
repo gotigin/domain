@@ -415,16 +415,22 @@ impl App {
             .set_text(cx, &code.to_uppercase());
     }
 
-    /// Login button → initials while firebase-init.js keeps `#auth=XX` in the
-    /// hash (a visitor signed in with Firebase). Otherwise the word "Login".
+    /// Login chip: "Login" while signed out. While signed in, hide this chip —
+    /// auth-nav.js draws the profile avatar alone (no "MB" next to the photo).
+    /// `#auth=XX` still marks the session for hash bridges.
     fn paint_nav_login(&mut self, cx: &mut Cx) {
         let next = read_auth_chip_label(cx);
         let changed = next != self.auth_chip_label;
         self.auth_chip_label = next.clone();
-        let label = next.unwrap_or_else(|| self.tr("login"));
-        self.ui.button(cx, ids!(nav_login)).set_text(cx, &label);
+        let signed_in = next.is_some();
+        self.ui.button(cx, ids!(nav_login)).set_visible(cx, !signed_in);
+        if !signed_in {
+            self.ui
+                .button(cx, ids!(nav_login))
+                .set_text(cx, &self.tr("login"));
+        }
         if changed {
-            // The label width changed: the bar measures and lays out again.
+            // Chip shown/hidden: the bar measures and lays out again.
             self.laid_out = None;
             self.apply_responsive(cx);
             self.redraw_fitted(cx);
@@ -721,10 +727,15 @@ impl App {
             ids!(nav_deletion),
             ids!(nav_help),
             ids!(nav_support),
-            ids!(nav_login),
             ids!(nav_lang),
         ] {
             parts.push(button_w(cx, path, 20.0));
+        }
+        // Signed-out Login chip, or signed-in HTML avatar slot (same footprint).
+        if self.auth_chip_label.is_some() {
+            parts.push(44.0);
+        } else {
+            parts.push(button_w(cx, ids!(nav_login), 20.0));
         }
         parts.push(44.0); // GitHub mark
         let nav: f64 = parts.iter().sum::<f64>() + 6.0 * (parts.len() as f64 - 1.0);
