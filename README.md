@@ -33,7 +33,10 @@ App Review, and other verifiers expect mature same-host pages here:
 
 ```bash
 ./sites/gotigin-website/scripts/run-desktop.sh
-./sites/gotigin-website/scripts/run-web.sh      # http://127.0.0.1:8030
+./sites/gotigin-website/scripts/run-web.sh      # http://127.0.0.1:8030 (debug) + local sign-in
+./sites/gotigin-website/scripts/preview-web.sh  # the deploy tree on :8030 + local sign-in
+# Both start the site's own Firebase Auth Emulator (:9130) and stop it on Ctrl+C;
+# a local page never uses production Auth or Analytics.
 ```
 
 ## Deploy

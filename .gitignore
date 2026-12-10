@@ -16,6 +16,8 @@
 
 # Local runtime / scratch
 /local/
+# Local dev stack (sites/<site>/scripts/dev-stack.sh): emulator accounts, logs, pid files
+sites/*/.dev/
 *.log
 *.tmp
 *.temp

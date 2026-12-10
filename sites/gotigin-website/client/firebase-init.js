@@ -1,8 +1,16 @@
 // Firebase web app for gotigin.com — Analytics + Auth.
-// Bundled into static/js/firebase-init.js.
+// Bundled into static/js/firebase-init.js, and into static/js/account.js (account-app.js
+// imports `auth` from here, so the account page follows the same switch).
+//
+// Modes (never mixed — client/site-env.js, rule in sites/_shared/client/dev-mode.js):
+//   Production (gotigin.com) → real Auth; Analytics only when firebaseConfig.measurementId is
+//     set (it is not today).
+//   Local / private LAN page → Auth Emulator (:9130) on the same host, never Analytics.
+import { AUTH_EMULATOR, LOCAL_DEV } from "./site-env.js";
 import { initializeApp } from "firebase/app";
 import { getAnalytics, isSupported } from "firebase/analytics";
 import {
+  connectAuthEmulator,
   getAuth,
   onAuthStateChanged,
   GoogleAuthProvider,
@@ -23,8 +31,12 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
+if (AUTH_EMULATOR) {
+  connectAuthEmulator(auth, AUTH_EMULATOR, { disableWarnings: true });
+}
+
 let analytics = null;
-if (firebaseConfig.measurementId) {
+if (!LOCAL_DEV && firebaseConfig.measurementId) {
   isSupported()
     .then((ok) => {
       if (ok) analytics = getAnalytics(app);

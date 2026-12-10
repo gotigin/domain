@@ -38,8 +38,27 @@ Legal Markdown lives in [`docs/legal/`](../../docs/legal/). Present with
 
 ```bash
 ./sites/gotigin-website/scripts/run-desktop.sh   # native
-./sites/gotigin-website/scripts/run-web.sh       # one tree → :8030
+./sites/gotigin-website/scripts/run-web.sh       # debug tree + local sign-in → :8030
+./sites/gotigin-website/scripts/preview-web.sh   # the deploy tree + local sign-in → :8030
 ```
+
+### Local preview uses local services only
+
+`preview-web.sh` stages the tree the way deploy does, starts this site's Firebase
+Auth Emulator (`scripts/dev-stack.sh up`, project `gotigin-com`), then serves
+http://127.0.0.1:8030. Ctrl+C (or a TERM to the script) stops the server and the
+emulator it started; an emulator that was already running keeps running. Ports:
+8030 site, 9130 Auth Emulator (hub 4431, logging 4531; 127.0.0.1 only, no outside
+connection); a port already in use is refused before any build, never taken over.
+Test accounts are kept between runs in `sites/gotigin-website/.dev/` (git-ignored).
+
+A page on localhost, 127.x or a private LAN address signs in only through that
+emulator (Google shows the emulator's test-account chooser) and never loads
+Analytics; gotigin.com uses only production (`client/site-env.js`, rule in
+`sites/_shared/client/dev-mode.js`). `DEV_STACK=0` serves the files alone (no
+sign-in). `run-web.sh` (the debug loop) starts and stops the emulator the same
+way. The emulator alone: `./sites/gotigin-website/scripts/dev-stack.sh
+up|down|status`.
 
 ## Deploy
 
