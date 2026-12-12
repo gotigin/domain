@@ -58,7 +58,9 @@ Analytics; gotigin.com uses only production (`client/site-env.js`, rule in
 `sites/_shared/client/dev-mode.js`). `DEV_STACK=0` serves the files alone (no
 sign-in). `run-web.sh` (the debug loop) starts and stops the emulator the same
 way. The emulator alone: `./sites/gotigin-website/scripts/dev-stack.sh
-up|down|status`.
+up|down|status`. Guard: `./scripts/check-site-dev-prod.sh` (static; `deploy-firebase.sh`
+runs it before every deploy) fails if the switch, its ports, the bundles or the local
+servers drift.
 
 ## Deploy
 
