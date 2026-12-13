@@ -28,6 +28,10 @@ step "bash -n tracked scripts" bash -c '
   exit "$fail"
 '
 
+# check-site-dev-prod rebuilds esbuild bundles; needs site node_modules.
+if [[ ! -d "$ROOT/sites/gotigin-website/node_modules" ]]; then
+  step "npm install gotigin-website" bash -c 'cd sites/gotigin-website && npm install'
+fi
 step "site-dev-prod" ./scripts/check-site-dev-prod.sh
 
 PIN="$ROOT/scripts/wadhu-makepad-pin.txt"
