@@ -1,0 +1,61 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: check-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Read Wadhu Makepad pin
+        id: pin
+        run: echo "sha=$(tr -d '[:space:]' < scripts/wadhu-makepad-pin.txt)" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout Wadhu at pin (Makepad source)
+        uses: actions/checkout@v4
+        with:
+          repository: gotigin/wadhu
+          ref: ${{ steps.pin.outputs.sha }}
+          path: .wadhu-pin
+          fetch-depth: 1
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Native deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libssl-dev pkg-config \
+            libasound2-dev libx11-dev libxcursor-dev libxrandr-dev \
+            libxi-dev libgl1-mesa-dev libpango1.0-dev
+
+      - name: Setup Makepad from pinned Wadhu
+        run: |
+          if [[ -x .wadhu-pin/scripts/setup-makepad.sh ]]; then
+            (cd .wadhu-pin && ./scripts/setup-makepad.sh)
+            mkdir -p vendor
+            rm -rf vendor/makepad
+            cp -a .wadhu-pin/vendor/makepad vendor/makepad
+          elif [[ -x scripts/setup-makepad.sh ]]; then
+            ./scripts/setup-makepad.sh
+          else
+            echo "No setup-makepad.sh available" >&2
+            exit 1
+          fi
+
+      - name: Run check
+        run: ./scripts/check.sh

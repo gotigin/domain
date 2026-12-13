@@ -6,6 +6,7 @@
 #
 #   ./sites/gotigin-website/scripts/deploy-firebase.sh
 #   ./sites/gotigin-website/scripts/deploy-firebase.sh --dry-run
+# Real upload: clean main + type Firebase project id at the prompt (deploy lock).
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../../.." && pwd)"
@@ -14,6 +15,12 @@ OUT="$SITE/public"
 LEGAL="$ROOT/docs/legal"
 WASM_PKG="$ROOT/target/makepad-wasm-app/release/gotigin-website"
 DRY=0
+
+PROJECT="$(sed -n 's/.*"default"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$SITE/.firebaserc" 2>/dev/null | head -1)"
+if [[ -z "$PROJECT" ]]; then
+  echo "error: no default project in ${SITE#"$ROOT"/}/.firebaserc" >&2
+  exit 1
+fi
 
 for arg in "$@"; do
   case "$arg" in
@@ -26,6 +33,11 @@ done
 # Dev = complete local, deploy = complete production: refuse to deploy if the local/production
 # switch is broken (scripts/check-site-dev-prod.sh — static, no network; also run on --dry-run).
 "$ROOT/scripts/check-site-dev-prod.sh"
+
+# Deploy lock before any build/upload.
+# shellcheck source=../../../scripts/require-deploy-lock.sh
+source "$ROOT/scripts/require-deploy-lock.sh"
+require_deploy_lock "$DRY" "$PROJECT" "$ROOT"
 
 export PATH="${HOME}/.local/bin:${PATH}"
 
@@ -220,13 +232,7 @@ test -f "$LEGAL/CANCELLATION.md"
 test -f "$LEGAL/HELP.md"
 test -f "$LEGAL/SECURITY.md"
 
-# Always pass --project (the default in .firebaserc): without it the CLI uses
-# whatever `firebase use` last set for this folder, which can be another site.
-PROJECT="$(sed -n 's/.*"default"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$SITE/.firebaserc" 2>/dev/null | head -1)"
-if [[ -z "$PROJECT" ]]; then
-  echo "error: no default project in sites/gotigin-website/.firebaserc" >&2
-  exit 1
-fi
+# Always pass --project so a leftover `firebase use` cannot hijack this deploy.
 echo "4/4 Deploy Firebase Hosting → $PROJECT (one site: / + legal pages)"
 cd "$SITE"
 if [[ "$DRY" -eq 1 ]]; then
